@@ -3160,6 +3160,124 @@
       "seed": false,
       "added": "2026-11-28",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0093",
+      "date": "2026-11-27",
+      "target_name": "Novoshakhtinsk oil products plant",
+      "target_type": "refinery",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": 47.76,
+      "lon": 39.93,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": "SBU Alpha long-range drones",
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and SBU claim a second hit in five days on the 7.5 million-tonne refinery overnight into 28 November, with explosions and a fire. ASTRA's analyst says video shows a likely tank fire. Kyiv Independent cites Governor Slyusar claiming 50 drones downed; we opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили експортне серце рф: вузол Urals у Самарі, станцію «Нурліно» в Башкортостані та НПЗ на Ростовщині (Defence Forces hit Russia's export heart, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43019",
+          "published_at": "2026-11-28T23:33:00+08:00"
+        },
+        {
+          "title": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
+          "published_at": "2026-11-28T12:06:00+08:00"
+        },
+        {
+          "title": "Украина заявила об ударе по нефтяной станции «Транснефти» под Уфой (Ukraine claims strike on a Transneft station near Ufa, translated)",
+          "outlet": "ASTRA (Telegram)",
+          "category": "ru_by_independent",
+          "url": "https://t.me/astrapress/132482",
+          "published_at": "2026-11-29T00:47:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-11-29",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0094",
+      "date": "2026-11-27",
+      "target_name": "LPDS Samara (Transneft), Prosvet",
+      "target_type": "pipeline",
+      "region": "Samara Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on the Samara pumping station near Prosvet overnight into 28 November. It calls the station the node where Urals export blend is formed and says the tank farm caught fire. The Moscow Times cites Samara's governor saying drones targeted industrial sites without damage.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили експортне серце рф: вузол Urals у Самарі, станцію «Нурліно» в Башкортостані та НПЗ на Ростовщині (Defence Forces hit Russia's export heart, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43019",
+          "published_at": "2026-11-28T23:33:00+08:00"
+        },
+        {
+          "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
+          "published_at": "2026-11-28T17:21:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-11-29",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0095",
+      "date": "2026-11-27",
+      "target_name": "LPDS Nurlino (Transneft), near Ufa",
+      "target_type": "pipeline",
+      "region": "Republic of Bashkortostan",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 1200,
+      "weapon": "drone",
+      "weapon_detail": "SBU Alpha long-range drones",
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "The SBU says its Alpha drones hit the Nurlino trunk-pipeline station, more than 1,200 km from the Ukrainian border, overnight into 28 November. ASTRA notes that Bashkortostan's authorities had not reported the attack. No damage details have been given.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили експортне серце рф: вузол Urals у Самарі, станцію «Нурліно» в Башкортостані та НПЗ на Ростовщині (Defence Forces hit Russia's export heart, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43019",
+          "published_at": "2026-11-28T23:33:00+08:00"
+        },
+        {
+          "title": "Украина заявила об ударе по нефтяной станции «Транснефти» под Уфой (Ukraine claims strike on a Transneft station near Ufa, translated)",
+          "outlet": "ASTRA (Telegram)",
+          "category": "ru_by_independent",
+          "url": "https://t.me/astrapress/132482",
+          "published_at": "2026-11-29T00:47:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-11-29",
+      "updated": null
     }
   ]
 }

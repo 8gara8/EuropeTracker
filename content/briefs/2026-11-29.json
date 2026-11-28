@@ -1,0 +1,924 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "window": {
+    "start": "2026-11-28T05:30:00+08:00",
+    "end": "2026-11-29T05:30:00+08:00"
+  },
+  "generated_at": "2026-11-29T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Drone crosses Moldova again; Ukraine hits Russian oil nodes 1,200 km deep; Kyiv's envoy expects more Baltic strikes; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths). NewsMaker reports that Moldova's defence ministry said a drone crossed Ștefan Vodă for two minutes on 28 November during a Russian attack on Ukraine. The ministry calls it the 20th violation this month. We have not opened the ministry's own text, so we do not log it yet. Ukraine claims overnight hits on three Russian oil sites, one more than 1,200 km from the border; Russia claims it downed 1,246 drones. Ukraine's envoy to Finland expects more Baltic ship strikes. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s4",
+    "s9"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The rung stays at 3: the highest incident in 30 days is still the Kh-101s over Poland on 20 November. We log nothing new today. No death on European soil and no deliberate strike has been reported, so next-rung odds stay unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Four logged incidents in 30 days against a baseline of 13 a month, and none serious in 12 months. Moldova reports its 20th November violation, but this adds no deaths. Unchanged.",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two incidents in 30 days against a baseline of 1.7 a month, and one serious in 12 months. No new plot in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Eleven serious incidents in 12 months, driven by ship strikes off Romania and Bulgaria. Ukraine's envoy expects more Baltic strikes on Russian vessels, which supports the estimate without moving it.",
+        "source_ids": [
+          "s10"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incidents in 30 days, a baseline of 0.7 a month and none serious in 12 months. Nothing attributed in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No logged incidents in 30 days, a zero baseline and no Russian border crossing since 2022. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Two plant-safety events in 30 days, against a baseline of 0.3 a month. The IAEA deputy appointment dispute does not change plant safety. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incidents in 30 days and a baseline of 0.3 a month. No operation exposed in the window. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3 because the active ind-pretext indicator names Estonia: Moscow's 24 November 'open war' warning still stands. Today brings no new evidence either way.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1. Russia's suspected helicopter violation on 21 November and Ukrainian strikes on Russian ships in the Gulf of Finland keep risk elevated, and Kyiv's envoy expects more such strikes.",
+        "source_ids": [
+          "s10"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Ukraine claims hits on three Russian oil export sites, the deepest over 1,200 km from the border",
+      "summary": "Ukraine's General Staff says it struck the Samara pumping station overnight into 28 November. It calls the station the node where Urals export blend is formed. It also claims the Nurlino station in Bashkortostan and the Novoshakhtinsk refinery. The SBU says its Alpha unit took part. Damage is 'being clarified', and all three strikes stay at verification 1.",
+      "category": "deep_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0093",
+        "STR-2026-0094",
+        "STR-2026-0095"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims it downed 1,246 Ukrainian drones overnight. Samara's governor said drones targeted industrial infrastructure without damage or injuries.",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Drone crosses southern Moldova for two minutes; ministry counts 20 violations in November",
+      "summary": "NewsMaker reports that Moldova's defence ministry logged an unauthorised flight at 14:58 on 28 November near Crocmaz, Ștefan Vodă. The object arrived from Ukraine during a massive Russian attack and left near Palanca at 15:00. The ministry calls it the 20th violation in November and the 86th of 2026. We have not opened the ministry's own text.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s9"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Russian drones hit Kyiv in daylight, killing one; Moscow claims strikes on Kyiv power sites",
+      "summary": "Ukraine's Air Force reported 162 drones launched overnight into 28 November, 74 of them jet-powered, and 141 downed. A daytime drone attack on Kyiv killed a woman and injured four, including a 5-year-old. The attack damaged an office building and a kindergarten. Kyiv Independent reports 10 killed across Ukraine in a day.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS cites Russia's Defence Ministry as saying it struck the 330 kV Nivki substation in Kyiv and the Bila Tserkva thermal power plant.",
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Ukraine's envoy says Kyiv and Helsinki share strike-risk information almost daily and expects more Baltic strikes",
+      "summary": "Ambassador Vydoinyk told Yle that Ukrainian and Finnish authorities exchange information on the security risks of Ukraine's strikes 'almost daily' (translated). He said Finland is not involved in planning, and 'I believe there will be more strikes' (translated) on Russian vessels in the Baltic. He said sanctioned vessels such as Sparta II should be treated as sanctions require.",
+      "category": "maritime",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Foreign Ministry has accused the Baltic states of letting Ukrainian drones use their airspace, which Latvia and Estonia deny.",
+      "source_ids": [
+        "s10",
+        "s15"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Hungary reportedly lifts its Schengen-wide entry ban on Ukraine's drone forces commander",
+      "summary": "Kyiv Independent reports that Hungary lifted the entry ban imposed in August 2025 by then-Foreign Minister Szijjártó after Ukraine struck the Druzhba pipeline. Separately, Germany is funding a €20 million air surveillance and anti-drone system for Moldova, Digi24 reports.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s17",
+        "s14"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Grossi defends appointing a Ukraine-sanctioned Russian regulator as IAEA deputy",
+      "summary": "Kyiv Independent reports that IAEA chief Grossi called the appointment of Alexey Ferapontov a 'normal staffing issue'. Ferapontov is deputy head of Rostekhnadzor, and Kyiv sanctioned him in 2023 for legitimising Russia's seizure of the Zaporizhzhia plant. Ukraine condemns the move.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s18"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff reported 115 clashes on 28 November and 5,036 kamikaze drones used against Ukrainian positions. Ukraine's Southern Forces claim a strike on a Rubicon drone unit base in occupied Berdiansk, reportedly killing over 30. We found no sign of a breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s2",
+        "s12"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims overnight hits on the Samara and Nurlino Transneft stations and the Novoshakhtinsk refinery, logged as STR-2026-0093 to 0095 at verification 1. Ukrainska Pravda reports diesel exchange sales fell 67% in late November.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s5",
+        "s11"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia launched 162 drones overnight into 28 November, and 141 were downed. Daytime drones hit Kyiv, killing one. Russia's Defence Ministry claims strikes on Kyiv's Nivki substation and the Bila Tserkva power plant. Jet-powered drones flew toward Kovel in Volyn, near the Polish border, before 05:30 Taipei.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8",
+        "s22"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Zelensky imposed sanctions on Russian drone and robotics makers and military-industrial suppliers. The EU's Foreign Affairs Council (Trade) meets on 30 November. We found no movement on the Black Sea truce or wider talks.",
+      "development_ids": [],
+      "source_ids": [
+        "s21",
+        "s16"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Moldova's ministry, as NewsMaker reports, logged a two-minute drone crossing over Ștefan Vodă on 28 November, its 20th violation this month. It is not logged until we open the ministry's text. Poland is still preparing its eastern-border no-fly zone.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s9",
+        "s13"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Ukraine's ambassador to Finland says the two governments exchange strike-risk information almost daily, and he expects more strikes on Russian vessels in the Baltic. We found no new ship strike or cable incident in European waters in the window.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Grossi defended appointing Rostekhnadzor deputy head Ferapontov, whom Ukraine has sanctioned, as an IAEA deputy, calling it a normal staffing issue. We found no new IAEA plant-safety event in the window.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s18"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Hungary reportedly lifted its entry ban on Ukraine's drone forces commander. Germany is funding a €20 million air surveillance and anti-drone system for Moldova. France launched an accelerated counter-drone programme after overflights of military and nuclear sites.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s17",
+        "s14",
+        "s20"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0093",
+      "date": "2026-11-27",
+      "target_name": "Novoshakhtinsk oil products plant",
+      "target_type": "refinery",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": 47.76,
+      "lon": 39.93,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": "SBU Alpha long-range drones",
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and SBU claim a second hit in five days on the 7.5 million-tonne refinery overnight into 28 November, with explosions and a fire. ASTRA's analyst says video shows a likely tank fire. Kyiv Independent cites Governor Slyusar claiming 50 drones downed; we opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили експортне серце рф: вузол Urals у Самарі, станцію «Нурліно» в Башкортостані та НПЗ на Ростовщині (Defence Forces hit Russia's export heart, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43019",
+          "published_at": "2026-11-28T23:33:00+08:00"
+        },
+        {
+          "title": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
+          "published_at": "2026-11-28T12:06:00+08:00"
+        },
+        {
+          "title": "Украина заявила об ударе по нефтяной станции «Транснефти» под Уфой (Ukraine claims strike on a Transneft station near Ufa, translated)",
+          "outlet": "ASTRA (Telegram)",
+          "category": "ru_by_independent",
+          "url": "https://t.me/astrapress/132482",
+          "published_at": "2026-11-29T00:47:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-11-29",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0094",
+      "date": "2026-11-27",
+      "target_name": "LPDS Samara (Transneft), Prosvet",
+      "target_type": "pipeline",
+      "region": "Samara Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on the Samara pumping station near Prosvet overnight into 28 November. It calls the station the node where Urals export blend is formed and says the tank farm caught fire. The Moscow Times cites Samara's governor saying drones targeted industrial sites without damage.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили експортне серце рф: вузол Urals у Самарі, станцію «Нурліно» в Башкортостані та НПЗ на Ростовщині (Defence Forces hit Russia's export heart, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43019",
+          "published_at": "2026-11-28T23:33:00+08:00"
+        },
+        {
+          "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
+          "published_at": "2026-11-28T17:21:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-11-29",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0095",
+      "date": "2026-11-27",
+      "target_name": "LPDS Nurlino (Transneft), near Ufa",
+      "target_type": "pipeline",
+      "region": "Republic of Bashkortostan",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 1200,
+      "weapon": "drone",
+      "weapon_detail": "SBU Alpha long-range drones",
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "The SBU says its Alpha drones hit the Nurlino trunk-pipeline station, more than 1,200 km from the Ukrainian border, overnight into 28 November. ASTRA notes that Bashkortostan's authorities had not reported the attack. No damage details have been given.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили експортне серце рф: вузол Urals у Самарі, станцію «Нурліно» в Башкортостані та НПЗ на Ростовщині (Defence Forces hit Russia's export heart, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43019",
+          "published_at": "2026-11-28T23:33:00+08:00"
+        },
+        {
+          "title": "Украина заявила об ударе по нефтяной станции «Транснефти» под Уфой (Ukraine claims strike on a Transneft station near Ufa, translated)",
+          "outlet": "ASTRA (Telegram)",
+          "category": "ru_by_independent",
+          "url": "https://t.me/astrapress/132482",
+          "published_at": "2026-11-29T00:47:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-11-29",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Airspace stays at four logged incidents in 30 days against a 90-day baseline of 13 a month, an undercount we keep flagging.\n\nToday's European event is another drone over southern Moldova. NewsMaker reports that Moldova's defence ministry logged an unauthorised flight at 14:58 on 28 November near Crocmaz, Ștefan Vodă. The object left near Palanca two minutes later, during a massive Russian attack on Ukraine. The ministry calls it the 20th violation in November and the 86th of 2026. The ministry's site blocked us, so, as with earlier Moldovan, Polish and Latvian cases, we do not log it yet. It all but settles F-2026-017, which we raise to 98%. We assess it likely (70%) that this was a Russian strike drone or decoy cutting across Moldova toward Odesa rather than a deliberate probe, which fits A3.\n\nThe larger signal is how far Ukraine's campaign against Russian oil exports now reaches. Ukraine's General Staff claims overnight hits on the Samara station where Urals blend is formed, on Nurlino more than 1,200 km from the border, and on Novoshakhtinsk. Russia's Defence Ministry claims it downed 1,246 drones, and Samara's governor reports no damage, so all three strikes stay at verification 1. For Europe, the risk lies in Russia's response. Moscow has accused Latvia and Estonia of lending their airspace to such raids, so ind-pretext stays active and Estonia stays at high (4). Ukraine's ambassador told Yle that Kyiv and Helsinki exchange strike-risk information almost daily and that he expects more Baltic strikes. That points against allied pressure slowing the sea-drone campaign, so we raise F-2026-036 back to 60%.\n\nJet-powered Russian drones were heading toward Kovel, near the Polish border, as the window closed. On the ceasefire paradox, no truce moved, and both near-term and medium-term risk are unchanged. All five assumptions remain in force.",
+    "change_my_mind": "We would raise airspace odds if a drone or debris caused casualties in Moldova or Poland. Signs of Russian retaliation against Baltic ports or airspace that Moscow links to Ukrainian raids would also do it. We would lower risk if Moldovan violations fell sharply in December.",
+    "competing_explanations": [
+      {
+        "subject": "28 November drone over Ștefan Vodă, Moldova",
+        "hypotheses": [
+          {
+            "label": "Russian strike drone or decoy on an Odesa route",
+            "assessment": "The two-minute crossing in the south-east during a mass Russian attack fits the pattern of more than 80 earlier 2026 violations on routes toward Odesa and the Danube.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Deliberate Russian probe of Moldovan air defence",
+            "assessment": "Repeated short entries could test Moldovan and Romanian reactions, but nothing in this case suggests deliberate targeting of Moldova.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-014",
+      "probability": 3,
+      "note": "We found no reported sabotage or armed crossing at the Kaliningrad border through 28 November. One day remains."
+    },
+    {
+      "id": "F-2026-021",
+      "probability": 15,
+      "note": "We still find no Finnish statement confirming a drone violation on 11 November, with one day left before the deadline."
+    },
+    {
+      "id": "F-2026-017",
+      "probability": 98,
+      "note": "NewsMaker reports that Moldova's ministry called the 28 November drone its 20th violation in November. We resolve once we open the ministry's own text."
+    },
+    {
+      "id": "F-2026-031",
+      "probability": 98,
+      "note": "Another ministry-reported drone entry on 28 November, per NewsMaker, adds a further qualifying day."
+    },
+    {
+      "id": "F-2026-036",
+      "probability": 60,
+      "note": "Ukraine's ambassador to Finland told Yle he expects more strikes on Russian vessels in the Baltic, despite allied calls for restraint."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct lesson is about defending against mass drone raids. Russia claims it downed 1,246 Ukrainian drones in one night, yet Ukraine still claims hits on oil sites more than 1,200 km deep. Interceptor stocks cannot match cheap drones in volume, which argues for Taiwan hardening and dispersing its energy nodes. Russia's Foreign Ministry also reports a new Russia–North Korea protocol on economic and scientific-technical cooperation. It deepens a partnership that supplies Russia's war and could transfer technology near Taiwan, though the size of that effect is unclear. Nothing today draws on the US Patriot or NASAMS stocks that Taiwan relies on.",
+  "next_72h": [
+    {
+      "date": "2026-11-30",
+      "event": "EU Foreign Affairs Council (Trade) meets in Brussels.",
+      "why": "Trade measures and sanctions enforcement against Russia may come up."
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Deadlines for F-2026-014 (Kaliningrad border sabotage) and F-2026-021 (Finnish confirmation of the 11 November drone).",
+      "why": "Both forecasts resolve; we expect both to resolve no without new statements."
+    },
+    {
+      "date": "2026-12-01",
+      "event": "Estonia closes its road border crossings with Russia from 07:00.",
+      "why": "This resolves F-2026-027 and tests Moscow's reaction to Estonia amid the 'open war' rhetoric."
+    },
+    {
+      "date": "2026-12-01",
+      "event": "The NATO Secretary General gives a press conference before the foreign ministers' meeting.",
+      "why": "It may signal allied engagement rules for drones and Poland's planned no-fly zone."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 162,
+      "unit": "count",
+      "period": "night of 27–28 Nov",
+      "source_ids": [
+        "s7"
+      ],
+      "note": "Ukrainian Air Force figure, including 74 jet-powered drones."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 141,
+      "unit": "count",
+      "period": "night of 27–28 Nov",
+      "source_ids": [
+        "s7"
+      ],
+      "note": "Includes 54 jet-powered drones; hits reported at 13 locations."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 3,
+      "unit": "count",
+      "period": "night of 27–28 Nov",
+      "source_ids": [
+        "s1"
+      ],
+      "note": "Samara, Nurlino and Novoshakhtinsk; all at verification 1."
+    },
+    {
+      "id": "ua_max_strike_depth_km",
+      "value": 1200,
+      "unit": "km",
+      "period": "night of 27–28 Nov",
+      "source_ids": [
+        "s1"
+      ],
+      "note": "Nurlino, Bashkortostan, per the General Staff."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Сили оборони уразили експортне серце рф: вузол Urals у Самарі, станцію «Нурліно» в Башкортостані та НПЗ на Ростовщині (Defence Forces hit Russia's export heart, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43019",
+      "language": "uk",
+      "published_at": "2026-11-28T23:33:00+08:00",
+      "accessed_at": "2026-11-29T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Оперативна інформація станом на 22:00 28.11.2026 (Operational update as of 22:00 on 28 November 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43020",
+      "language": "uk",
+      "published_at": "2026-11-29T04:02:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
+      "language": "en",
+      "published_at": "2026-11-28T12:06:00+08:00",
+      "accessed_at": "2026-11-29T05:50:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
+      "language": "en",
+      "published_at": "2026-11-28T17:21:00+08:00",
+      "accessed_at": "2026-11-29T05:55:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Украина заявила об ударе по нефтяной станции «Транснефти» под Уфой, в 1200 км от границы (Ukraine claims a strike on a Transneft oil station near Ufa, 1,200 km from the border, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/132482",
+      "language": "ru",
+      "published_at": "2026-11-29T00:47:00+08:00",
+      "accessed_at": "2026-11-29T06:05:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Главные новости к этому часу (Main news at this hour, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408073",
+      "language": "ru",
+      "published_at": "2026-11-29T01:00:00+08:00",
+      "accessed_at": "2026-11-29T05:58:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Russian attacks kill 10, injure 55 across Ukraine over past day as deadly strike hits Chernihiv Oblast businesses",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/",
+      "language": "en",
+      "published_at": "2026-11-28T17:01:00+08:00",
+      "accessed_at": "2026-11-29T05:55:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Russian attack on Kyiv kills woman, injures child and damages office building and kindergarten",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065135/",
+      "language": "en",
+      "published_at": "2026-11-29T04:33:00+08:00",
+      "accessed_at": "2026-11-29T06:00:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Над Молдовой вновь пролетел беспилотник. Сообщение минобороны (A drone flew over Moldova again: defence ministry statement, translated)",
+      "outlet": "NewsMaker (Moldova)",
+      "category": "eu_regional_press",
+      "url": "https://newsmaker.md/ru/nad-moldovoi-vnov-proletel-bespilotnik-soobshenie-minoborony",
+      "language": "ru",
+      "published_at": "2026-11-28T21:44:00+08:00",
+      "accessed_at": "2026-11-29T05:48:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Ukrainan suurlähettiläs: vaihdamme tietoa iskujemme turvallisuusriskeistä melkein päivittäin Suomen kanssa (Ukraine's envoy: we share strike-risk information with Finland almost daily, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20259564",
+      "language": "fi",
+      "published_at": "2026-11-29T02:58:00+08:00",
+      "accessed_at": "2026-11-29T05:58:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Strikes on oil refineries cut Russian diesel sales threefold",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065136/",
+      "language": "en",
+      "published_at": "2026-11-28T23:08:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "'Over 30 killed' — Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+      "language": "en",
+      "published_at": "2026-11-29T02:29:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Polonia pregătește noi măsuri de apărare la granița cu Ucraina și Belarus (Poland prepares new defence measures on its Ukraine and Belarus borders, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/polonia-pregateste-noi-masuri-de-aparare-la-granita-cu-ucraina-si-belarus-cum-ar-putea-functiona-zona-de-interdictie-aeriana-4055775",
+      "language": "ro",
+      "published_at": "2026-11-28T13:00:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Republica Moldova își modernizează apărarea aeriană cu ajutor german (Moldova modernises its air defence with German help, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/republica-moldova-isi-modernizeaza-apararea-aeriana-cu-ajutor-german-ce-presupune-noul-sistem-antidrone-de-20-milioane-euro-4056737",
+      "language": "ro",
+      "published_at": "2026-11-28T13:08:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Russia Accuses Latvia of Obstructing Grain Transit, Aiding Ukrainian Drone Attacks",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/11/27/russia-accuses-latvia-of-obstructing-grain-transit-aiding-ukrainian-drone-a812399",
+      "language": "en",
+      "published_at": "2026-11-28T00:33:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Media advisory - Foreign Affairs Council (Trade) 30 November 2026",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/media-advisory-foreign-affairs-council-trade-of-30-november-2026/",
+      "language": "en",
+      "published_at": "2026-11-28T00:10:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Hungary reportedly lifts entry ban on Ukraine's drone forces commander",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/hungary-reportedly-lifts-entry-ban-on-ukraines-drone-forces-commander/",
+      "language": "en",
+      "published_at": "2026-11-28T20:23:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "'Normal staffing issue' — IAEA chief dismisses criticism over appointment of sanctioned Russian as deputy",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/normal-staffing-issue-iaea-chief-deflects-criticism-over-appointment-of-sanctioned-russian-as-deputy/",
+      "language": "en",
+      "published_at": "2026-11-28T10:12:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Россия и КНДР подписали протокол о развитии двусторонних отношений (Russia and the DPRK sign a protocol on developing bilateral relations, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97134",
+      "language": "ru",
+      "published_at": "2026-11-28T23:59:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Franța accelerează producția de arme antidronă după incidente la baze militare și instalații nucleare (France speeds up anti-drone production, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ue/franta-accelereaza-productia-de-arme-antidrona-dupa-incidente-la-baze-militare-si-instalatii-nucleare-4057325",
+      "language": "ro",
+      "published_at": "2026-11-29T04:41:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Zelenskyy sanctions Russian drone makers and military industry suppliers",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065138/",
+      "language": "en",
+      "published_at": "2026-11-28T23:34:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Волинь: реактивний БпЛА курсом на Ковель (Volyn: jet-powered drone heading for Kovel, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/100125",
+      "language": "uk",
+      "published_at": "2026-11-29T05:12:00+08:00",
+      "accessed_at": "2026-11-29T05:45:00+08:00"
+    }
+  ],
+  "published_at": "2026-11-29T05:43:53+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 4,
+        "baseline_monthly": 13
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1816,
+    "source_count": 22,
+    "source_category_count": 7
+  }
+}

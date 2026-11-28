@@ -349,6 +349,11 @@
           "date": "2026-11-28",
           "probability": 5,
           "note": "We found no reported sabotage or armed crossing at the Kaliningrad border through 27 November. Two days remain."
+        },
+        {
+          "date": "2026-11-29",
+          "probability": 3,
+          "note": "We found no reported sabotage or armed crossing at the Kaliningrad border through 28 November. One day remains."
         }
       ],
       "status": "open",
@@ -480,6 +485,11 @@
           "date": "2026-11-24",
           "probability": 97,
           "note": "Another ministry-reported drone entry on 23 November adds to a November count that already looks above 10."
+        },
+        {
+          "date": "2026-11-29",
+          "probability": 98,
+          "note": "NewsMaker reports that Moldova's ministry called the 28 November drone its 20th violation in November. We resolve once we open the ministry's own text."
         }
       ],
       "status": "open",
@@ -591,6 +601,11 @@
           "date": "2026-11-28",
           "probability": 25,
           "note": "We still find no Finnish statement confirming a drone violation on 11 November. Two days remain."
+        },
+        {
+          "date": "2026-11-29",
+          "probability": 15,
+          "note": "We still find no Finnish statement confirming a drone violation on 11 November, with one day left before the deadline."
         }
       ],
       "status": "open",
@@ -854,6 +869,11 @@
           "date": "2026-11-24",
           "probability": 97,
           "note": "Local media citing Moldova's defence ministry report a drone entry on 23 November, a third qualifying day. We will resolve once we open the ministry's text."
+        },
+        {
+          "date": "2026-11-29",
+          "probability": 98,
+          "note": "Another ministry-reported drone entry on 28 November, per NewsMaker, adds a further qualifying day."
         }
       ],
       "status": "open",
@@ -967,6 +987,11 @@
           "date": "2026-11-27",
           "probability": 55,
           "note": "Wadephul's call to limit the conflict and Trump's edit of the NATO statement may slow Ukraine's Baltic sea-drone strikes."
+        },
+        {
+          "date": "2026-11-29",
+          "probability": 60,
+          "note": "Ukraine's ambassador to Finland told Yle he expects more strikes on Russian vessels in the Baltic, despite allied calls for restraint."
         }
       ],
       "status": "open",
