@@ -354,6 +354,11 @@
           "date": "2026-11-29",
           "probability": 3,
           "note": "We found no reported sabotage or armed crossing at the Kaliningrad border through 28 November. One day remains."
+        },
+        {
+          "date": "2026-11-30",
+          "probability": 2,
+          "note": "We found no reported sabotage or armed crossing at the Kaliningrad border through 29 November. The final day is under way; we resolve tomorrow."
         }
       ],
       "status": "open",
@@ -606,6 +611,11 @@
           "date": "2026-11-29",
           "probability": 15,
           "note": "We still find no Finnish statement confirming a drone violation on 11 November, with one day left before the deadline."
+        },
+        {
+          "date": "2026-11-30",
+          "probability": 5,
+          "note": "We still find no Finnish statement confirming a drone violation on 11 November. The deadline is today; we resolve tomorrow."
         }
       ],
       "status": "open",
@@ -765,6 +775,11 @@
           "date": "2026-11-21",
           "probability": 95,
           "note": "The government formally decided on 20 November to close Narva-1, Narva-2, Koidula, Luhamaa and Saatse from 07:00 on 1 December."
+        },
+        {
+          "date": "2026-11-30",
+          "probability": 97,
+          "note": "ERR reports the Police and Border Guard Board says five land crossings close on 1 December, with traffic up 20–30% beforehand."
         }
       ],
       "status": "open",

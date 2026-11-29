@@ -1,0 +1,920 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29T05:30:00+08:00",
+    "end": "2026-11-30T05:30:00+08:00"
+  },
+  "generated_at": "2026-11-30T06:15:00+08:00",
+  "quiet_day": false,
+  "weekly": true,
+  "title": "Ukrainian drone explodes in Turkey's Rize province; Lavrov says Europe plans war; Poland urges faster shoot-downs; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Turkish local authorities, as cited by Ukrainian media, preliminarily identified a drone that exploded in Rize province overnight on 28–29 November as Ukrainian. The site is about 675 km from Crimea; four houses lost windows and no one was hurt. We have not opened a Turkish official text, so we do not log it yet. Lavrov claimed Europe is planning war with Russia within three to five years. Poland's security chief urged faster rules for downing Russian missiles. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s4",
+    "s6"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the Kh-101s in Poland on 20 November and the drones over Latvia and Lithuania on 1 and 11 November. No one has died on European soil in 12 months. Poland's push for faster engagement and Lavrov's rhetoric leave a rung-4 event unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Three logged incidents in 30 days against a baseline of 13 a month, and no serious incident in 12 months. Neither the Rize crash nor Poland's call for faster engagement rules changes the 20% estimate.",
+        "source_ids": [
+          "s1",
+          "s6"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against 1.7 a month, and one serious incident in 12 months. There was no new incident today, and the GRU-ordered Threod attack keeps the estimate at 35%.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against a baseline of 2 a month, but 11 serious incidents in 12 months, mostly Black Sea ship strikes. There was no new strike today; we hold at 70%.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against 0.7 a month, and no serious incident in 12 months. The UK DWP outage has no state attribution so far; we hold at 10%.",
+        "source_ids": [
+          "s20"
+        ]
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days, and no Russian crossing of a NATO border since 2022. Lavrov's claim that Europe plans war is rhetoric, not force movement; we hold at 3%.",
+        "source_ids": [
+          "s4"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Two losses of off-site power at Zaporizhzhia in 30 days against 0.3 a month, and no serious incident. There is no new IAEA report today; we hold at 3%.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against 0.3 a month. In Gagauzia an independent beat the Socialist candidate, and no government fell; we hold at 10%.",
+        "source_ids": [
+          "s16"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3, because ind-pretext is active and names Estonia after Moscow's 'open war' warning on 24 November. Lavrov again attacked Baltic language policy today. Road crossings with Russia close on 1 December.",
+        "source_ids": [
+          "s5",
+          "s15"
+        ],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1 for continuing rung-1 activity: GPS interference over the Gulf of Finland (ind-gnss-baltic) and Ukrainian strikes on Russian ships nearby, one of which drifted into Finnish waters on 21 November.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. Russian strike routes skirt Tulcea (ind-border-tracks), and a drone hit Larissa 1 inside Romanian waters on 13 November.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. The ministry reports 20 drone violations in November, per NewsMaker, and these are not yet logged pending its own text. Russian routes toward Odesa cross Ștefan Vodă (ind-border-tracks).",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Drone identified as Ukrainian explodes on a tea plantation in Turkey's Rize province",
+      "summary": "Suspilne, citing CNN Türk, reports that local authorities preliminarily identified a drone that exploded overnight on 28–29 November near Çayeli as a Ukrainian FP-1. Windows broke in four houses, and no one was hurt. The site is about 675 km from Crimea. We opened no Turkish official text and do not log it yet.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Poland's security chief urges faster shoot-down rules; ministers say troops would go to the Baltics before Article 5",
+      "summary": "In an interview with Wirtualna Polska, Bartosz Grodecki, head of Poland's National Security Bureau, called for lifting the Polish and allied rules that slow the downing of Russian missiles and drones, including visual identification. Onet, as reported by UK Defence Journal and Yle, says two ministers would send troops to a Baltic state under attack without waiting for Article 5.",
+      "category": "resolve",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8",
+        "s19"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Lavrov claims Europe is planning war with Russia within three to five years",
+      "summary": "In a Vedomosti article published by Russia's Foreign Ministry, Lavrov claims Europe openly plans an armed conflict with Russia within three to five years. In TASS's summary, he also calls Rutte's war-preparation remarks 'complete madness' (translated), criticises Baltic language policies and warns against NATO troops in Ukraine. He offers to host EU consultations in Moscow.",
+      "category": "diplomacy",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Lavrov says Russia does not intend to attack anyone but will respond to direct aggression, and that undermining talks would show Europe's intent to escalate.",
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "HUR claims a strike on the KuibyshevAzot explosives-component plant in Tolyatti; Russia claims 1,017 drones downed",
+      "summary": "Ukraine's military intelligence says its long-range drones hit KuibyshevAzot in Tolyatti overnight into 29 November, causing explosions and a major fire. The Kyiv Independent cites Telegram reports of fires at Tolyattikauchuk, Nizhnekamsk and Kapustin Yar. We opened no Russian official statement on the site, so the strike stays at verification 1.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0096"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claimed 1,017 Ukrainian drones shot down overnight over 20 regions, including Moscow region, and 19 more in daytime over four border regions.",
+      "source_ids": [
+        "s9",
+        "s10",
+        "s11",
+        "s18"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Zelensky says Ukraine is ready for a ceasefire along the current front line",
+      "summary": "The Kyiv Independent reports that Zelensky told Al Jazeera that a ceasefire along the current line would be a 'very big compromise' and that Putin has no intention of withdrawing. Moscow still demands Donbas and has rejected energy and Black Sea truces since the Kerch bridge strikes.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Russia launched about 1,960 drones and 1,600 guided bombs in a week, Kyiv says, with the grid as the main target",
+      "summary": "Zelensky says Russia fired over 1,960 attack drones, more than 1,600 guided bombs and eight missiles in the past week, hitting substations in Vinnytsia, Kirovohrad, Rivne and Kharkiv oblasts. The General Staff says nearly 1,600 of over 1,900 drones from 22 to 28 November were downed or suppressed.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "Independent Stoianoglo beats the Socialist candidate in Gagauzia's run-off",
+      "summary": "NewsMaker reports that Alexandr Stoianoglo, a former prosecutor general running as an independent, won the run-off for bașkan of Gagauzia on 29 November. With 62 of 67 polling stations counted, he had 58.46% against 41.54% for Socialist Party candidate Fiodor Gagauz. Promo-LEX observers reported group voting and photographed ballots.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS reported Moldova's preliminary election-commission figures without comment.",
+      "source_ids": [
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "id": "d8",
+      "headline": "Estonia's five land crossings with Russia close on 1 December",
+      "summary": "ERR reports that the Police and Border Guard Board says traffic at the southeastern crossings rose 20–30% before the closure, but that the border is stable and calm. Saatse, Luhamaa, Koidula and both Narva crossings close, Narva's for at least six months. Rail crossings stay open.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s15"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "The front is little changed. Ukraine's Southern Forces say a strike on a base of Russia's elite Rubicon drone unit in Berdiansk killed over 30 personnel and wounded up to 70. The Kyiv Independent could not verify these figures.",
+      "development_ids": [],
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "HUR claims a hit on KuibyshevAzot in Tolyatti, about 850 km from Ukraine; Russia claims 1,017 drones downed overnight. ASTRA reports Deputy PM Novak acknowledged a fuel deficit.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s9",
+        "s10",
+        "s11",
+        "s18",
+        "s21"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Kyiv counts about 1,960 drones, 1,600 guided bombs and eight missiles in a week, mostly aimed at the grid. Overnight, Russia launched 140 drones; 101 were downed. A strike destroyed grain stocks in Odesa Oblast.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s13",
+        "s14",
+        "s12"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Zelensky offers a ceasefire along the current line, and Moscow still demands Donbas. Lavrov claims Europe plans war within three to five years but offers EU consultations in Moscow.",
+      "development_ids": [
+        "d3",
+        "d5"
+      ],
+      "source_ids": [
+        "s4",
+        "s5",
+        "s12"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "A drone that Turkish local authorities preliminarily identified as a Ukrainian FP-1 exploded in Rize, breaking windows; not logged pending a Turkish official text. Noi.md reports a drone near Crocmaz, Moldova; we could not confirm its date.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "material",
+      "text": "Politico reports that a cyberattack on the UK Department for Work and Pensions took several services offline, and a minister warns of more attacks. We have seen no state attribution, so we do not log it.",
+      "development_ids": [],
+      "source_ids": [
+        "s20"
+      ]
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Estonia closes all five land crossings with Russia on 1 December; the PPA reports traffic up 20–30% and a calm border. Lavrov's claim that Europe plans war with Russia is rhetoric with no reported force movement.",
+      "development_ids": [
+        "d8",
+        "d3"
+      ],
+      "source_ids": [
+        "s15",
+        "s4"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "In Gagauzia's run-off, Stoianoglo (independent) took about 58% against the Socialist candidate. Promo-LEX reported procedural violations; we see no official claim of Russian interference so far.",
+      "development_ids": [
+        "d7"
+      ],
+      "source_ids": [
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Poland's security chief Grodecki wants Polish and allied identification rules lifted so Russian missiles can be downed faster. Onet reports that ministers would send troops to the Baltics before Article 5.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8",
+        "s19"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0096",
+      "date": "2026-11-28",
+      "target_name": "KuibyshevAzot chemical plant, Tolyatti",
+      "target_type": "defence_industry",
+      "region": "Samara Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 850,
+      "weapon": "drone",
+      "weapon_detail": "HUR long-range drones",
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "HUR said its long-range drones struck KuibyshevAzot in Tolyatti overnight into 29 November, reporting numerous explosions and a major fire. It says the plant makes raw materials for explosives and polyamides for missiles. We opened no Russian official source naming the site.",
+      "sources": [
+        {
+          "title": "Уражено «КуйбишевАзот» — деталі deepstrike операції ГУР на росії (KuibyshevAzot hit: details of HUR's deep-strike operation in Russia, translated)",
+          "outlet": "Ukrainian military intelligence HUR (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/DIUkraine/10054",
+          "published_at": "2026-11-29T19:20:00+08:00"
+        },
+        {
+          "title": "Ukrainian intelligence strikes Russian explosives component maker with long-range drones",
+          "outlet": "Ukrainska Pravda",
+          "category": "ua_independent",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065207/",
+          "published_at": "2026-11-29T19:50:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-11-30",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Airspace stays at three logged incidents in 30 days against a 90-day baseline of 13 a month. That is an undercount, because Moldovan, Polish and Latvian cases still await primary texts.\n\nToday's European event is in Turkey, not on the eastern flank. Suspilne, citing CNN Türk, reports that local authorities preliminarily identified a drone that exploded on a tea plantation in Çayeli, Rize, overnight on 28–29 November as a Ukrainian FP-1. Windows broke in four houses, and no one was hurt. The Kyiv Independent puts the site about 675 km from Crimea. We have opened only Ukrainian outlets and no Turkish official text, so we do not log it yet. We assess it likely (70%) that Russian electronic warfare or a navigation fault diverted the drone, as with earlier crashes on Turkey's Black Sea coast. A1 and A3 concern Russian munitions, so this does not test them. It does show that war munitions now reach NATO soil from both sides.\n\nMoscow's signal is rhetorical. In a Vedomosti article published by the Foreign Ministry, Lavrov claims Europe openly plans an armed conflict with Russia within three to five years. He says Russia will attack no one but will respond to direct aggression. TASS adds that he attacked Baltic language policies. We read this as wedge messaging aimed at European participation in talks, not a new threat. ind-pretext stays active without fresh escalation, and Estonia stays at high (4).\n\nWarsaw is hardening. Bartosz Grodecki, head of Poland's National Security Bureau, called for lifting Polish and allied rules that slow the downing of Russian missiles and drones. UK Defence Journal, citing Onet, reports two ministers saying Poland would send troops to a Baltic state under attack without waiting for Article 5. We assess this makes the next incursion more likely to end in a shoot-down. It does not move the airspace odds of a serious incident, which stay highly unlikely (20%).\n\nOn the ceasefire paradox, Zelensky says Ukraine is ready for a ceasefire along the current line, while Moscow still demands Donbas. No truce is near, so near-term and medium-term risk are both unchanged. All five assumptions remain in force.",
+    "change_my_mind": "We would raise the next-rung odds if a Russian drone or missile struck within a kilometre of homes in Poland, Romania or Moldova. We would also raise them if Russia turned Lavrov's rhetoric into a specific demand or threat against a Baltic state.",
+    "competing_explanations": [
+      {
+        "subject": "Drone explosion near Çayeli, Rize, Turkey, 28–29 November",
+        "hypotheses": [
+          {
+            "label": "Ukrainian drone diverted by jamming or fault",
+            "assessment": "Local authorities point to a Ukrainian FP-1. Russian electronic warfare has pushed Ukrainian long-range drones off course over the Baltics before, and the Black Sea route to Russian targets passes near Turkey.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Misidentified Russian or other drone",
+            "assessment": "The identification is preliminary and comes via media. Russian Gerbera decoys have fallen in Turkey before, so the forensic result could still change the origin.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-014",
+      "probability": 2,
+      "note": "We found no reported sabotage or armed crossing at the Kaliningrad border through 29 November. The final day is under way; we resolve tomorrow."
+    },
+    {
+      "id": "F-2026-021",
+      "probability": 5,
+      "note": "We still find no Finnish statement confirming a drone violation on 11 November. The deadline is today; we resolve tomorrow."
+    },
+    {
+      "id": "F-2026-027",
+      "probability": 97,
+      "note": "ERR reports the Police and Border Guard Board says five land crossings close on 1 December, with traffic up 20–30% beforehand."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct impact is on demand for interceptors. Poland's security chief wants faster engagement of Russian missiles, and Zelensky held a call on unfulfilled air-defence pledges. Both add to European and Ukrainian demand for Patriot and NASAMS rounds that Taiwan is also waiting for, which could lengthen Taiwan's delivery queue at the margin. The Rize crash is a lesson for Taiwan's defence: long-range one-way drones diverted by jamming can fall on third countries. Taiwan's own strike and counter-drone planning should account for spillover onto neighbours such as Japan or the Philippines. Lavrov's claim that Europe is planning war is aimed partly at dividing Western audiences. Beijing will be watching whether it slows European rearmament.",
+  "next_72h": [
+    {
+      "date": "2026-12-01",
+      "event": "Estonia closes all five land crossings with Russia.",
+      "why": "It tests the Russian reaction and ind-pretext, and resolves F-2026-027."
+    },
+    {
+      "date": "2026-12-01",
+      "event": "Romania's National Day military parade in Bucharest.",
+      "why": "A high-visibility date while Russian drone routes skirt Tulcea."
+    },
+    {
+      "date": "2026-12-02",
+      "event": "F-2026-002, on a NATO drone shoot-down over Romania, reaches its resolution date.",
+      "why": "It checks our airspace calibration for Romania."
+    },
+    {
+      "date": "2026-12-01",
+      "event": "Moldova's election commission publishes final Gagauzia results.",
+      "why": "It confirms whether the Socialist candidate's loss stands or is contested."
+    }
+  ],
+  "weekly_outlook": {
+    "medium_term": {
+      "question": "Will a Russian drone, missile or debris kill anyone on the land territory of a NATO or EU member state between 2 November 2026 and 2 November 2027?",
+      "estimate": {
+        "probability": 40,
+        "term": "realistic_possibility",
+        "confidence": "low"
+      },
+      "text": "We hold this at a realistic possibility (40%). Russian drones and missiles enter NATO or Moldovan airspace several times a month: three Kh-101s came down in Poland on 20 November, and NewsMaker reports that Moldova's ministry counts 20 drone violations in November. None has killed anyone on NATO land since Przewodów in 2022, and that case involved a Ukrainian interceptor. Zelensky says Russia's winter grid campaign now runs at about 1,960 drones a week. That keeps strike routes close to the Polish, Romanian and Moldovan borders. Grodecki's push to shorten identification rules could bring more shoot-downs. That would keep more debris over open ground, but it would also bring more intercepts over towns. Poland's planned no-fly zone points the same way. We would raise the estimate on a strike within a kilometre of homes in Poland or Romania, and lower it if winter raids shift east or a truce holds."
+    },
+    "long_term": {
+      "question": "Will Russia carry out a deliberate, attributable armed attack on the territory of a NATO member by 2 November 2030?",
+      "estimate": {
+        "probability": 20,
+        "term": "highly_unlikely",
+        "confidence": "low"
+      },
+      "text": "We hold this at highly unlikely (20%). Lavrov now claims that Europe is planning war within three to five years. European intelligence services have publicly warned of the reverse: Russia could be ready to test NATO later this decade once its forces regenerate. A deliberate attack would most likely need two things. One is a ceasefire that frees Russian forces, as A5 warns. The other is doubt about US commitment, which ind-us-posture tracks after this year's US drawdown in Romania. Poland's reported readiness to send troops to the Baltics without waiting for Article 5 raises the cost of a limited grab. So do Estonia's border closure and European rearmament. We would raise the estimate if a ceasefire were followed by redeployments toward Finland or the Baltics, or if the US cut forces in Europe further."
+    },
+    "assumptions_check": [
+      {
+        "id": "A1",
+        "status": "holds",
+        "note": "No deliberate, attributable Russian attack on NATO territory this week; Lavrov repeated that Russia will attack no one but will answer direct aggression.",
+        "text": "Russia avoids deliberate, attributable armed attacks on NATO territory while its main force is committed in Ukraine."
+      },
+      {
+        "id": "A2",
+        "status": "holds",
+        "note": "No US statement this week changed Article 5 commitments. Kushner's praise of Putin worries Kyiv but does not touch allied defence.",
+        "text": "The United States remains committed to defending NATO allies under Article 5."
+      },
+      {
+        "id": "A3",
+        "status": "holds",
+        "note": "This week's Moldovan, Latvian and Turkish cases fit strike spillover or diverted drones, not preparation for an invasion.",
+        "text": "Most airspace incidents are spillover from strikes on Ukraine or deliberate probes below the threshold of attack, not preparation for an invasion."
+      },
+      {
+        "id": "A4",
+        "status": "holds",
+        "note": "The IISS study reported on 27 November found arson and explosives attacks rising despite arrests, and the Threod case shows GRU tasking continues.",
+        "text": "Russia's covert campaign in Europe (sabotage, cables, jamming) continues regardless of battlefield or diplomatic developments."
+      },
+      {
+        "id": "A5",
+        "status": "holds",
+        "note": "No truce exists. Zelensky offers a ceasefire on current lines, but Moscow demands Donbas, so the paradox is not yet tested.",
+        "text": "A ceasefire in Ukraine would lower near-term incident risk but raise medium-term risk as Russian forces reconstitute near NATO borders."
+      }
+    ],
+    "calibration_note": "No forecast resolved this week. F-2026-014 and F-2026-021 expire on 30 November and look set to resolve no; we opened both above their base rates (15 against 5, and 60 against 55), which will cost us. F-2026-003, -017, -023, -029, -031 and -034 look set to resolve yes once we open primary texts. Five of those six opened above their base rates, and F-2026-029 opened level with its base rate. Net calibration looks favourable."
+  },
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 140,
+      "unit": "count",
+      "period": "night of 28–29 Nov",
+      "source_ids": [
+        "s12"
+      ],
+      "note": "Ukrainian Air Force figure, via the Kyiv Independent."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 101,
+      "unit": "count",
+      "period": "night of 28–29 Nov",
+      "source_ids": [
+        "s12"
+      ],
+      "note": "Ukrainian Air Force figure, via the Kyiv Independent."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 1,
+      "unit": "count",
+      "period": "night of 28–29 Nov",
+      "source_ids": [
+        "s9"
+      ],
+      "note": "KuibyshevAzot logged; other reported fires were unclaimed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Apparent Ukrainian drone crashes in Turkey, media reports",
+      "outlet": "The Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/apparent-ukrainian-drone-crashes-in-turkey-media-reports/",
+      "language": "en",
+      "published_at": "2026-11-29T21:11:00+02:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Drone believed to be Ukrainian crashes in Türkiye: windows shattered in four houses – photos",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065241/",
+      "language": "en",
+      "published_at": "2026-11-29T18:37:00+02:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Уночі в турецькій провінції Різе впав дрон (Overnight a drone fell in Turkey's Rize province, translated)",
+      "outlet": "Suspilne News (Telegram)",
+      "category": "ua_independent",
+      "url": "https://t.me/suspilnenews/80073",
+      "language": "uk",
+      "published_at": "2026-11-30T02:06:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Статья Министра иностранных дел России С.В.Лаврова «Европа и украинское урегулирование» (Lavrov article 'Europe and the Ukrainian settlement', translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97192",
+      "language": "ru",
+      "published_at": "2026-11-30T05:04:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Главное из заявлений Сергея Лаврова в статье для газеты «Ведомости» (Key points of Lavrov's Vedomosti article, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408188",
+      "language": "ru",
+      "published_at": "2026-11-30T05:15:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Polish national security chief calls for end to restrictions on shooting down Russian missiles",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/",
+      "language": "en",
+      "published_at": "2026-11-30T01:12:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Poland ready to send troops against Russia without NATO",
+      "outlet": "UK Defence Journal",
+      "category": "intl_press",
+      "url": "https://ukdefencejournal.org.uk/poland-ready-to-send-troops-against-russia-without-nato/",
+      "language": "en",
+      "published_at": "2026-11-30T00:52:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Polonia s-ar implica militar pentru a ajuta balticii, fără să aștepte invocarea Articolului 5 (Poland would intervene militarily to help the Baltics without waiting for Article 5, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/polonia-s-ar-implica-militar-pentru-a-ajuta-balticii-fara-sa-astepte-invocarea-articolului-5-in-cazul-unei-provocari-armate-rusesti-4057637",
+      "language": "ro",
+      "published_at": "2026-11-29T20:19:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Уражено «КуйбишевАзот» — деталі deepstrike операції ГУР на росії (KuibyshevAzot hit: details of HUR's deep-strike operation, translated)",
+      "outlet": "Ukrainian military intelligence HUR (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/DIUkraine/10054",
+      "language": "uk",
+      "published_at": "2026-11-29T19:20:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Ukrainian intelligence strikes Russian explosives component maker with long-range drones",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065207/",
+      "language": "en",
+      "published_at": "2026-11-29T19:50:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Russia claims over 1,000 Ukrainian drones downed in one night as fires rage across industrial towns",
+      "outlet": "The Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+      "language": "en",
+      "published_at": "2026-11-29T17:03:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Ukraine war latest: Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
+      "outlet": "The Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+      "language": "en",
+      "published_at": "2026-11-30T01:56:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "За цей тиждень Росія випустила по Україні понад 1960 ударних дронів (This week Russia launched over 1,960 attack drones at Ukraine, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22033",
+      "language": "uk",
+      "published_at": "2026-11-29T16:34:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Тиждень на захисті неба: майже 1 600 шахедів не долетіли до цілей (A week defending the sky: almost 1,600 Shaheds failed to reach targets, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43025",
+      "language": "uk",
+      "published_at": "2026-11-29T22:59:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Traffic increases at Estonia's southeastern border crossings before closure",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610210431/traffic-increases-at-estonia-s-southeastern-border-crossings-before-closure",
+      "language": "en",
+      "published_at": "2026-11-29T19:34:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Александр Стояногло победил на выборах башкана Гагаузии (Alexandr Stoianoglo wins Gagauzia bașkan election, translated)",
+      "outlet": "NewsMaker (Moldova)",
+      "category": "eu_regional_press",
+      "url": "https://newsmaker.md/ru/aleksandr-stoyanoglo-pobedil-na-vyborah-bashkana-gagauzii",
+      "language": "ru",
+      "published_at": "2026-11-30T05:15:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Стояногло сохраняет лидерство на выборах главы Гагаузской автономии (Stoianoglo keeps the lead in Gagauzia election, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408184",
+      "language": "ru",
+      "published_at": "2026-11-30T04:38:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "В течение дня дежурными силами ПВО уничтожены 19 украинских БПЛА (Air defences destroyed 19 Ukrainian drones during the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69466",
+      "language": "ru",
+      "published_at": "2026-11-30T01:20:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Puolalaisministeri: Jos Venäjä hyökkäisi Baltian maihin, Puolan armeija tulisi heti avuksi (Polish minister: if Russia attacked the Baltics, Poland's army would help at once, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20259609?origin=rss",
+      "language": "fi",
+      "published_at": "2026-11-30T00:17:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Expect more frequent cyberattacks, warns minister after UK government hack",
+      "outlet": "Politico Europe",
+      "category": "intl_press",
+      "url": "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "language": "en",
+      "published_at": "2026-11-29T20:47:00+08:00",
+      "accessed_at": "2026-11-30T06:15:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Novak acknowledges a fuel deficit in Russia (translated summary of ASTRA post)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/s/astrapress/132552",
+      "language": "ru",
+      "published_at": "2026-11-29",
+      "accessed_at": "2026-11-30T06:30:00+08:00"
+    }
+  ],
+  "published_at": "2026-11-30T05:45:33+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 3,
+        "baseline_monthly": 13
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1984,
+    "source_count": 21,
+    "source_category_count": 7
+  }
+}
