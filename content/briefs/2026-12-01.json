@@ -1,0 +1,845 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "window": {
+    "start": "2026-11-30T05:30:00+08:00",
+    "end": "2026-12-01T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-01T06:15:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Estonia shuts its road border with Russia; Kremlin voices regret; Poland ties monument attacks to Russia; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Estonia closed its five road crossings with Russia for at least six months. TASS reports that Peskov said people on both sides will suffer and that contacts with Tallinn have effectively ceased. Poland's special-services coordinator says Russian intelligence paid five young Ukrainians to deface monuments, and that their tasks included offers of arson and assault. We will log the case once we open the ABW's own text. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s3",
+    "s5"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the Kh-101s in Poland on 20 November and the drones over Lithuania and Latvia on 11 November. No one has died on European soil in 12 months. The Kremlin answered Estonia's closure with regret, not threats, so a rung-4 event stays unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against a baseline of 13 a month, and no serious incident in 12 months. We found no new incursion in the window, so we hold at 20%.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against 1.7 a month, and one serious incident in 12 months. The Polish detentions show recruitment continues but involve no attack on infrastructure, so we hold at 35%.",
+        "source_ids": [
+          "s5"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against 2 a month, but 11 serious incidents in 12 months, mostly Black Sea ship strikes. Merz's call for restraint does not change the estimate; we hold at 70%.",
+        "source_ids": [
+          "s14"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against 0.7 a month, and no serious incident in 12 months. We could not verify reports of a Czech portal outage, so we hold at 10%.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days, and no Russian crossing of a NATO border since 2022. Estonia's closure drew Kremlin regret, not force movements, so we hold at 3%.",
+        "source_ids": [
+          "s3"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Two losses of off-site power at Zaporizhzhia in 30 days against 0.3 a month, and no serious incident. There is no new IAEA report on Ukraine, so we hold at 3%.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against 0.3 a month. Zelensky's claim of Russian destabilisation plans for the Baltics has no detail, and no decision was blocked, so we hold at 10%.",
+        "source_ids": [
+          "s9"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3, because ind-pretext is active and names Estonia after Moscow's 'open war' warning on 24 November. Road crossings closed and the Kremlin says contacts with Tallinn have effectively ceased.",
+        "source_ids": [
+          "s1",
+          "s3"
+        ],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1 for continuing rung-1 activity: GPS interference over the Gulf of Finland (ind-gnss-baltic) and Ukrainian strikes on Russian ships nearby.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. Russian strike routes skirt Tulcea (ind-border-tracks), and a drone hit Larissa 1 inside Romanian waters on 13 November.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. NewsMaker reports 20 ministry-recorded drone violations in November, which are not yet logged pending the ministry's own text (ind-border-tracks).",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Estonia closes its five road crossings with Russia; the Kremlin voices regret and says contacts have ceased",
+      "summary": "The Kyiv Independent reports that Estonia shut both Narva crossings, Koidula, Luhamaa and Saatse for at least six months. Foreign Minister Tsahkna cited Russia's 'growing campaign of sabotage'. ERR quotes Interior Minister Taro as saying there will be no exceptions. TASS reports that Peskov said people on both sides would suffer and that contacts with Tallinn have effectively ceased.",
+      "category": "military_pressure",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Peskov called the closure a continuation of Tallinn's 'unfriendly policy'. He said Moscow can only express regret and can do little while contacts with Estonia and Europe are absent.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Poland says Russian intelligence paid five Ukrainians to deface monuments, with offers of arson and assault",
+      "summary": "The Kyiv Post reports that coordinator Tomasz Siemoniak announced on 30 November the detention of five Ukrainians aged 17 to 21. He says Telegram recruiters paid up to $500 a job for pro-UPA slogans on memorials in five cities, and that tasks included offers of arson and assault.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Russian former soldier detained near rail tracks in Słubice with photos of rail sites and military equipment",
+      "summary": "TVP Info and RMF24 report that a rail-protection patrol detained a Russian citizen, said to be a former soldier, near tracks in Słubice on the German border. His phone reportedly held photos of rail facilities and military equipment. He had been ordered to leave Poland. No charges or Russian state link have been announced, so we do not log the case.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Zelensky claims Russia plans new destabilisation in the Baltics; first trilateral talks with the US European commander",
+      "summary": "After a briefing from HUR chief Ivashchenko, Zelensky said Ukrainian intelligence has information on new Russian attempts to destabilise the Baltic states and Central Asia, without giving details. He separately reported a first trilateral meeting on security guarantees with General Grynkewich, the US commander in Europe, and advisers to von der Leyen and Costa.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s9",
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Ukraine claims hits on hangars, a fuel tank and an Osa system at Yeysk airfield",
+      "summary": "Ukraine's General Staff says its forces struck Yeysk airfield in Krasnodar Krai on 29 November and overnight into 30 November. It claims hits on aircraft hangars, a fuel tank and an Osa air-defence system, and says the damage is still being assessed. We opened no Russian official source naming the site, so the strike stays at verification 1.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0097"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claimed that 41 Ukrainian fixed-wing drones were downed in daytime on 30 November over Belgorod, Bryansk, Kursk and Orel regions and Crimea.",
+      "source_ids": [
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Merz warns Ukraine not to widen the war with strikes on Russian ships",
+      "summary": "Politico reports that Chancellor Merz said Ukrainian attacks on Russian ships in the Mediterranean and the Baltic may be 'legitimate' but 'we do not want it'. Reuters sources say the Russian ship Baltic Leader may have sunk off Egypt after a drone attack.",
+      "category": "maritime",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s14",
+        "s19"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "No major territorial change. The General Staff reports 93 clashes and 126 guided bombs on 30 November. The Kyiv Independent reports that a Russian mechanised assault was repelled in Zaporizhzhia Oblast, an early sign of a winter offensive on the Huliaipole axis.",
+      "development_ids": [],
+      "source_ids": [
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims hits at Yeysk airfield. Kaluga's governor says a drone strike on an industrial site killed one man. HUR claims it has hit Russia's 20 largest refineries since January.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s12",
+        "s13",
+        "s15",
+        "s9"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Ukraine's Air Force tracked jet-powered Russian drones toward Kyiv, Kharkiv, Zaporizhzhia, Dnipro and Zhytomyr regions as the window closed. Overnight totals were not yet published. We saw no tracks near the Polish, Romanian or Moldovan borders.",
+      "development_ids": [],
+      "source_ids": [
+        "s23",
+        "s16"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Zelensky reports a first trilateral meeting on security guarantees with the US European commander and EU advisers, and says a high-level Ukraine–US meeting is being prepared. No truce is in view.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Siemoniak says five Ukrainians defaced monuments on Russian orders; not logged until we open the ABW text. A Russian former soldier was detained near rail tracks in Słubice, uncharged.",
+      "development_ids": [
+        "d2",
+        "d3"
+      ],
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Merz told Kyiv he does not want strikes on Russian ships. The Baltic Leader's possible sinking off Egypt is outside European waters, so we do not log it.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s14",
+        "s19"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Estonia's five road crossings with Russia are closed for at least six months, and ERR reports that the last day passed peacefully. The Kremlin voiced regret, and we saw no reported Russian force movement in response.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s3",
+        "s20"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Zelensky claims Ukrainian intelligence sees new Russian destabilisation plans for the Baltic states and offers to share them with partners. Poland's case shows Russia recruiting migrants to inflame Polish–Ukrainian tension.",
+      "development_ids": [
+        "d4",
+        "d2"
+      ],
+      "source_ids": [
+        "s9",
+        "s11",
+        "s5"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "The EU concluded its Integrated Resolve 2026 crisis-response exercise. NATO foreign ministers meet on 2 December, with Estonia's closure and Poland's push for faster intercepts likely on the agenda.",
+      "development_ids": [],
+      "source_ids": [
+        "s21"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0097",
+      "date": "2026-11-29",
+      "target_name": "Yeysk airfield",
+      "target_type": "airbase",
+      "region": "Krasnodar Krai",
+      "occupied_territory": false,
+      "lat": 46.68,
+      "lon": 38.21,
+      "distance_km": 260,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff says its forces struck Yeysk airfield on 29 November and overnight into 30 November. It claims hits on aircraft hangars, a fuel tank and an Osa air-defence system covering the base. We opened no Russian official source naming the site.",
+      "sources": [
+        {
+          "title": "Ангари, пальне і «Оса»: Сили оборони уразили аеродром «Єйськ» (Hangars, fuel and an Osa: Defence Forces hit Yeysk airfield, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43030",
+          "published_at": "2026-11-30T18:50:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-01",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no new incursion in the window. Airspace stays at two logged incidents in 30 days against a 90-day baseline of 13 a month. That is an undercount, because Moldovan, Polish and Latvian cases still await primary texts.\n\nThe day's main event is Estonia's border closure. The Kyiv Independent reports that all five road crossings closed for at least six months. Foreign Minister Tsahkna called the closure a political message about Russia's 'growing campaign of sabotage'. TASS reports that Peskov voiced regret and said people on both sides would suffer and that contacts with Tallinn have effectively ceased. We read the tone as restrained: regret, not a threat. That fits A1. But the closure removes a channel while the 24 November 'open war' warning stands, so ind-pretext stays active and Estonia stays at high (4). We assess that any Russian retaliation is likelier to be informational or hybrid, such as pressure on Narva residents or probes on the Narva river, than military.\n\nThe covert campaign keeps its tempo, consistent with A4. The Kyiv Post reports that Siemoniak said Russian intelligence paid five Ukrainians aged 17 to 21 to deface monuments in five cities, and that the offers included arson and assault. We will log the case once we open the ABW text; it all but settles F-2026-020. Police detained a Russian former soldier near rail tracks in Słubice, but no charges or Russian link have been stated. Sabotage stays unlikely (35%).\n\nZelensky claims Russia plans new destabilisation in the Baltics but gives no detail. We treat this as a claim that fits ind-pretext and adds nothing observable.\n\nOn the ceasefire paradox, Zelensky held a first trilateral meeting on security guarantees with General Grynkewich and EU advisers, but no truce is near. Near-term and medium-term risk are both unchanged. Merz's call for restraint may slow Ukraine's Baltic ship strikes at the margin. All five assumptions remain in force.",
+    "change_my_mind": "We would raise the next-rung odds if Russia answered Estonia's closure with force movements near Narva, Russian border-guard action on the river, or a specific threat. We would also raise them if a Russian drone or missile struck near homes in Poland, Romania or Moldova.",
+    "competing_explanations": [
+      {
+        "subject": "Russian former soldier detained near rail tracks in Słubice, 30 November",
+        "hypotheses": [
+          {
+            "label": "Reconnaissance for a Russian-tasked rail plot",
+            "assessment": "Photos of rail sites and military equipment fit the reconnaissance pattern seen before the 2025 Mika rail sabotage. Russian services recruit people already in Poland.",
+            "estimate": {
+              "probability": 40,
+              "term": "realistic_possibility",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Unrelated overstayer with no state tasking",
+            "assessment": "No charges, no Russian link stated, and he was already under a removal order. The photos may be personal or from Ukraine, as RMF24 suggests.",
+            "estimate": {
+              "probability": 55,
+              "term": "likely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [
+    {
+      "id": "F-2026-038",
+      "question": "Will Estonia suspend rail traffic across its border with Russia between 1 December 2026 and 28 February 2027?",
+      "resolution_criteria": "Yes if the Estonian government, Interior Ministry or Police and Border Guard Board announces that passenger or freight rail traffic across the Estonia–Russia border is suspended, with the suspension taking effect between 1 December 2026 and 28 February 2027.",
+      "resolves_by": "2027-02-28",
+      "horizon": "90d",
+      "pathway": "military_pressure",
+      "probability": 10,
+      "base_rate": 10,
+      "base_rate_note": "Finland kept its rail freight link open for months after closing road crossings in 2023. Estonia left rail open on 1 December and says it would close it only if security worsens."
+    }
+  ],
+  "forecast_updates": [
+    {
+      "id": "F-2026-020",
+      "probability": 97,
+      "note": "The Kyiv Post reports that Siemoniak announced detentions on 30 November of five Ukrainians acting on Russian orders. We resolve once we open the ABW's own text."
+    },
+    {
+      "id": "F-2026-002",
+      "probability": 5,
+      "note": "We found no shoot-down over Romania since 2 November. The question resolves tomorrow."
+    }
+  ],
+  "forecast_resolutions": [
+    {
+      "id": "F-2026-014",
+      "outcome": "no",
+      "note": "We found no Polish report of sabotage, attempted sabotage or an armed crossing at the Kaliningrad border between 3 and 30 November. Polish cases announced in the period concerned monuments and other sites inland.",
+      "source_id": "s6"
+    },
+    {
+      "id": "F-2026-021",
+      "outcome": "no",
+      "note": "By the 30 November deadline, Finland had only voiced suspicion of a drone violation on 11 November. We found no Finnish statement confirming one.",
+      "source_id": "s18"
+    },
+    {
+      "id": "F-2026-027",
+      "outcome": "yes",
+      "note": "The Kyiv Independent and ERR report that Estonia closed the Narva, Koidula, Luhamaa and Saatse road crossings to all traffic from 1 December. The interior minister says there will be no exceptions.",
+      "source_id": "s1"
+    }
+  ],
+  "assumption_updates": [],
+  "taiwan": "The most direct effect is on interceptor supply. Zelensky says Kyiv passed its anti-ballistic air-defence needs to the US commander in Europe. TASS amplifies a Daily Telegraph report that Ukraine has only a few Patriot interceptors left. More European and Ukrainian demand for PAC-3 rounds could lengthen Taiwan's delivery queue at the margin. On China's calculus, Estonia's border closure and Poland's arrests show frontline democracies hardening against hybrid pressure rather than accommodating it. Beijing may read this as a sign that grey-zone coercion of small neighbours carries rising costs. Poland's case is also a counter-intelligence lesson for Taiwan: hostile services use Telegram to hire young migrants cheaply for deniable provocations meant to divide society.",
+  "next_72h": [
+    {
+      "date": "2026-12-02",
+      "event": "NATO foreign ministers meet in Brussels.",
+      "why": "It may show the allied response to Estonia's closure and to Poland's push for intercepts over Ukraine."
+    },
+    {
+      "date": "2026-12-02",
+      "event": "F-2026-002, on a NATO drone shoot-down over Romania, reaches its resolution date.",
+      "why": "It checks our airspace calibration for Romania."
+    },
+    {
+      "date": "2026-12-03",
+      "event": "EU Justice and Home Affairs Council meets on 3–4 December.",
+      "why": "Visa restrictions on Russians may come up; this bears on F-2026-035 and on EU unity."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ua_deep_strikes",
+      "value": 1,
+      "unit": "count",
+      "period": "29–30 Nov",
+      "source_ids": [
+        "s12"
+      ],
+      "note": "Yeysk airfield logged; the Kaluga strike was not claimed by Ukraine."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'",
+      "outlet": "The Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
+      "language": "en",
+      "published_at": "2026-12-01T01:45:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Interior minister: Eastern border closure will not allow exceptions",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610211259/interior-minister-eastern-border-closure-will-not-allow-exceptions",
+      "language": "en",
+      "published_at": "2026-11-30T21:27:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Estonia's border closure, Spanish election results: Kremlin briefing",
+      "outlet": "TASS",
+      "category": "ru_state_media",
+      "url": "https://tass.com/politics/2226963",
+      "language": "en",
+      "published_at": "2026-11-30",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Kremlin Warns of 'Suffering' Ahead of Estonian Border Closure",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/11/30/kremlin-warns-of-suffering-ahead-of-estonian-border-closure-a812407",
+      "language": "en",
+      "published_at": "2026-11-30",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Poland Detains 5 Ukrainians Over Russian-Linked Graffiti as Minister Reveals Arson, Assault Offers",
+      "outlet": "Kyiv Post",
+      "category": "ua_independent",
+      "url": "https://www.kyivpost.com/post/91636",
+      "language": "en",
+      "published_at": "2026-11-30",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Poland detains six in relation to Warsaw monument graffiti on behalf of Russia",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/11/30/poland-detains-six-in-relation-to-warsaw-monument-graffiti-on-behalf-of-russia/",
+      "language": "en",
+      "published_at": "2026-11-30T19:36:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Rosjanin wpadł na torach w Słubicach. Były żołnierz mógł szykować akt sabotażu (Russian caught on the tracks in Słubice; former soldier may have been preparing sabotage, translated)",
+      "outlet": "TVP Info",
+      "category": "eu_regional_press",
+      "url": "https://www.tvp.info/96793404/rosjanin-wpadl-na-torach-w-slubicach-lubuskie-byly-zolnierz-mogl-szykowac-akt-sabotazu-operacja-tor-zlecona-po-aktach-sabotazu-na-kolei-za-ktorymi-stoi-rosja",
+      "language": "pl",
+      "published_at": "2026-11-30T15:08:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Rosjanin, były żołnierz, zatrzymany przy torach w Lubuskiem (Russian former soldier detained by the tracks in Lubuskie, translated)",
+      "outlet": "RMF24",
+      "category": "eu_regional_press",
+      "url": "https://www.rmf24.pl/fakty/polska/news-rosjanin-byly-zolnierz-zatrzymany-przy-torach-w-lubuskiem,nIdn,1028308",
+      "language": "pl",
+      "published_at": "2026-11-30",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Доповідь керівника ГУР Олега Іващенка (Report by HUR chief Oleh Ivashchenko, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22038",
+      "language": "uk",
+      "published_at": "2026-11-30T23:57:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Тристороння зустріч з головнокомандувачем Американських військ в Європі (Trilateral meeting with the commander of US forces in Europe, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22039",
+      "language": "uk",
+      "published_at": "2026-12-01T02:10:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Ambițiile lui Putin depășesc granițele Ucrainei, avertizează Zelenski (Putin's ambitions go beyond Ukraine's borders, Zelensky warns, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/mapamond/ambitiile-lui-putin-depasesc-granitele-ucrainei-avertizeaza-zelenski-statele-baltice-si-asia-centrala-in-vizorul-moscovei-4059509",
+      "language": "ro",
+      "published_at": "2026-12-01T03:08:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Ангари, пальне і «Оса»: Сили оборони уразили аеродром «Єйськ» (Hangars, fuel and an Osa: Defence Forces hit Yeysk airfield, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43030",
+      "language": "uk",
+      "published_at": "2026-11-30T18:50:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "В течение дня перехвачен и уничтожен 41 украинский беспилотный летательный аппарат (41 Ukrainian drones intercepted and destroyed during the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69488",
+      "language": "ru",
+      "published_at": "2026-12-01T01:42:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+      "outlet": "Politico Europe",
+      "category": "intl_press",
+      "url": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "language": "en",
+      "published_at": "2026-11-30T23:50:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Ukrainian drones strike industrial facility in Russian city of Kaluga, killing one person, governor says",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/11/30/ukrainian-drones-strike-industrial-facility-in-russian-city-of-kaluga-killing-one-person-governor-says",
+      "language": "en",
+      "published_at": "2026-11-30T15:09:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Оперативна інформація станом на 22:00 30.11.2026 (Operational update as of 22:00 on 30 November 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43037",
+      "language": "uk",
+      "published_at": "2026-12-01T04:04:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says",
+      "outlet": "The Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-russian-mechanized-assault-repelled-in-zaporizhzhia-oblast-military-says/",
+      "language": "en",
+      "published_at": "2026-12-01T03:03:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Suspicion drone violated Finnish airspace",
+      "outlet": "Ground News (aggregating Yle)",
+      "category": "intl_press",
+      "url": "https://ground.news/article/suspicion-drone-violated-finnish-airspace",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Russian Cargo Ship Possibly Sank Off Egypt's Coast, 3 Sources Say",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/11/30/russian-cargo-ship-possibly-sank-off-egypt-s-coast-3-sources-say-a812415",
+      "language": "en",
+      "published_at": "2026-12-01T04:02:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Photos: Few travelers as Estonia closes land border with Russia",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610210860/photos-few-travelers-as-estonia-closes-land-border-with-russia",
+      "language": "en",
+      "published_at": "2026-11-30T15:04:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "EU Integrated Resolve 2026: EU successfully concludes wide crisis response exercise",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise/",
+      "language": "en",
+      "published_at": "2026-11-30T23:50:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "У Украины осталось несколько ракет-перехватчиков для Patriot, сообщила газета The Daily Telegraph (Ukraine has few Patriot interceptors left, The Daily Telegraph reports, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408366",
+      "language": "ru",
+      "published_at": "2026-12-01T05:25:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Чернігівщина: реактивний БпЛА повз Славутич курсом на Київщину (Chernihiv region: jet drone past Slavutych heading for Kyiv region, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/100809",
+      "language": "uk",
+      "published_at": "2026-12-01T05:22:00+08:00",
+      "accessed_at": "2026-12-01T06:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-01T05:44:28+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 13.3
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1822,
+    "source_count": 23,
+    "source_category_count": 8
+  }
+}

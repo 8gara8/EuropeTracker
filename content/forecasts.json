@@ -37,7 +37,13 @@
       "base_rate": 70,
       "base_rate_note": "Five shoot-down days over Romania between 24 July and 17 October 2026, about 1.2 a month; lowered slightly because two of them came in a single July surge.",
       "opened": "2026-11-02",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-01",
+          "probability": 5,
+          "note": "We found no shoot-down over Romania since 2 November. The question resolves tomorrow."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,
@@ -361,12 +367,18 @@
           "note": "We found no reported sabotage or armed crossing at the Kaliningrad border through 29 November. The final day is under way; we resolve tomorrow."
         }
       ],
-      "status": "open",
-      "resolved_on": null,
-      "resolution_note": null,
-      "resolution_source": null,
-      "brier": null,
-      "brier_base": null
+      "status": "resolved_no",
+      "resolved_on": "2026-12-01",
+      "resolution_note": "We found no Polish report of sabotage, attempted sabotage or an armed crossing at the Kaliningrad border between 3 and 30 November. Polish cases announced in the period concerned monuments and other sites inland.",
+      "resolution_source": {
+        "title": "Poland detains six in relation to Warsaw monument graffiti on behalf of Russia",
+        "outlet": "Notes from Poland",
+        "category": "eu_regional_press",
+        "url": "https://notesfrompoland.com/2026/11/30/poland-detains-six-in-relation-to-warsaw-monument-graffiti-on-behalf-of-russia/",
+        "published_at": "2026-11-30T19:36:00+08:00"
+      },
+      "brier": 0.0004,
+      "brier_base": 0.0025
     },
     {
       "id": "F-2026-015",
@@ -576,6 +588,11 @@
           "date": "2026-11-21",
           "probability": 90,
           "note": "Prosecutors confirmed charges against two Ukrainians acting for Russian intelligence, announced about 19 November. We are checking the detention dates before resolving."
+        },
+        {
+          "date": "2026-12-01",
+          "probability": 97,
+          "note": "The Kyiv Post reports that Siemoniak announced detentions on 30 November of five Ukrainians acting on Russian orders. We resolve once we open the ABW's own text."
         }
       ],
       "status": "open",
@@ -618,12 +635,18 @@
           "note": "We still find no Finnish statement confirming a drone violation on 11 November. The deadline is today; we resolve tomorrow."
         }
       ],
-      "status": "open",
-      "resolved_on": null,
-      "resolution_note": null,
-      "resolution_source": null,
-      "brier": null,
-      "brier_base": null
+      "status": "resolved_no",
+      "resolved_on": "2026-12-01",
+      "resolution_note": "By the 30 November deadline, Finland had only voiced suspicion of a drone violation on 11 November. We found no Finnish statement confirming one.",
+      "resolution_source": {
+        "title": "Suspicion drone violated Finnish airspace",
+        "outlet": "Ground News (aggregating Yle)",
+        "category": "intl_press",
+        "url": "https://ground.news/article/suspicion-drone-violated-finnish-airspace",
+        "published_at": null
+      },
+      "brier": 0.0025,
+      "brier_base": 0.3025
     },
     {
       "id": "F-2026-022",
@@ -782,12 +805,18 @@
           "note": "ERR reports the Police and Border Guard Board says five land crossings close on 1 December, with traffic up 20–30% beforehand."
         }
       ],
-      "status": "open",
-      "resolved_on": null,
-      "resolution_note": null,
-      "resolution_source": null,
-      "brier": null,
-      "brier_base": null
+      "status": "resolved_yes",
+      "resolved_on": "2026-12-01",
+      "resolution_note": "The Kyiv Independent and ERR report that Estonia closed the Narva, Koidula, Luhamaa and Saatse road crossings to all traffic from 1 December. The interior minister says there will be no exceptions.",
+      "resolution_source": {
+        "title": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'",
+        "outlet": "The Kyiv Independent",
+        "category": "ua_independent",
+        "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/",
+        "published_at": "2026-12-01T01:45:00+08:00"
+      },
+      "brier": 0.0009,
+      "brier_base": 0.0625
     },
     {
       "id": "F-2026-028",
@@ -1027,6 +1056,25 @@
       "base_rate": 50,
       "base_rate_note": "Poland has repeatedly imposed eastern-border airspace restrictions at short notice, such as zone EP R134 from September 2026, but new engagement rules need cabinet approval. Raised slightly because the regulation is already submitted.",
       "opened": "2026-11-26",
+      "updates": [],
+      "status": "open",
+      "resolved_on": null,
+      "resolution_note": null,
+      "resolution_source": null,
+      "brier": null,
+      "brier_base": null
+    },
+    {
+      "id": "F-2026-038",
+      "question": "Will Estonia suspend rail traffic across its border with Russia between 1 December 2026 and 28 February 2027?",
+      "resolution_criteria": "Yes if the Estonian government, Interior Ministry or Police and Border Guard Board announces that passenger or freight rail traffic across the Estonia–Russia border is suspended, with the suspension taking effect between 1 December 2026 and 28 February 2027.",
+      "resolves_by": "2027-02-28",
+      "horizon": "90d",
+      "pathway": "military_pressure",
+      "probability": 10,
+      "base_rate": 10,
+      "base_rate_note": "Finland kept its rail freight link open for months after closing road crossings in 2023. Estonia left rail open on 1 December and says it would close it only if security worsens.",
+      "opened": "2026-12-01",
       "updates": [],
       "status": "open",
       "resolved_on": null,
