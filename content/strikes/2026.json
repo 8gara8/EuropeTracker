@@ -3345,6 +3345,66 @@
       "seed": false,
       "added": "2026-12-01",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0098",
+      "date": "2026-11-30",
+      "target_name": "Morozov plant (explosives and solid-propellant charges)",
+      "target_type": "defence_industry",
+      "region": "Leningrad Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 900,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims that overnight into 1 December its forces and the partisan group Chorna Iskra struck the Rostec Morozov plant near St Petersburg. It says the plant makes propellant charges for Iskander-M engines. Results are being clarified, and we found no Russian official confirmation.",
+      "sources": [
+        {
+          "title": "Уражено літак МіГ-31 та завод, що працює на випуск «Іскандерів» (A MiG-31 and a plant working on Iskander production hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43043",
+          "published_at": "2026-12-01T18:35:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-02",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0099",
+      "date": "2026-11-30",
+      "target_name": "Khotilovo airfield (MiG-31 base)",
+      "target_type": "airbase",
+      "region": "Tver Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 550,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims that, on preliminary information, a MiG-31 interceptor was destroyed at Khotilovo airfield overnight into 1 December. We found no Russian official confirmation or imagery.",
+      "sources": [
+        {
+          "title": "Уражено літак МіГ-31 та завод, що працює на випуск «Іскандерів» (A MiG-31 and a plant working on Iskander production hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43043",
+          "published_at": "2026-12-01T18:35:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-02",
+      "updated": null
     }
   ]
 }

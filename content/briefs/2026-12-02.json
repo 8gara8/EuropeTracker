@@ -1,0 +1,940 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "window": {
+    "start": "2026-12-01T05:30:00+08:00",
+    "end": "2026-12-02T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-02T06:10:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Russia pounds Kyiv by day; Germany charges two in Russian plot to kill drone supplier; Moscow warns Destinus staff; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new incursion. Zelensky says Russia struck Kyiv in daylight with 4 ballistic missiles, 36 cruise missiles and nearly 100 drones, killing five people. Poland put its air defences on alert, and drone shrapnel hit the British ambassador's residence. Germany's federal prosecutor has charged two people with spying for Russia to prepare the killing of a drone supplier to Ukraine; we log the plot at attribution 4. Russia's embassy warned that Destinus staff could be targeted. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s2",
+    "s7",
+    "s10"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The highest logged incident in 30 days is the rung-3 Kh-101 incursion into Poland on 20 November. The new German plot is a rung-2 case dated March. Nothing today points to a deadly or deliberate strike on European soil, so the odds of rung 4 hold at 35%."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two incidents in 30 days against a baseline of 13.3 a month, and none serious in 12 months. Tusk's call to shoot down raises the chance of an engagement, not of deaths. Unchanged.",
+        "source_ids": [
+          "s12"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two incidents in 30 days against a baseline of 1.3 a month, and one serious in 12 months. The German charges and NATO's warning confirm the defence-industry targeting already priced in. Unchanged.",
+        "source_ids": [
+          "s10",
+          "s13"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious incidents in 12 months, driven by Black Sea ship strikes; Russia's MoD claims another cargo-ship hit off Odesa. Unchanged.",
+        "source_ids": [
+          "s4"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incidents in 30 days against a baseline of 0.7 a month; nothing new. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No incidents in 30 days and a zero baseline. Estonia's border closure has drawn no military response. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Two Zaporizhzhia power-loss events in 30 days against a baseline of 0.3 a month; no change in readiness. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incidents in 30 days against a baseline of 0.3 a month; nothing new. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "The active pretext indicator names Estonia after Moscow's 'open war' warning of 24 November. The road border with Russia closed on 1 December for at least six months.",
+        "source_ids": [
+          "s15"
+        ],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor: the Baltic GPS-interference indicator is active, and on 21 November Finland suspected a Russian helicopter of entering its airspace.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor: the border-tracks indicator is active, and drones hit shipping inside Romanian waters in November.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor: local media report about 20 ministry-recorded drone violations in November, which are not yet logged pending the ministry's texts.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "DE",
+        "score": 2,
+        "previous_score": null,
+        "reason": "Germany charged two people with preparing a Russian intelligence plot to kill a domestic drone supplier to Ukraine.",
+        "source_ids": [
+          "s10",
+          "s9"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "NL",
+        "score": 2,
+        "previous_score": null,
+        "reason": "Russia's embassy warned that employees of the Dutch firm Destinus could be targeted over Ukrainian strikes.",
+        "source_ids": [
+          "s14"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Russia hits Kyiv in a rare daytime missile raid; five killed and British ambassador's residence damaged",
+      "summary": "Zelensky says Russia fired 4 ballistic and 36 cruise missiles and nearly 100 drones, with some hits. Meduza, citing Mayor Klitschko, reports five killed and more than 60 injured in Kyiv; a Cherkasy bridge was also hit. Drone shrapnel damaged the British ambassador's residence, and the UK is summoning Russia's chargé d'affaires.",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims it hit defence-industry, energy and transport targets, including Kyiv substations, TPP-6 and a Dnipro bridge near Cherkasy that it says moved troops.",
+      "source_ids": [
+        "s2",
+        "s7",
+        "s11",
+        "s16",
+        "s4"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Germany charges two with preparing a Russian intelligence plot to kill a drone supplier to Ukraine",
+      "summary": "Germany's Federal Prosecutor says a Ukrainian, Sergey N., and Alla S., a Romanian-Moldovan-Turkish national, surveilled a businessman who supplies drones to Ukraine for a Russian intelligence service. It calls this preparation for a killing. The indictment was filed in Munich on 12 November and announced on 1 December. A Bundestag member says Novichok was planned.",
+      "category": "sabotage",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0118"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 4,
+      "russian_framing": null,
+      "source_ids": [
+        "s10",
+        "s9",
+        "s8"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Tusk says Poland should not hesitate to shoot down Russian objects; Rutte says allies lack consensus on intercepting over Ukraine",
+      "summary": "Digi24, citing TVP World, reports Tusk telling his cabinet that Poland should not hesitate to down Russian objects violating its airspace. Poland preventively activated air defences during the Kyiv raid. Rutte said allies have no consensus on intercepting over Ukraine, while Kosiniak-Kamysz said allies are more open to discussing it.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Russian embassy warns staff of Dutch missile maker Destinus could be targeted",
+      "summary": "The Moscow Times reports that Russia's embassy in the Netherlands claimed civilians who take a direct part in hostilities 'lose their protection against attack'. It singled out Destinus, whose Ruta missiles the firm says were used against the Crimean Bridge. The embassy denied threatening the Dutch people. The Dutch foreign minister earlier called such claims an effort to create fear.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The embassy claims Destinus staff may be involved in strikes on civilian objects and says Russia will not ignore actions against its national security.",
+      "source_ids": [
+        "s14"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Ukraine claims hits on a propellant plant near St Petersburg and a MiG-31 at Khotilovo",
+      "summary": "Ukraine's General Staff claims that overnight into 1 December it struck the Morozov plant in Leningrad Oblast with the partisan group Chorna Iskra. It says the plant makes Iskander-M propellant charges. It also claims a MiG-31 destroyed at Khotilovo airfield in Tver Oblast. Results are being clarified; we found no Russian official confirmation.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0098",
+        "STR-2026-0099"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims 296 Ukrainian drones downed in daytime over five regions and the Black Sea; TASS reports Sobyanin claiming 30 downed near Moscow.",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Estonia's road border with Russia is now shut for at least six months",
+      "summary": "ERR reports the four land crossings closed at 19:00 on 30 November and stayed shut on 1 December. Tsahkna said they stay closed 'until the threat is gone'. The border guard cites hybrid attacks and provocations. Estonia's chancellor of justice says the closure excessively restricts constitutional rights.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s15",
+        "s18"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "Senior NATO official says Russian sabotage now targets defence firms arming Ukraine",
+      "summary": "Digi24, citing Ukrinform, reports a senior NATO official saying firms supplying Ukraine and their executives face rising Russian sabotage risk. Allies are giving them intelligence warnings, the official said. Moscow now recruits criminals and young people online and pays through channels including cryptocurrency.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s13"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims strikes on the Morozov propellant plant near St Petersburg and a MiG-31 at Khotilovo; both stay at verification 1. Russia's embassy in The Hague warned that Destinus staff could be targeted. This threat against a supplier firm extends Moscow's pressure onto European industry.",
+      "development_ids": [
+        "d4",
+        "d5"
+      ],
+      "source_ids": [
+        "s1",
+        "s14"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "In a daytime raid on Kyiv, Russia fired 40 missiles and nearly 100 drones, Zelensky says, killing five. Drone shrapnel damaged the British ambassador's residence. Russia's MoD claims hits on Kyiv substations, a Cherkasy bridge and a cargo ship off Odesa.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s2",
+        "s7",
+        "s4",
+        "s11"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Zelensky says Russia waited until a US delegation had left Kyiv before striking. He says a large prisoner exchange is closer. Canada added sanctions on Russia's missile programme as the NATO-Ukraine Council met in Brussels. No truce is in sight.",
+      "development_ids": [],
+      "source_ids": [
+        "s3",
+        "s19"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "We found no new incursion in the seven frontline states. Tusk said Poland should not hesitate to shoot down Russian objects, and Poland activated air defences during the Kyiv raid. Rutte said allies have no consensus on intercepting over Ukraine.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Germany charged two people with surveilling a drone supplier for Russian intelligence ahead of a planned killing. A senior NATO official says defence firms arming Ukraine are now prime sabotage targets.",
+      "development_ids": [
+        "d2",
+        "d7"
+      ],
+      "source_ids": [
+        "s10",
+        "s9",
+        "s13"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "BBC analysis finds more than 100 UK-sanctioned Russia-linked tankers have passed through the Channel since July, though the prime minister says there is no evidence of shadow-fleet activity there. Russia's MoD claims it hit a cargo ship southeast of Odesa.",
+      "development_ids": [],
+      "source_ids": [
+        "s17",
+        "s4"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Estonia's land border with Russia is now shut for at least six months; its chancellor of justice calls this excessive. NATO foreign ministers meet on 2 December after the NATO-Ukraine Council.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s15",
+        "s18",
+        "s19"
+      ]
+    }
+  ],
+  "incidents_new": [
+    {
+      "id": "INC-2026-0118",
+      "date": "2026-03-24",
+      "date_precision": "day",
+      "location_country": "DE",
+      "affected": [
+        "DE"
+      ],
+      "location": "Germany (target's home and company premises; arrest in Rheine)",
+      "sea": null,
+      "pathway": "sabotage",
+      "type": "assassination_plot",
+      "rung": 2,
+      "serious": false,
+      "summary": "Prosecutors say Sergey N. (from December 2025) and Alla S. (from March 2026) surveilled a German drone supplier to Ukraine for a Russian intelligence service to prepare a killing. Alla S. was arrested on 24 March; Sergey N. was extradited from Spain on 14 May. Charges were filed on 12 November and announced on 1 December.",
+      "attribution": 4,
+      "attribution_note": "Germany's Federal Prosecutor charged both under §99 with working for a foreign intelligence service, naming a Russian service. Charges meet level 4.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Indictment filed for intelligence agent activity (translated)",
+          "outlet": "Federal Prosecutor General (Generalbundesanwalt)",
+          "category": "eu_gov_security",
+          "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-01-12-2026.html",
+          "published_at": "2026-12-01"
+        },
+        {
+          "title": "Two charged for assisting Russian assassination plot against German drone manufacturer",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/two-charged-for-assisting-russian-assassination-plot-against-german-drone-manufacturer/",
+          "published_at": "2026-12-02T05:09:00+08:00"
+        },
+        {
+          "title": "Germany charges two with spying for Russia. Prosecutors say they monitored a businessman whose company supplied drones to Ukraine.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/01/germany-charges-two-with-spying-for-russia-prosecutors-say-they-monitored-a-businessman-whose-company-supplied-drones-to-ukraine-a-lawmaker-says-there-was-a-plot-to-poison-him-with-novichok",
+          "published_at": "2026-12-02T03:23:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-02",
+      "updated": null
+    }
+  ],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0098",
+      "date": "2026-11-30",
+      "target_name": "Morozov plant (explosives and solid-propellant charges)",
+      "target_type": "defence_industry",
+      "region": "Leningrad Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 900,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims that overnight into 1 December its forces and the partisan group Chorna Iskra struck the Rostec Morozov plant near St Petersburg. It says the plant makes propellant charges for Iskander-M engines. Results are being clarified, and we found no Russian official confirmation.",
+      "sources": [
+        {
+          "title": "Уражено літак МіГ-31 та завод, що працює на випуск «Іскандерів» (A MiG-31 and a plant working on Iskander production hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43043",
+          "published_at": "2026-12-01T18:35:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-02",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0099",
+      "date": "2026-11-30",
+      "target_name": "Khotilovo airfield (MiG-31 base)",
+      "target_type": "airbase",
+      "region": "Tver Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 550,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims that, on preliminary information, a MiG-31 interceptor was destroyed at Khotilovo airfield overnight into 1 December. We found no Russian official confirmation or imagery.",
+      "sources": [
+        {
+          "title": "Уражено літак МіГ-31 та завод, що працює на випуск «Іскандерів» (A MiG-31 and a plant working on Iskander production hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43043",
+          "published_at": "2026-12-01T18:35:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-02",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no new incursion in the window. Airspace stays at two logged incidents in 30 days against a 90-day baseline of 13.3 a month. That is an undercount while Moldovan, Polish and Latvian cases await primary texts.\n\nThe clearest signal today is pressure on the European firms that arm Ukraine. Germany's Federal Prosecutor says a Russian intelligence service tasked two people to surveil a German drone supplier to prepare a killing. We log the plot at attribution 4 with its March arrest date, so the 30-day counts do not change. The Moscow Times reports that Russia's embassy in The Hague claimed Destinus staff who join hostilities 'lose their protection against attack'. A senior NATO official says defence firms and their executives face rising sabotage risk from proxies recruited online. With the Threod arson in Estonia, this fits A4. Sabotage stays unlikely (35%); we would raise it if a plot against a named firm reached execution.\n\nThe Kyiv raid matters for Europe through air defence and Polish rules of engagement. Tusk said Poland 'should not hesitate' to shoot down Russian objects violating its airspace, while Rutte said allies have no consensus on intercepting over Ukraine. We assess that the next Polish incursion is now more likely to end in a shoot-down, with some added risk from falling debris. Airspace serious odds stay highly unlikely (20%), because tempo, not intent, drives them.\n\nUkraine claims hits on the Morozov propellant plant near St Petersburg and on a MiG-31 at Khotilovo. Both stay at verification 1. Strikes along the Baltic axis feed Moscow's claim that the Baltics aid Kyiv, so ind-pretext stays active. Estonia stays at high (4), with its road border now shut.\n\nOn the ceasefire paradox, Zelensky reports a US delegation visit and a closer prisoner exchange, but no truce is near. Near-term and medium-term risk are both unchanged. All five assumptions remain in force.",
+    "change_my_mind": "We would raise sabotage odds if a European government reported an attempted attack on a defence executive. We would raise airspace odds if Poland or an ally shot down a Russian missile and debris fell on populated areas. We would raise them further if NATO agreed to intercept over Ukraine.",
+    "competing_explanations": [
+      {
+        "subject": "Russian embassy warning to Destinus staff",
+        "hypotheses": [
+          {
+            "label": "Intimidation to deter European industrial support",
+            "assessment": "The warning aims to scare firms and staff and to split Dutch opinion, consistent with earlier Russian claims about Dutch involvement. Low cost, no action intended.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Pre-justification for targeting staff or sites",
+            "assessment": "The legal framing ('lose protection') builds a pretext for strikes on Destinus staff in Ukraine or for covert action in Europe. The German plot shows the intent exists.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [
+    {
+      "id": "F-2026-039",
+      "question": "Will a European government announce new arrests or charges over a Russian-linked plot against a defence firm or its staff supplying Ukraine between 3 December 2026 and 31 January 2027?",
+      "resolution_criteria": "Yes if police, prosecutors, a security service or a minister of an EU or NATO European state announces new arrests or charges in that period over a plot, linked to Russia, against a company supplying Ukraine or its employees.",
+      "resolves_by": "2027-01-31",
+      "horizon": "90d",
+      "pathway": "sabotage",
+      "probability": 70,
+      "base_rate": 65,
+      "base_rate_note": "Estonia (Threod, November) and Germany (1 December) announced such cases weeks apart, and earlier plots against arms firms surfaced every few months. That gives roughly 65% over two months; raised for NATO's warning."
+    },
+    {
+      "id": "F-2026-040",
+      "question": "Will NATO or any ally formally announce that its forces will intercept Russian missiles or drones over Ukrainian territory by 28 February 2027?",
+      "resolution_criteria": "Yes if NATO, or the government or defence ministry of an ally, announces between 3 December 2026 and 28 February 2027 a decision or new rules allowing its forces to engage Russian missiles or drones over Ukraine.",
+      "resolves_by": "2027-02-28",
+      "horizon": "90d",
+      "pathway": "airspace",
+      "probability": 10,
+      "base_rate": 10,
+      "base_rate_note": "Poland and others have floated intercepting over Ukraine since 2024 without adopting it. Rutte said on 1 December there is no consensus; Tusk's push and Polish no-fly rules keep a small chance."
+    }
+  ],
+  "forecast_updates": [
+    {
+      "id": "F-2026-002",
+      "probability": 3,
+      "note": "Searches through 1 December found no shoot-down over Romania since 2 November. The question resolves at the end of 2 December."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A4",
+      "text": null,
+      "reason": "The German charges over a Russian plot against a drone supplier and NATO's warning on defence-industry sabotage show the covert campaign continues regardless of diplomacy."
+    }
+  ],
+  "taiwan": "The most direct effect is competition for air defence. Zelensky blamed the daytime Kyiv raid of 40 missiles on shortages of air-defence equipment and delayed partner deliveries. That raises Ukraine's and Europe's claims on the Patriot and NASAMS interceptors Taiwan is also waiting for. Poland's push to shoot down Russian missiles faster would add to European demand, lengthening backlogs that already delay Taiwan's orders. Second, Russia's use of intelligence proxies to target drone makers in Germany and the Netherlands is a template Beijing could copy against Taiwan's drone and defence suppliers abroad. Taiwan's expanding drone industry should treat executive security and site protection as part of its resilience planning.",
+  "next_72h": [
+    {
+      "date": "2026-12-03",
+      "event": "Outcome of NATO foreign ministers' meeting in Brussels, including any line on intercepting Russian missiles near NATO airspace.",
+      "why": "Allied engagement rules shape the odds that the next incursion ends in a shoot-down."
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Dutch government response to Russia's embassy warning about Destinus staff.",
+      "why": "Tests whether Moscow's threat against a supplier firm escalates into a diplomatic dispute."
+    },
+    {
+      "date": "2026-12-05",
+      "event": "F-2026-017 resolves on Moldova's November drone-violation count.",
+      "why": "It confirms the November airspace tempo over Moldova, which we have not yet logged."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_missiles_launched",
+      "value": 40,
+      "unit": "count",
+      "period": "1 Dec daytime raid",
+      "source_ids": [
+        "s2"
+      ],
+      "note": "Zelensky, preliminary: 4 ballistic and 36 cruise missiles."
+    },
+    {
+      "id": "ru_drones_launched",
+      "value": 100,
+      "unit": "count",
+      "period": "1 Dec daytime raid",
+      "source_ids": [
+        "s2"
+      ],
+      "note": "Zelensky: 'nearly 100' drones of various types; preliminary."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 2,
+      "unit": "count",
+      "period": "night of 30 Nov–1 Dec",
+      "source_ids": [
+        "s1"
+      ],
+      "note": "Morozov plant and Khotilovo airfield; both claimed only."
+    },
+    {
+      "id": "ua_max_strike_depth_km",
+      "value": 900,
+      "unit": "km",
+      "period": "night of 30 Nov–1 Dec",
+      "source_ids": [
+        "s1"
+      ],
+      "note": "Approximate distance to the Morozov plant, Leningrad Oblast."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Уражено літак МіГ-31 та завод, що працює на випуск «Іскандерів» (A MiG-31 and a plant working on Iskander production hit, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43043",
+      "language": "uk",
+      "published_at": "2026-12-01T18:35:00+08:00",
+      "accessed_at": "2026-12-02T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Зараз тривають аварійні роботи після російського удару (Emergency work is under way after the Russian strike, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22043",
+      "language": "uk",
+      "published_at": "2026-12-01T19:14:00+08:00",
+      "accessed_at": "2026-12-02T05:55:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "A tough day – another day of this terrible Russian war",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22053",
+      "language": "en",
+      "published_at": "2026-12-02T03:39:00+08:00",
+      "accessed_at": "2026-12-02T05:55:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Сегодня днем нанесены удары высокоточным оружием наземного базирования и беспилотными летательными аппаратами (Strikes with ground-based precision weapons and drones today, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69525",
+      "language": "ru",
+      "published_at": "2026-12-01T22:54:00+08:00",
+      "accessed_at": "2026-12-02T05:58:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Дежурными силами ПВО перехвачены и уничтожены 296 украинских беспилотных летательных аппаратов (Air defences intercepted and destroyed 296 Ukrainian drones, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69528",
+      "language": "ru",
+      "published_at": "2026-12-02T01:28:00+08:00",
+      "accessed_at": "2026-12-02T05:58:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Силы ПВО Минобороны уничтожили 15 БПЛА, летевших на Москву, заявил Собянин (Air defences destroyed 15 drones flying toward Moscow, Sobyanin said, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408568",
+      "language": "ru",
+      "published_at": "2026-12-02T04:59:00+08:00",
+      "accessed_at": "2026-12-02T06:02:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Russian strikes kill 5, injure more than 60 in Kyiv, and damage a Dnipro bridge in Cherkasy",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy",
+      "language": "en",
+      "published_at": "2026-12-02T02:47:00+08:00",
+      "accessed_at": "2026-12-02T05:50:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Germany charges two with spying for Russia. Prosecutors say they monitored a businessman whose company supplied drones to Ukraine.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/01/germany-charges-two-with-spying-for-russia-prosecutors-say-they-monitored-a-businessman-whose-company-supplied-drones-to-ukraine-a-lawmaker-says-there-was-a-plot-to-poison-him-with-novichok",
+      "language": "en",
+      "published_at": "2026-12-02T03:23:00+08:00",
+      "accessed_at": "2026-12-02T05:48:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Two charged for assisting Russian assassination plot against German drone manufacturer",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/two-charged-for-assisting-russian-assassination-plot-against-german-drone-manufacturer/",
+      "language": "en",
+      "published_at": "2026-12-02T05:09:00+08:00",
+      "accessed_at": "2026-12-02T05:55:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Indictment filed for intelligence agent activity (translated)",
+      "outlet": "Federal Prosecutor General (Generalbundesanwalt)",
+      "category": "eu_gov_security",
+      "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-01-12-2026.html",
+      "language": "de",
+      "published_at": "2026-12-01",
+      "accessed_at": "2026-12-02T05:57:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "UK Foreign Office summons Russian chargé d'affaires after ambassador's residence in Kyiv was damaged",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065530/",
+      "language": "en",
+      "published_at": "2026-12-01T23:10:00+08:00",
+      "accessed_at": "2026-12-02T06:03:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Polonia „nu ar trebui să ezite” să doboare obiectele rusești, spune Donald Tusk (Poland 'should not hesitate' to shoot down Russian objects, says Tusk, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/polonia-nu-ar-trebui-sa-ezite-sa-doboare-obiectele-rusesti-care-ii-incalca-spatiul-aerian-spune-premierul-donald-tusk-4061071",
+      "language": "ro",
+      "published_at": "2026-12-02T02:45:00+08:00",
+      "accessed_at": "2026-12-02T05:52:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Un înalt oficial NATO avertizează că spionajul rus și-a schimbat tactica (A senior NATO official warns Russian espionage has changed tactics, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/un-inalt-oficial-nato-avertizeaza-ca-serviciile-speciale-ruse-si-au-schimbat-tactica-ce-tinte-principale-au-acum-in-vizor-4061047",
+      "language": "ro",
+      "published_at": "2026-12-02T02:38:00+08:00",
+      "accessed_at": "2026-12-02T05:52:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "MFA Warns That Employees of Dutch Drone Supplier Could Be Targeted",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/01/mfa-warns-that-employees-of-dutch-drone-supplier-could-be-targeted-a812418",
+      "language": "en",
+      "published_at": "2026-12-01T19:36:00+08:00",
+      "accessed_at": "2026-12-02T05:52:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Estonia closes land border crossing points with Russia",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+      "language": "en",
+      "published_at": "2026-12-01T16:54:00+08:00",
+      "accessed_at": "2026-12-02T05:56:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "UK ambassador's Kyiv residence damaged amid Russian missile and drone strikes",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+      "language": "en",
+      "published_at": "2026-12-01T20:51:00+08:00",
+      "accessed_at": "2026-12-02T05:58:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-02T00:25:00+08:00",
+      "accessed_at": "2026-12-02T06:03:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Chancellor of justice: Closure of border crossing points excessively restricts constitutional rights",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610212186/chancellor-of-justice-closure-of-border-crossing-points-excessively-restricts-constitutional-rights",
+      "language": "en",
+      "published_at": "2026-12-01T20:29:00+08:00",
+      "accessed_at": "2026-12-02T06:00:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Canada unveils new sanctions targeting Russia's missile program",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/canada-unveils-new-sanctions-targeting-russias-missile-program/",
+      "language": "en",
+      "published_at": "2026-12-01T18:32:00+08:00",
+      "accessed_at": "2026-12-02T06:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-02T05:43:20+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 13.3
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.3
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1927,
+    "source_count": 19,
+    "source_category_count": 8
+  }
+}
