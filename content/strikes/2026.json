@@ -3405,6 +3405,73 @@
       "seed": false,
       "added": "2026-12-02",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0100",
+      "date": "2026-12-01",
+      "target_name": "Tambov Gunpowder Plant (Rostec), Kotovsk",
+      "target_type": "defence_industry",
+      "region": "Tambov Oblast",
+      "occupied_territory": false,
+      "lat": 52.59,
+      "lon": 41.51,
+      "distance_km": 450,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukrainian Telegram channels say the Rostec gunpowder plant in Kotovsk was attacked overnight into 2 December. Governor Pervyshov, as reported by Meduza, said over 60 drones attacked the region and a Kotovsk preschool burned down, but he did not mention the plant. The effects are unknown.",
+      "sources": [
+        {
+          "title": "Drone attack burns down preschool in Russia's Tambov region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/02/drone-attack-burns-down-preschool-in-russia-s-tambov-region",
+          "published_at": "2026-12-02T15:11:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
+          "published_at": "2026-12-03T03:06:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-03",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0101",
+      "date": "2026-12-01",
+      "target_name": "Port of Azov (commercial vessels)",
+      "target_type": "other",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": 47.11,
+      "lon": 39.42,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Drones reportedly attacked the port of Azov overnight into 2 December, damaging two commercial vessels, according to the Kyiv Independent. It cites the governor as saying 20 drones were downed and could not verify the reports. We opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
+          "published_at": "2026-12-03T03:06:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-03",
+      "updated": null
     }
   ]
 }

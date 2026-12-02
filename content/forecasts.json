@@ -47,6 +47,11 @@
           "date": "2026-12-02",
           "probability": 3,
           "note": "Searches through 1 December found no shoot-down over Romania since 2 November. The question resolves at the end of 2 December."
+        },
+        {
+          "date": "2026-12-03",
+          "probability": 2,
+          "note": "The window closed on 2 December, and our searches found no shoot-down over Romania since 2 November. We resolve no once we open a MApN summary."
         }
       ],
       "status": "open",
@@ -1099,7 +1104,13 @@
       "base_rate": 65,
       "base_rate_note": "Estonia (Threod, November) and Germany (1 December) announced such cases weeks apart, and earlier plots against arms firms surfaced every few months. That gives roughly 65% over two months; raised for NATO's warning.",
       "opened": "2026-12-02",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-03",
+          "probability": 75,
+          "note": "A second attempt on Threod on 30 November adds a fresh case that could produce arrests before the end of January."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,
@@ -1118,7 +1129,13 @@
       "base_rate": 10,
       "base_rate_note": "Poland and others have floated intercepting over Ukraine since 2024 without adopting it. Rutte said on 1 December there is no consensus; Tusk's push and Polish no-fly rules keep a small chance.",
       "opened": "2026-12-02",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-03",
+          "probability": 15,
+          "note": "NATO found no consensus on 2 December, but Rubio backed a targeted state's right to intercept, with coordination with Kyiv. Germany and Italy object."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,

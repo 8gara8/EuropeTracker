@@ -1,0 +1,918 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "window": {
+    "start": "2026-12-02T05:30:00+08:00",
+    "end": "2026-12-03T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-03T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Russian drones damage German embassy in Kyiv; NATO splits on Polish intercept plan; second attempt on Threod; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Russian jet-powered drones struck central Kyiv by day, killing eight people by Zelensky's count and ten by the Kyiv Independent's, and damaging the German embassy. NATO foreign ministers reached no consensus on Poland's plan to down Russian missiles over Ukraine, though Rubio said states have the right to do so. Estonian prosecutors report a second, foiled attempt on the Threod drone plant; we will log it once we open their own text. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s3",
+    "s19",
+    "s11"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "No new incident was logged; the highest incident in 30 days is still rung 3 (Kh-101s in Poland, 20 November). Daytime raids on Kyiv and unresolved allied rules on intercepts keep the risk of a deadly stray strike in Poland, Romania or Moldova unchanged at unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against a 13.3 monthly baseline and no serious case in 12 months. NATO's lack of consensus on intercepts over Ukraine changes no rules, so we hold the odds.",
+        "source_ids": [
+          "s11"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a 1.7 baseline and one serious case in 12 months. A second foiled attempt on Threod shows persistence but no damage, so the odds are unchanged.",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious cases in 12 months, mostly Black Sea ship strikes. Russia again claims hits on ships off Odesa; we found no new European-waters strike, so we hold.",
+        "source_ids": [
+          "s7"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a 0.7 baseline and none serious in 12 months. Nothing new in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No logged incidents and no border crossing since 2022. Russian state-media claims about a plan to seize Kaliningrad are pretext-style rhetoric, not observed force movements.",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Two plant-safety events in 30 days against a 0.3 baseline, none serious. We opened no new IAEA text in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a 0.3 baseline. Moscow's accusation that Albania hosted the Benghazi sea-drone launch is diplomatic pressure without a blocked decision.",
+        "source_ids": [
+          "s15"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 3 because the active pretext indicator names Estonia after Moscow's 'open war' warning; the road border stays shut and a second attempt hit the Threod plant.",
+        "source_ids": [
+          "s1"
+        ],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: Baltic GPS interference stays active and Ukrainian strikes on Russian ships in the Gulf of Finland continue to spill toward Finnish waters.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: Russian strike routes along the Danube stay active and Romania asked allies for more counter-drone capability on 2 December.",
+        "source_ids": [
+          "s24"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: the defence ministry reported about 20 drone violations in November, and Russian strikes on Odesa continue.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Russian jet-powered drones hit central Kyiv by day, damaging the German embassy",
+      "summary": "Ukraine's Air Force said Russia launched 35 jet-powered drones on 2 December, 29 at Kyiv. Zelensky put the Kyiv death toll at eight; the Kyiv Independent reports ten killed and over 50 injured. A drone struck near the German embassy and blew out its windows; no staff were hurt. Germany's Wadephul said Germany 'will not be intimidated' (translated).",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claimed its daytime strikes hit energy and logistics facilities and ships 'used in the interests of the Ukrainian armed forces' (translated), naming a Sumy substation and an Odesa logistics centre.",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s19",
+        "s7"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "NATO ministers reach no consensus on Polish plan to down Russian missiles over Ukraine; Rubio backs the right",
+      "summary": "Rutte said there is 'no consensus' (translated) on Poland's proposal to intercept Russian missiles over Ukraine before they reach allied airspace. Germany and Italy objected. Rubio said a country has the right to shoot down missiles aimed at it, but Poland should coordinate with Kyiv; he warned the war risks 'metastasising'. Poland's defence minister said Poland would aid an attacked Baltic state without waiting for Article 5.",
+      "category": "resolve",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Peskov called Rutte's pledge to arm Ukraine 'year after year' 'confrontational' and said Russia's economy can sustain a standoff with NATO.",
+      "source_ids": [
+        "s11",
+        "s12",
+        "s13",
+        "s17"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Estonian prosecutors report second, foiled attempt to damage the Threod drone plant",
+      "summary": "Estonia's Prosecutor's Office and KAPO say someone tried to break a window at Threod Systems in Viimsi at about 02:00 on 30 November; a guard stopped the attempt, with no damage. The suspect is unidentified. KAPO said Russian involvement 'cannot yet be confirmed' but that Russian services often retry after failing. We will log it once we open the prosecutors' text.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Lithuania sends extra troops to the Kaliningrad border",
+      "summary": "President Nausėda said in Tallinn that Lithuania will 'immediately' reinforce the Kaliningrad border with military units, protect energy infrastructure and expand counter-drone means (translated), citing Russian hybrid provocations. The move follows Estonia's border closure and Poland's report of a foiled false-flag plot near Kaliningrad.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s14",
+        "s13"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Russian state media push claim that Paris and London discussed seizing Kaliningrad and Crimea",
+      "summary": "TASS relayed war correspondent Kots's claim that a 'transcript' of talks between the French and British leaders discusses 'seizing Kaliningrad and Crimea' (translated). Kots made the claim conditional on authenticity, which is unverified. Duma committee chair Slutsky told TASS the two leaders should resign if they expect Russia to tolerate a blockade of Crimea and Kaliningrad.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russian state media present the unverified transcript as evidence of Western plans to blockade or seize Kaliningrad.",
+      "source_ids": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Moscow summons Albania's ambassador, claiming Benghazi sea drones launched from Albania",
+      "summary": "Russia's Foreign Ministry claimed the sea drones that sank the corvette Merkury at Benghazi on 22 November were launched 'from the Albanian coast'. It summoned Albania's and Libya's ambassadors and demanded guarantees. Albania's Foreign Ministry said its territory was 'neither used nor made available' for the attack.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The Foreign Ministry frames Albania, a NATO member, as complicit in a Ukrainian attack on a Russian warship.",
+      "source_ids": [
+        "s15"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "Ukraine claims S-400 launchers and drone raids on Tambov and Azov; Russian gasoline output falls 24%",
+      "summary": "Ukraine's General Staff claims hits on two S-400 launchers inside Russia overnight into 2 December. Tambov's governor reported over 60 drones and a burned preschool in Kotovsk, home of a Rostec gunpowder plant. Meduza, citing Reuters, says November gasoline output fell 24% from October, and that 16 major refineries were hit between 30 October and 25 November.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0100",
+        "STR-2026-0101"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claimed it destroyed 852 Ukrainian drones overnight over Russian regions and adjacent seas.",
+      "source_ids": [
+        "s5",
+        "s21",
+        "s16",
+        "s8",
+        "s3"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims two S-400 launchers hit and drone raids on Tambov and the port of Azov; both strikes stay at verification 1. Reuters, via Meduza, reports a 24% month-on-month fall in November gasoline output. That keeps the refinery and fuel-ban indicators active.",
+      "development_ids": [
+        "d7"
+      ],
+      "source_ids": [
+        "s5",
+        "s21",
+        "s16",
+        "s3"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "There was a second straight daytime raid on Kyiv: 35 jet-powered drones were launched and eight to ten people were killed, with the German embassy damaged. A missile hit Kharkiv's bus station. Russia claims it struck a cargo ship about 88 km southwest of Odesa.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s3",
+        "s4",
+        "s19",
+        "s7"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Sybiha says the NATO-Ukraine Council produced $530 million in aid, two sanctions packages and three PURL contributions, but that sourcing interceptors is 'difficult'. Wadephul says Putin 'does not want to negotiate' (translated). No truce is in view.",
+      "development_ids": [],
+      "source_ids": [
+        "s18",
+        "s19"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "A second attempt on Estonia's Threod plant on 30 November was foiled; its attribution is open. France detained and expelled two Russians who flew a drone over Les Invalides, according to AFP and La Tribune as cited by Meduza; no official statement or motive has been given.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s22"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Russia claims hits on dry-cargo ships southwest of Odesa, outside European waters. An EU naval force boarded a suspected Russian shadow-fleet tanker in the Arabian Sea, the first such EU move. It falls outside our European-waters counting rule.",
+      "development_ids": [],
+      "source_ids": [
+        "s7",
+        "s25"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "TASS amplified an unverified 'transcript' alleging Franco-British talk of seizing Kaliningrad, a pretext-style narrative. Estonia starts its own preplanned snap exercise, Okas 26-1, on 3–7 December; the government says it is unrelated to recent incidents.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s9",
+        "s10",
+        "s20"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Moscow accuses Albania of hosting the Benghazi sea-drone launch, which Tirana denies. Peskov says Russia's economy can withstand a standoff with NATO.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s15",
+        "s17"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "NATO reached no consensus on intercepts over Ukraine; Rubio voiced support for the principle and Germany opposed it. Poland pledged to aid the Baltic states before Article 5, and Lithuania moved troops to the Kaliningrad border. Romania asked allies for more counter-drone means.",
+      "development_ids": [
+        "d2",
+        "d4"
+      ],
+      "source_ids": [
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s24"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0100",
+      "date": "2026-12-01",
+      "target_name": "Tambov Gunpowder Plant (Rostec), Kotovsk",
+      "target_type": "defence_industry",
+      "region": "Tambov Oblast",
+      "occupied_territory": false,
+      "lat": 52.59,
+      "lon": 41.51,
+      "distance_km": 450,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukrainian Telegram channels say the Rostec gunpowder plant in Kotovsk was attacked overnight into 2 December. Governor Pervyshov, as reported by Meduza, said over 60 drones attacked the region and a Kotovsk preschool burned down, but he did not mention the plant. The effects are unknown.",
+      "sources": [
+        {
+          "title": "Drone attack burns down preschool in Russia's Tambov region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/02/drone-attack-burns-down-preschool-in-russia-s-tambov-region",
+          "published_at": "2026-12-02T15:11:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
+          "published_at": "2026-12-03T03:06:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-03",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0101",
+      "date": "2026-12-01",
+      "target_name": "Port of Azov (commercial vessels)",
+      "target_type": "other",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": 47.11,
+      "lon": 39.42,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Drones reportedly attacked the port of Azov overnight into 2 December, damaging two commercial vessels, according to the Kyiv Independent. It cites the governor as saying 20 drones were downed and could not verify the reports. We opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
+          "published_at": "2026-12-03T03:06:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-03",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Pack items and our searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova turned up no new incursion reported in the window, though search coverage of the past day was thin. Airspace stays at two logged incidents in 30 days against a 90-day baseline of 13.3 a month. That is an undercount while Moldovan, Polish and Latvian cases await primary texts.\n\nThe main signal is that allies are still divided on rules of engagement while Russia escalates daytime raids. NATO foreign ministers did not agree to Poland's plan to intercept Russian missiles over Ukraine. Rutte said there is 'no consensus' (translated), and Germany and Italy objected. Rubio said a targeted state has the right to shoot missiles down, provided it coordinates with Kyiv. We assess that US backing for the principle makes unilateral Polish action somewhat more likely; it is still highly unlikely (15%) by February. Rubio's warning that the war could 'metastasise' and Poland's pledge to aid the Baltic states before Article 5 support A2 for now.\n\nThe damage to the German embassy in Kyiv, a day after the British residence was hit, shows that strikes on Kyiv are now reaching allied diplomatic property. It does not count as spillover onto European territory. We read Wadephul's response as hardening, not retreating.\n\nThe covert campaign persists, consistent with A4. A second attempt on Threod failed. KAPO says a Russian link 'cannot yet be confirmed', but notes that Russian services often retry after failing. Sabotage stays unlikely (35%).\n\nMoscow's messaging targets Kaliningrad and NATO's southern flank. TASS relayed an unverified 'transcript' alleging Franco-British talk of seizing Kaliningrad, and the Foreign Ministry accused Albania of hosting the Benghazi sea-drone launch. Both fit ind-pretext and add nothing observable on the ground. Lithuania's troop move to the Kaliningrad border is defensive.\n\nOn the ceasefire paradox, no truce is near, so near-term and medium-term risk are both unchanged. All five assumptions remain in force.",
+    "change_my_mind": "A primary Polish, Romanian or Moldovan text reporting a new incursion or casualties would raise the airspace odds. So would KAPO attributing the second Threod attempt to Russia, or any Russian force movement toward Kaliningrad matching the transcript narrative.",
+    "competing_explanations": [
+      {
+        "subject": "Second attempt on Threod Systems, Viimsi, 30 November",
+        "hypotheses": [
+          {
+            "label": "Russian-directed retry after the failed 14 November attack",
+            "assessment": "This fits the same target, KAPO's warning that Russian services retry after failing, and the GRU's role in the first attack. A guard stopped it at the window, which suggests a low-skill proxy.",
+            "estimate": {
+              "probability": 65,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Unrelated criminal or opportunistic act",
+            "assessment": "The suspect is unidentified and there was no damage or device. The prosecutor treats the link as open.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-002",
+      "probability": 2,
+      "note": "The window closed on 2 December, and our searches found no shoot-down over Romania since 2 November. We resolve no once we open a MApN summary."
+    },
+    {
+      "id": "F-2026-040",
+      "probability": 15,
+      "note": "NATO found no consensus on 2 December, but Rubio backed a targeted state's right to intercept, with coordination with Kyiv. Germany and Italy object."
+    },
+    {
+      "id": "F-2026-039",
+      "probability": 75,
+      "note": "A second attempt on Threod on 30 November adds a fresh case that could produce arrests before the end of January."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A4",
+      "text": null,
+      "reason": "A second attempt on Threod days after Estonia's border closure fits a covert campaign that continues regardless of diplomacy; KAPO says the closure does not remove the threat."
+    }
+  ],
+  "taiwan": "The most direct effect is competition for Patriot interceptors. Kyiv's foreign minister says sourcing more interceptors is 'difficult' after two daytime raids on Kyiv, and NATO says it is working hour to hour to find PAC-2 and PAC-3 missiles. Every allocation to Ukraine draws on the same constrained PAC-3 production line that Taiwan's backlog depends on. Russia's shift to jet-powered Geran-type drones flying like cruise missiles also matters for Taiwan's air defence. They are faster and harder to stop with guns and cheap interceptors, which strengthens the case for layered, high-volume counter-drone systems and hardened civil infrastructure. NATO's open split over intercepting beyond its borders shows Beijing how slowly allies agree on rules of engagement.",
+  "next_72h": [
+    {
+      "date": "2026-12-04",
+      "event": "Estonia's snap readiness exercise Okas 26-1 continues (3–7 December), with 245 reservists called up.",
+      "why": "Moscow may cite it in its narrative that Estonia is preparing war, which feeds ind-pretext."
+    },
+    {
+      "date": "2026-12-05",
+      "event": "F-2026-017 resolves: Moldova's November count of drone violations.",
+      "why": "It tests our record of 20 November violations and gives Moldova's airspace tempo going into winter."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "Possible further Russian daytime or overnight mass raids on Kyiv and western Ukraine.",
+      "why": "Routes over western Ukraine are the usual source of incursions into Poland and Moldova."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 35,
+      "unit": "count",
+      "period": "2 Dec (daytime)",
+      "source_ids": [
+        "s4"
+      ],
+      "note": "Jet-powered drones only, per Ukraine's Air Force; 29 aimed at Kyiv."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 2,
+      "unit": "count",
+      "period": "night of 1–2 Dec",
+      "source_ids": [
+        "s21",
+        "s3"
+      ],
+      "note": "Tambov (Kotovsk) and Azov port logged; S-400 claim lacks a location."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Another attack attempt targets Estonia's Threod Systems",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610212873/another-attack-attempt-targets-estonia-s-threod-systems",
+      "language": "en",
+      "published_at": "2026-12-02T15:40:00+08:00",
+      "accessed_at": "2026-12-03T05:45:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Estonian prosecutors report another sabotage attempt at a drone maker that supplies Ukraine",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/02/estonian-prosecutors-report-another-sabotage-attempt-at-a-drone-maker-that-supplies-ukraine",
+      "language": "en",
+      "published_at": "2026-12-03T01:10:00+08:00",
+      "accessed_at": "2026-12-03T05:45:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/",
+      "language": "en",
+      "published_at": "2026-12-03T03:06:00+08:00",
+      "accessed_at": "2026-12-03T05:46:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Russians launch 35 jet-powered drones in attack on Ukraine, 29 targeting Kyiv",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065716/",
+      "language": "en",
+      "published_at": "2026-12-03T01:28:00+08:00",
+      "accessed_at": "2026-12-03T05:40:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Сили оборони уразили дві пускові установки С-400 на території рф (Defence Forces hit two S-400 launchers on Russian territory, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43051",
+      "language": "uk",
+      "published_at": "2026-12-02T22:05:00+08:00",
+      "accessed_at": "2026-12-03T05:50:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Оперативна інформація станом на 22:00 02.12.2026 (Operational update as of 22:00 on 2 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43052",
+      "language": "uk",
+      "published_at": "2026-12-03T04:04:00+08:00",
+      "accessed_at": "2026-12-03T05:50:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Сегодня днем Вооруженными Силами Российской Федерации нанесены удары… (Russian forces carried out strikes today…, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69544",
+      "language": "ru",
+      "published_at": "2026-12-02T22:03:00+08:00",
+      "accessed_at": "2026-12-03T05:55:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 852 украинских БПЛА (852 Ukrainian drones intercepted overnight, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69536",
+      "language": "ru",
+      "published_at": "2026-12-02T14:06:00+08:00",
+      "accessed_at": "2026-12-03T05:55:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "В стенограмме разговора лидеров Франции и Британии обсуждается захват Калининграда и Крыма (Transcript of French and British leaders' talk discusses seizing Kaliningrad and Crimea, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408728",
+      "language": "ru",
+      "published_at": "2026-12-03T02:28:00+08:00",
+      "accessed_at": "2026-12-03T05:48:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Макрону и Бернему пора в отставку… заявил Слуцкий ТАСС (Slutsky tells TASS Macron and Burnham should resign, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408734",
+      "language": "ru",
+      "published_at": "2026-12-03T02:56:00+08:00",
+      "accessed_at": "2026-12-03T05:48:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "NATO, divizată în privința dorinței Poloniei de a intercepta rachetele rusești deasupra Ucrainei (NATO divided over Poland's wish to intercept Russian missiles over Ukraine, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/nato-divizata-in-privinta-dorintei-poloniei-de-a-intercepta-rachetele-rusesti-deasupra-ucrainei-rubio-spune-ca-nu-vede-nimic-rau-4062727",
+      "language": "ro",
+      "published_at": "2026-12-03T02:56:00+08:00",
+      "accessed_at": "2026-12-03T05:52:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Russia's war against Ukraine could spread across the globe, US warns",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+      "language": "en",
+      "published_at": "2026-12-02T21:22:00+08:00",
+      "accessed_at": "2026-12-03T05:47:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Poland would aid neighbours under attack even if NATO did not act, says defence minister",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/02/poland-would-aid-neighbours-under-attack-even-if-nato-did-not-act-says-defence-minister/",
+      "language": "en",
+      "published_at": "2026-12-02T17:57:00+08:00",
+      "accessed_at": "2026-12-03T05:52:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Lituania suplimentează imediat efectivele militare de la granița cu Kaliningrad (Lithuania immediately reinforces troops on the Kaliningrad border, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ue/temeri-privind-noi-operatiuni-de-sabotaj-rusesc-lituania-suplimenteaza-imediat-efectivele-militare-de-la-granita-cu-kaliningrad-4061669",
+      "language": "ro",
+      "published_at": "2026-12-02T16:18:00+08:00",
+      "accessed_at": "2026-12-03T05:47:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Moscow Summons Albanian and Libyan Ambassadors Over Ukrainian Attack on Warship in Benghazi",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/02/moscow-summons-albanian-and-libyan-ambassadors-over-ukrainian-attack-on-warship-a812431",
+      "language": "en",
+      "published_at": "2026-12-02T23:40:00+08:00",
+      "accessed_at": "2026-12-03T05:52:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Russia's gasoline output fell by a quarter in November as Ukrainian drone attacks bring back fuel shortages, Reuters reports",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports",
+      "language": "en",
+      "published_at": "2026-12-03T01:42:00+08:00",
+      "accessed_at": "2026-12-03T05:52:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Russia's Economy Can Withstand Standoff With NATO, Kremlin Says",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/02/russia-s-economy-can-withstand-standoff-with-nato-kremlin-says-a812436",
+      "language": "en",
+      "published_at": "2026-12-03T01:31:00+08:00",
+      "accessed_at": "2026-12-03T06:00:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Ukrainian foreign minister summarises NATO-Ukraine Council: US$530m, sanctions against Russia and new PURL contributions",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065694/",
+      "language": "en",
+      "published_at": "2026-12-02T23:30:00+08:00",
+      "accessed_at": "2026-12-03T05:52:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Reacția Germaniei după ce ambasada sa de la Kiev a fost avariată în urma unui atac rusesc (Germany's reaction after its Kyiv embassy was damaged in a Russian attack, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/reactia-germaniei-dupa-ce-ambasada-sa-de-la-kiev-a-fost-avariata-in-urma-unui-atac-rusesc-4062865",
+      "language": "ro",
+      "published_at": "2026-12-03T03:25:00+08:00",
+      "accessed_at": "2026-12-03T05:56:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "EDF calls up 245 reservists for snap defense readiness exercise Okas 26-1",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610213299/edf-calls-up-245-reservists-for-snap-defense-readiness-exercise-okas-26-1",
+      "language": "en",
+      "published_at": "2026-12-02T21:38:00+08:00",
+      "accessed_at": "2026-12-03T05:56:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Drone attack burns down preschool in Russia's Tambov region",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/02/drone-attack-burns-down-preschool-in-russia-s-tambov-region",
+      "language": "en",
+      "published_at": "2026-12-02T15:11:00+08:00",
+      "accessed_at": "2026-12-03T05:55:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "France expels two Russians who flew a drone over Les Invalides in Paris, home to military and government institutions",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions",
+      "language": "en",
+      "published_at": "2026-12-03T03:10:00+08:00",
+      "accessed_at": "2026-12-03T05:56:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Брифинг официального представителя МИД России М.В.Захаровой, 2 декабря 2026 года (Foreign Ministry spokeswoman Zakharova's briefing, 2 December 2026, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97380",
+      "language": "ru",
+      "published_at": "2026-12-03T05:02:00+08:00",
+      "accessed_at": "2026-12-03T06:00:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Dan Neculăescu, la reuniunea miniștrilor de Externe NATO (Neculăescu at the NATO foreign ministers' meeting, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/dan-neculaescu-inainte-de-reuniunea-ministrilor-de-externe-din-tarile-nato-solicitam-capabilitati-de-combatere-a-dronelor-4061787",
+      "language": "ro",
+      "published_at": "2026-12-02T23:48:00+08:00",
+      "accessed_at": "2026-12-03T05:40:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-02T21:50:00+08:00",
+      "accessed_at": "2026-12-03T05:40:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-03T05:43:03+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 13.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1969,
+    "source_count": 25,
+    "source_category_count": 7
+  }
+}
