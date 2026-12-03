@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "window": {
+    "start": "2026-12-03T05:30:00+08:00",
+    "end": "2026-12-04T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-04T06:15:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Moscow warns over Kaliningrad 'blockade' and Baltic shipping; Kremlin threatens Poland; Kyiv hit again; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Russia's Defence Ministry claims Europe plans to blockade Kaliningrad and vows to secure Baltic shipping 'decisively' with all available forces (translated). Lavrov ruled out talks with Macron and Burnham, citing a call transcript that both governments call fake. The Kremlin warned Poland of 'symmetrical measures' if it downs Russian missiles over Ukraine. Russia struck Kyiv for a third day. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s2",
+    "s1",
+    "s4"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "No new incident; the rung stays 3 on the Kh-101 and Baltic drone incursions of November. Russian threats against Poland and over Kaliningrad are rhetoric with no physical effect yet, so next-rung odds stay unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against a 13.3 monthly baseline; no serious case in 12 months. No new incursion found. Peskov's warning to Poland does not change tempo. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a 1.7 monthly baseline, and one serious case in 12 months. No new plot surfaced in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious incidents in 12 months, driven by Black Sea ship strikes. The MoD's Baltic shipping pledge adds tail risk; we flag it as a watch item rather than move the score.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a 0.7 monthly baseline and none serious in 12 months. Nothing new. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No crossing of a NATO border since 2022. The Kaliningrad 'blockade' narrative and the threat to Poland are rhetoric with no observed force movement. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Two plant-safety events in 30 days, none serious. No readiness change observed in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against a 0.3 monthly baseline. The fake Macron–Burnham transcript is disinformation but blocks no NATO or EU decision. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Floor 3. Held at high because ind-pretext names Estonia: the 24 November 'open war' warning stands, and Moscow's new Baltic shipping pledge adds to the narrative.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "Floor 1. Held one above it: Finland borders the Gulf of Finland shipping lane that Moscow's Baltic warning covers, and GPS interference persists.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Floor 2. Held one above it: Russian drone strikes on Black Sea shipping near Romanian waters continue, with ind-border-tracks active.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Floor 2. Held one above it: repeated November drone entries pending logging, and Popșoi told the OSCE that Russian drones have violated Moldovan airspace over 120 times.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Russia's Defence Ministry alleges a European plan to blockade Kaliningrad and vows to secure Baltic shipping",
+      "summary": "Russia's Defence Ministry claims European leaders, led by Britain, plan to destabilise Kaliningrad 'up to its blockade and possible annexation' (translated). It says it will act 'decisively and adequately' with all available forces to secure shipping (translated). Lavrov ruled out talks with Macron and Burnham over a call transcript that France and Britain call fake. NATO's Military Committee chair denied any blockade plan.",
+      "category": "military_pressure",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The MoD claims MI6 coordinates a plan, agreed in Kyiv in November, to isolate Kaliningrad by early 2027 with Ukrainian drones; Lavrov says Russia has 'every reason' to think the transcript genuine.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s16",
+        "s19"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Kremlin warns Poland of 'symmetrical measures' over plan to down Russian missiles over Ukraine",
+      "summary": "Kremlin spokesman Dmitry Peskov said Poland's proposal to shoot down Russian missiles over Ukraine heading toward NATO would be 'a very confrontational step' and would require Russia to 'take symmetrical measures', Ukrainska Pravda reports. NATO foreign ministers found no consensus on the plan on 2 December.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Peskov frames Polish interception over Ukraine as a confrontational decision that would oblige Russia to respond symmetrically.",
+      "source_ids": [
+        "s1",
+        "s18"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Ukraine claims hit on Taneco refinery in Tatarstan, over 1,000 km from the front",
+      "summary": "Ukraine's General Staff says forces and the partisan group Chorna Iskra hit the AVT-9 primary processing unit and a tank at Taneco in Nizhnekamsk on the night of 2–3 December. Meduza and The Moscow Times report the mayor described damage in the industrial zone without naming Taneco. Russia's MoD claims 918 drones downed overnight.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0102"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says air defences destroyed 918 Ukrainian drones overnight over many regions.",
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8",
+        "s21"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Russia strikes Kyiv for a third day; shopping centre hit, at least six killed",
+      "summary": "The Kyiv Independent reports at least 6 killed and 53 injured in Kyiv and the oblast on 3 December, including a strike on a shopping centre in Obolonskyi district. Zelensky urged partners to speed air defence. Russia's Defence Ministry claims it hit energy sites, a data centre, drone workshops and a cargo ship east of Odesa.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The MoD says it struck a data centre, energy infrastructure, drone workshops, ammunition stores and ships 'used in the interests of' Ukraine's forces.",
+      "source_ids": [
+        "s9",
+        "s22",
+        "s10",
+        "s15"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Germany to send more IRIS-T missiles to Ukraine as Pistorius rebukes Putin in Russian",
+      "summary": "TASS, citing Germany's Defence Ministry, reports Berlin will send more IRIS-T SLM missiles to Ukraine from Bundeswehr stocks. Pistorius told Putin in Russian that the drone strike near Germany's Kyiv embassy was 'dangerous', 'provocative' and 'completely unacceptable'. German Eurofighters took over Baltic Air Policing at Ämari.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s11",
+        "s12",
+        "s17"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Moldova tells OSCE Russian drones violated its airspace over 120 times; plans interceptor drones",
+      "summary": "Foreign Minister Mihai Popșoi told the OSCE ministerial that Russian drones have crossed Moldovan airspace more than 120 times since 2022, some falling and exploding near villages, and demanded Russian troops leave Transnistria. Prime Minister Tofan said Moldova plans its own interceptor-drone production despite its neutrality.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s13",
+        "s14"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims the capture of Yuryevka in Donetsk Oblast. Ukraine's General Staff reports 110 clashes on 3 December. We see no sign of collapse or breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s23",
+        "s20"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims a hit on the Taneco refinery in Nizhnekamsk, over 1,000 km away, at verification 1. The local mayor reported industrial damage without naming the site.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia struck Kyiv by day for a third day, killing at least six. Russia's MoD claims a hit on a cargo ship east of Odesa. No strike crossed into NATO or Moldovan territory that we found.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s9",
+        "s15"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Lavrov ruled out talks with Macron, Burnham and their teams over a call transcript that both governments call fake. That narrows Europe's channel to Moscow; no truce is near.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s4",
+        "s16"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "No new incursion found in the window. Moldova's foreign minister counts over 120 Russian drone violations since 2022, and Chișinău plans interceptor drones.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Russia's MoD pledged to secure Baltic shipping with 'all available forces' (translated), raising the risk of Russian naval escorts. Russian drone strikes on Black Sea cargo ships continue.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s2",
+        "s15"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Moscow alleges a European plan to blockade Kaliningrad and warns Poland of 'symmetrical measures'. Both fit ind-pretext; we observed no force movement.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s3",
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Meduza's sources link the fake Macron–Burnham transcript to the Kremlin-linked Social Design Agency. Moscow summoned the French and British ambassadors over it.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Germany adds IRIS-T missiles for Ukraine from Bundeswehr stocks, and Pistorius rebuked Putin. German Eurofighters now lead Baltic Air Policing at Ämari.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s11",
+        "s12",
+        "s17"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0102",
+      "date": "2026-12-02",
+      "target_name": "Taneco oil refinery, Nizhnekamsk",
+      "target_type": "refinery",
+      "region": "Republic of Tatarstan",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 1000,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff says forces and Chorna Iskra hit the AVT-9 unit and an RVS-2000 tank at the 16m-tonne refinery overnight into 3 December. Meduza and The Moscow Times cite Nizhnekamsk's mayor reporting industrial-zone damage without naming Taneco. We opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Мінус пальне для армії рф: уражено НПЗ-гігант «Танеко» за 1 000+ км від фронту (Minus fuel for Russia's army: giant Taneco refinery hit 1,000+ km from the front, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43058",
+          "published_at": "2026-12-03T19:07:00+08:00"
+        },
+        {
+          "title": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+          "published_at": "2026-12-03T15:30:00+08:00"
+        },
+        {
+          "title": "Ukrainian Drones Kill 2, Strike Tatarstan's Industrial Hub",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440",
+          "published_at": "2026-12-03T18:38:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-04",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Pack items and our searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no new incursion reported in the window, though search coverage of the past day was thin. Airspace stays at two logged incidents in 30 days against a 90-day baseline of 13.3 a month. That is an undercount while Moldovan, Polish and Latvian cases await primary texts.\n\nThe main signal is official Russian messaging aimed at the Baltic. Russia's Defence Ministry claims European leaders plan to blockade and possibly annex Kaliningrad. It says it will act 'decisively and adequately' with all available forces to secure shipping (translated). Lavrov ruled out talks with Macron and Burnham, citing a call transcript that France and Britain say is fake. Meduza's sources tie the transcript to the Kremlin-linked Social Design Agency. Digi24 reports that NATO Military Committee chair Giuseppe Dragone denied any blockade plan. We assess it is likely (65%) that this is an information operation to deter Baltic support for Ukraine's strikes and to divide Europe. It fits ind-pretext, which is already active. The shipping pledge does raise the chance that Russian warships escort Kaliningrad-bound or shadow-fleet traffic and meet allied forces. We flag it as a watch item rather than move maritime odds, which Black Sea strikes drive.\n\nPeskov said Poland's plan to down Russian missiles over Ukraine would be 'a very confrontational step' requiring 'symmetrical measures'. We read this as deterrent signalling, not a change of intent, consistent with A1. Interception by an ally stays highly unlikely (15%) by February.\n\nRussia struck Kyiv by day for a third day, and Ukraine claims a hit on the Taneco refinery about 1,000 km from the front. Neither touches European territory. Germany's extra IRIS-T missiles and Pistorius's rebuke show resolve hardening after the embassy damage.\n\nOn the ceasefire paradox, Lavrov's refusal to deal with Paris and London narrows Europe's role in talks. No truce is near, so near-term and medium-term risk are both unchanged. All five assumptions remain in force.",
+    "change_my_mind": "Russian warships escorting merchant traffic through the Gulf of Finland or the Baltic, naval or air activity near Kaliningrad beyond routine, or a Polish shoot-down over Ukraine followed by a Russian response against Polish territory.",
+    "competing_explanations": [
+      {
+        "subject": "Russian MoD claim of a European plan to blockade Kaliningrad",
+        "hypotheses": [
+          {
+            "label": "Information operation to deter and divide",
+            "assessment": "Built on a transcript Paris and London call fake and that Meduza's sources link to a Kremlin consultancy; aims to deter Baltic support for Ukraine's strikes and isolate France and Britain.",
+            "estimate": {
+              "probability": 65,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Groundwork for armed escorts or naval pressure in the Baltic",
+            "assessment": "The MoD's pledge to secure shipping with all forces could justify warship escorts of Kaliningrad-bound or shadow-fleet vessels, raising confrontation risk with allied navies.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Pretext for deliberate attack on a NATO state soon",
+            "assessment": "No force movement, mobilisation or stockpiling observed; main force still committed in Ukraine (A1).",
+            "estimate": {
+              "probability": 5,
+              "term": "remote",
+              "confidence": "moderate"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-040",
+      "probability": 15,
+      "note": "Peskov warned Poland of 'symmetrical measures'; no ally has moved toward adopting interception rules. Unchanged."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A1",
+      "text": null,
+      "reason": "Moscow's Kaliningrad and Poland threats are conditional and rhetorical; no force movement or attributable attack on NATO territory was observed."
+    }
+  ],
+  "taiwan": "The most direct effect runs through air-defence interceptors. Zelensky is pressing for faster Patriot deliveries, which the Kyiv Independent says the Pentagon has not yet approved, after three days of daytime jet-drone raids on Kyiv. Germany is now drawing IRIS-T missiles from Bundeswehr stocks. Rising European and Ukrainian demand for PAC-3 and short-range interceptors competes with Taiwan's own orders and backlogs, a modest but real pressure on delivery priority. The raids are also a lesson for Taiwan: cheap jet-powered drones in daylight waves are overwhelming layered defences in a capital, which strengthens the case for mass counter-drone systems over scarce high-end missiles. Moscow's fabricated-transcript campaign over Kaliningrad shows how state media can manufacture a 'blockade' pretext, a technique Beijing could mirror around Kinmen or Matsu.",
+  "next_72h": [
+    {
+      "date": "2026-12-05",
+      "event": "F-2026-017 on Moldova's November drone violations reaches its resolution date.",
+      "why": "A ministry tally would confirm the November count and the airspace undercount."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "Possible further Russian daytime raids on Kyiv and night strikes routed toward western Ukraine.",
+      "why": "Routes near Poland, Romania and Moldova drive the next airspace incident."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Kremlin threatens Poland with \"symmetrical measures\" if it shoots down Russian missiles over Ukraine",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065863/",
+      "language": "en",
+      "published_at": "2026-12-03T23:27:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Главное за день (The day's main news, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69576",
+      "language": "ru",
+      "published_at": "2026-12-04T02:42:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Европейские лидеры обсуждают планы дестабилизации обстановки вокруг Калининградской области (European leaders discuss destabilising Kaliningrad, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69562",
+      "language": "ru",
+      "published_at": "2026-12-03T17:55:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Russian foreign minister ruled out talks with Macron and Burnham, citing a fake transcript of the two plotting to blockade Kaliningrad and Crimea",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+      "language": "en",
+      "published_at": "2026-12-04T05:23:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "O regiune strategică rusă, între blocadă și amenințarea anexării: Moscova acuză Europa, NATO neagă planurile (Moscow accuses Europe, NATO denies, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/europenii-se-pregatesc-sa-anexeze-o-regiune-strategica-rusa-iar-autoritatile-s-au-pregatit-de-o-blocada-totala-clameaza-moscova-4063777",
+      "language": "ro",
+      "published_at": "2026-12-03T19:12:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Мінус пальне для армії рф: уражено НПЗ-гігант «Танеко» за 1 000+ км від фронту (Minus fuel for Russia's army: giant Taneco refinery hit 1,000+ km from the front, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43058",
+      "language": "uk",
+      "published_at": "2026-12-03T19:07:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+      "language": "en",
+      "published_at": "2026-12-03T15:30:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Ukrainian Drones Kill 2, Strike Tatarstan's Industrial Hub",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440",
+      "language": "en",
+      "published_at": "2026-12-03T18:38:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/",
+      "language": "en",
+      "published_at": "2026-12-04T03:11:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Kyiv, the Kyiv region, our Dnipro region... are under brutal Russian strikes every single day",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22068",
+      "language": "en",
+      "published_at": "2026-12-04T02:37:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Берлин намерен передать Киеву дополнительные ракеты для ПВО для ЗРК IRIS-T SLM (Berlin to give Kyiv additional IRIS-T SLM air-defence missiles, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/408913",
+      "language": "ru",
+      "published_at": "2026-12-04T04:27:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "German Defense Minister Pistorius addresses Putin in Russian, calls drone crash near Germany's embassy in Kyiv a provocation",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/03/german-defense-minister-pistorius-addresses-putin-in-russian-calls-drone-crash-near-germany-s-embassy-in-kyiv-a-provocation",
+      "language": "en",
+      "published_at": "2026-12-04T01:41:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Попшой на заседании ОБСЕ: «Российские дроны более 120 раз нарушали воздушное пространство Молдовы» (Popșoi at the OSCE: Russian drones violated Moldovan airspace more than 120 times, translated)",
+      "outlet": "NewsMaker (Moldova)",
+      "category": "eu_regional_press",
+      "url": "https://newsmaker.md/ru/popshoi-na-zasedanii-obse",
+      "language": "ru",
+      "published_at": "2026-12-04T02:21:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Тофан о производстве дронов-перехватчиков: «Нейтральный статус не мешает Молдове развивать оборонную промышленность» (Tofan on interceptor-drone production, translated)",
+      "outlet": "NewsMaker (Moldova)",
+      "category": "eu_regional_press",
+      "url": "https://newsmaker.md/ru/tofan-o-proizvodstve-dronov-perehvatchikov-neytralnyy-status-ne-meshaet-moldove-razvivat-oboronnuyu-promyshlennost",
+      "language": "ru",
+      "published_at": "2026-12-04T03:30:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами... (Today Russian forces struck with drones..., translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69569",
+      "language": "ru",
+      "published_at": "2026-12-03T22:27:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Ответ С.В.Лаврова на вопрос СМИ относительно записи разговора британского премьера и французского президента (Lavrov on the UK–France call recording, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97463",
+      "language": "ru",
+      "published_at": "2026-12-04T02:31:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "German Air Force takes over NATO Baltic Air Policing at Ämari from Turkey",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610213239/german-air-force-takes-over-nato-baltic-air-policing-at-amari-from-turkey",
+      "language": "en",
+      "published_at": "2026-12-03T14:01:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Russian drone strikes near Kyiv's German embassy as eight killed in attacks on Ukraine's capital – as it happened",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+      "language": "en",
+      "published_at": "2026-12-03T01:07:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Moscow Accuses Europe of Possible Plan to 'Annex' Kaliningrad",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/03/moscow-accuses-europe-of-possible-plan-to-annex-kaliningrad-a812441",
+      "language": "en",
+      "published_at": "2026-12-03T19:57:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Оперативна інформація станом на 22:00 03.12.2026 щодо відбиття російського вторгнення (Operational update as of 22:00 on 3 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43061",
+      "language": "uk",
+      "published_at": "2026-12-04T04:02:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 918 украинских беспилотных летательных аппаратов (918 Ukrainian drones intercepted overnight, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69557",
+      "language": "ru",
+      "published_at": "2026-12-03T13:22:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Russia bombards Kyiv with drones on third day of terror, several killed in shopping center strike",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+      "language": "en",
+      "published_at": "2026-12-03T16:39:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Подразделения группировки войск «Центр» освободили населенный пункт Юрьевка Донецкой Народной Республики (Centre group units 'liberated' Yuryevka, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69561",
+      "language": "ru",
+      "published_at": "2026-12-03T17:04:00+08:00",
+      "accessed_at": "2026-12-04T06:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-04T05:42:13+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 13.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1707,
+    "source_count": 23,
+    "source_category_count": 7
+  }
+}

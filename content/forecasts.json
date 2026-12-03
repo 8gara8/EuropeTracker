@@ -1134,6 +1134,11 @@
           "date": "2026-12-03",
           "probability": 15,
           "note": "NATO found no consensus on 2 December, but Rubio backed a targeted state's right to intercept, with coordination with Kyiv. Germany and Italy object."
+        },
+        {
+          "date": "2026-12-04",
+          "probability": 15,
+          "note": "Peskov warned Poland of 'symmetrical measures'; no ally has moved toward adopting interception rules. Unchanged."
         }
       ],
       "status": "open",

@@ -3472,6 +3472,50 @@
       "seed": false,
       "added": "2026-12-03",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0102",
+      "date": "2026-12-02",
+      "target_name": "Taneco oil refinery, Nizhnekamsk",
+      "target_type": "refinery",
+      "region": "Republic of Tatarstan",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 1000,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff says forces and Chorna Iskra hit the AVT-9 unit and an RVS-2000 tank at the 16m-tonne refinery overnight into 3 December. Meduza and The Moscow Times cite Nizhnekamsk's mayor reporting industrial-zone damage without naming Taneco. We opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Мінус пальне для армії рф: уражено НПЗ-гігант «Танеко» за 1 000+ км від фронту (Minus fuel for Russia's army: giant Taneco refinery hit 1,000+ km from the front, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43058",
+          "published_at": "2026-12-03T19:07:00+08:00"
+        },
+        {
+          "title": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+          "published_at": "2026-12-03T15:30:00+08:00"
+        },
+        {
+          "title": "Ukrainian Drones Kill 2, Strike Tatarstan's Industrial Hub",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440",
+          "published_at": "2026-12-03T18:38:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-04",
+      "updated": null
     }
   ]
 }
