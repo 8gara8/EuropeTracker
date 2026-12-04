@@ -3516,6 +3516,131 @@
       "seed": false,
       "added": "2026-12-04",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0103",
+      "date": "2026-12-03",
+      "target_name": "Sverdlov Plant (explosives), Dzerzhinsk",
+      "target_type": "defence_industry",
+      "region": "Nizhny Novgorod Oblast",
+      "occupied_territory": false,
+      "lat": 56.24,
+      "lon": 43.46,
+      "distance_km": 780,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and HUR claim drones hit the Sverdlov plant, one of Russia's largest explosives makers, overnight into 4 December. Meduza says it is Russia's only HMX and RDX producer and cites Astra eyewitness footage. We opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43066",
+          "published_at": "2026-12-04T18:40:00+08:00"
+        },
+        {
+          "title": "Наші активні дії далекобійних санкцій по російському ВПК цієї ночі (Our long-range sanctions against Russia's defence industry tonight, translated)",
+          "outlet": "Ukrainian military intelligence HUR (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/DIUkraine/10085",
+          "published_at": "2026-12-04T19:24:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones hit a military plant in the Nizhny Novgorod region and a port in the Krasnodar region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+          "published_at": "2026-12-04T16:45:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-05",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0104",
+      "date": "2026-12-03",
+      "target_name": "53rd GRAU arsenal, Yuganets",
+      "target_type": "ammunition_depot",
+      "region": "Nizhny Novgorod Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 780,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on the 53rd arsenal of the Main Missile and Artillery Directorate overnight into 4 December, with explosions and fires. Meduza reports drones attacked the arsenal at Yuganets. Regional authorities made no announcement.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43066",
+          "published_at": "2026-12-04T18:40:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones hit a military plant in the Nizhny Novgorod region and a port in the Krasnodar region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+          "published_at": "2026-12-04T16:45:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-05",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0105",
+      "date": "2026-12-03",
+      "target_name": "Port of Temryuk",
+      "target_type": "other",
+      "region": "Krasnodar Krai",
+      "occupied_territory": false,
+      "lat": 45.28,
+      "lon": 37.38,
+      "distance_km": 280,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and Zelensky claim a hit on Temryuk, a port supplying occupied Crimea, overnight into 4 December. Meduza cites eyewitness material suggesting a ship anchored there was damaged. Krasnodar authorities made no announcement.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43066",
+          "published_at": "2026-12-04T18:40:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones hit a military plant in the Nizhny Novgorod region and a port in the Krasnodar region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+          "published_at": "2026-12-04T16:45:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+          "published_at": "2026-12-05T03:36:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-05",
+      "updated": null
     }
   ]
 }

@@ -517,6 +517,11 @@
           "date": "2026-11-29",
           "probability": 98,
           "note": "NewsMaker reports that Moldova's ministry called the 28 November drone its 20th violation in November. We resolve once we open the ministry's own text."
+        },
+        {
+          "date": "2026-12-05",
+          "probability": 98,
+          "note": "Due today. NewsMaker's report of 20 November violations stands, but we have still not opened the ministry's own tally, so we hold before resolving."
         }
       ],
       "status": "open",
@@ -889,7 +894,13 @@
       "base_rate": 10,
       "base_rate_note": "Only Finland (2023) and now Estonia have shut all road crossings with Russia. Raised because Nausėda raised the option after the Threod plot, though Kaliningrad transit constrains Lithuania.",
       "opened": "2026-11-17",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-05",
+          "probability": 15,
+          "note": "Lithuania suspended its extra Kaliningrad border deployment, saying it expects nothing new from Russia, which lowers the odds of closing all crossings soon."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,
@@ -1139,6 +1150,11 @@
           "date": "2026-12-04",
           "probability": 15,
           "note": "Peskov warned Poland of 'symmetrical measures'; no ally has moved toward adopting interception rules. Unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "probability": 20,
+          "note": "Trump said downing Russian missiles over Ukraine is 'up to' Poland, which removes a US brake on a national decision. NATO still lacks consensus."
         }
       ],
       "status": "open",

@@ -1,0 +1,976 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "window": {
+    "start": "2026-12-04T05:30:00+08:00",
+    "end": "2026-12-05T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-05T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Estonia warns of Baltic closure if Russia attacks; Trump leaves Polish intercepts 'up to them'; blast kills five at Sarov; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Estonia's foreign minister warned that the Baltic would close to Russian shipping if Russia attacked an ally; the Kremlin called that escalation. Lithuania ended its extra Kaliningrad border deployment, saying it expects nothing new. Trump said downing Russian missiles over Ukraine is 'up to' Poland. An explosion killed five at Russia's Sarov nuclear-weapons centre; officials report no radiation, and Kyiv denies involvement. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s5",
+    "s6",
+    "s9",
+    "s8"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "No new incident; the rung stays 3 on the November Kh-101 and Baltic drone incursions. The Baltic closure warning and Kaliningrad claims are rhetoric with no physical effect, so next-rung odds stay unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against a 13.3 monthly baseline; no serious case in 12 months. No new incursion found. Trump's remark eases a US brake on Polish intercepts but not tempo. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a 1.7 monthly baseline, one serious case in 12 months. The SBU–Polish operation against an FSB/GRU network targets plots inside Ukraine. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious incidents in 12 months, driven by Black Sea ship strikes. Tsahkna's wartime Baltic closure warning adds rhetoric, not activity. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a 0.7 monthly baseline and none serious in 12 months. Nothing new. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No incident in 30 days and none serious since 2022. Imagery shows Russian infrastructure near Estonia and Finland, but Estonia's military sees no rising threat. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Two plant-safety incidents in 30 days, none serious in 12 months. The Sarov blast involved conventional charges with no radiation reported; Zaporizhzhia remains on diesel. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a 0.3 monthly baseline. The fake Macron–Burnham transcript campaign continues but has blocked no decision. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Held at 4, one above the floor of 3: ind-pretext names Estonia, and Moscow is framing Tsahkna's Baltic closure warning as escalation. Estonia's own military reports no increased threat at the border.",
+        "source_ids": [
+          "s9",
+          "s10"
+        ],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: Baltic GPS interference persists, and imagery shows Russian depots and training-ground construction near the border.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: Russian strike routes still run near the border (ind-border-tracks), and Black Sea ship strikes near Romanian waters continue.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: drone crossings ran at a record pace in October and November, and Russian strike routes over southern Ukraine continue (ind-border-tracks).",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Estonia warns the Baltic would close to Russia in a war; Lithuania ends extra Kaliningrad border deployment",
+      "summary": "Estonia's foreign minister Margus Tsahkna said the Baltic, including the Gulf of Finland, would close to Russian shipping if Russia attacked an EU or NATO state. He ruled out a peacetime blockade. US NATO ambassador Matthew Whitaker called Russia's Kaliningrad blockade claims 'absolute nonsense'. Lithuania's defence minister Robertas Kaunas suspended the extra border mission, citing intelligence that nothing new is expected.",
+      "category": "military_pressure",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Peskov said Tsahkna's remarks escalate tension and fuel 'Russophobia'. TASS relayed Zakharova mocking the British and French denial of the alleged Macron–Burnham call.",
+      "source_ids": [
+        "s9",
+        "s13",
+        "s12",
+        "s14"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Imagery shows Russian roads, depots and cleared airfields near Estonia and Finland; Estonian army sees no rising threat",
+      "summary": "Meduza reviewed OSINT and Reuters findings on cleared forest, new roads, a container yard at the former Smuravyevo airfield and new compounds in Karelia. It found no troop build-up or mobilisation. Col. Aron Kalmus of the Estonian Defence Forces said there are 'no indications of a distinctly military rationale'. An ICDS analyst attributes some roads to gas and power lines.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s11",
+        "s10"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Trump says shooting down Russian missiles over Ukraine is 'up to' Poland",
+      "summary": "Asked in a NewsNation interview about Poland's proposal to intercept Russian missiles and drones over Ukraine, Trump said, 'That's up to them.' NATO has no consensus, and Rubio earlier backed a targeted state's right to shoot missiles down. The Kremlin had threatened Warsaw with 'symmetrical measures' on 3 December.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Peskov called Polish interception over Ukraine 'a very confrontational step' requiring 'symmetrical measures'.",
+      "source_ids": [
+        "s8"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Explosion kills five at Russia's Sarov nuclear-weapons centre; Kyiv denies involvement",
+      "summary": "A propellant charge detonated at about 21:40 on 3 December in a conventional-warhead building of VNIIEF in Sarov, killing five and injuring one. VNIIEF and Rosatom say there was no threat to fissile materials, and background radiation stayed normal. The IAEA says Russia called it an industrial matter. Ukraine's President's Office denied involvement and warned that Moscow could blame Kyiv.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "VNIIEF told Mediazona the blast was unrelated to Ukrainian drones; Russian officials told the IAEA it was 'entirely unrelated to any external influence'.",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Ukraine claims hits on Sverdlov explosives plant, a GRAU arsenal and Temryuk port",
+      "summary": "Ukraine's General Staff and HUR claim that overnight into 4 December drones struck the Sverdlov plant in Dzerzhinsk, Russia's only producer of HMX and RDX, and the 53rd GRAU arsenal at Yuganets. They also claim hits on Temryuk port and a military intelligence centre. Meduza notes that Nizhny Novgorod and Krasnodar authorities made no announcement.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0103",
+        "STR-2026-0104",
+        "STR-2026-0105"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Russian jet drones hit central Kyiv again and fly near the Polish border; EU releases EUR 1.79 billion for air defence",
+      "summary": "Drone debris injured four people in central Kyiv on 4 December, including a teenager, and damaged Suspilne's office. Ukraine's Air Force tracked jet-powered drones toward Sokal and across Volyn, close to Poland. The Commission unlocked EUR 1.79 billion from the EUR 90 billion loan for SAMP/T NG, Piorun, drones and ammunition.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s18",
+        "s16",
+        "s17",
+        "s19",
+        "s4"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "SBU and Polish police target FSB/GRU network plotting killings of Ukrainian soldiers",
+      "summary": "The SBU says its 'Proxy break' operation, with Ukraine's National Police and Polish law enforcement, exposed 42 members of a network acting for the FSB and GRU in Ukraine and the EU. The network planned to kill soldiers with car bombs and poisoned 'volunteer' aid. Forty searches were carried out, and one suspect has been charged. The SBU named no specific European plot.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s15"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Air Assault Forces commander Oleh Apostol claims Operation Whale has retaken about 875 km2 and 37 settlements since January on the Dnipropetrovsk–Donetsk–Zaporizhzhia boundary. Ukraine's General Staff reported 178 clashes and 3,819 Russian kamikaze drones on 4 December. No sign of collapse on either side.",
+      "development_ids": [],
+      "source_ids": [
+        "s4",
+        "s22"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims strikes on the Sverdlov explosives plant, the 53rd GRAU arsenal and Temryuk port overnight into 4 December, all at verification 1. Russia's Defence Ministry, via TASS, claims 19 Ukrainian drones downed by day on 4 December.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s21"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia hit central Kyiv with drones and an evening ballistic attack after three days of daytime raids. Jet-powered Gerans were tracked over Lviv and Volyn oblasts near Poland. No crossing into NATO or Moldova was reported.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s18",
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "No truce is near. Rosatom's proposal of a local ceasefire from 5 December to repair Zaporizhzhia's Ferosplavna line awaits Kyiv's reply, by Rosatom's account; the IAEA is mediating. Moscow keeps refusing to deal with Paris and London over the alleged transcript.",
+      "development_ids": [],
+      "source_ids": [
+        "s20",
+        "s14"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "No incursion into NATO or Moldovan airspace was found in the window. Trump said intercepts over Ukraine are 'up to' Poland, easing one brake on Warsaw's proposal.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s8"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "The SBU, working with Polish law enforcement, exposed a 42-member FSB/GRU network that plotted killings in Ukraine and was active in the EU. No European plot was named, so we log no incident.",
+      "development_ids": [
+        "d7"
+      ],
+      "source_ids": [
+        "s15"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Tsahkna warned that the Baltic would close to Russia in a war, and the Kremlin called that escalation. Lithuania ended its extra Kaliningrad border deployment. Imagery shows Russian infrastructure near Estonia and Finland, but Estonia's army sees no rising threat.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s9",
+        "s12",
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "A conventional blast killed five at VNIIEF in Sarov, with no radiation reported; Kyiv denies involvement. Zaporizhzhia has run on diesel since losing its last line on 25 November.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7",
+        "s20"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Russian state media and officials keep amplifying the fake Macron–Burnham 'transcript'. Meduza reports state TV now threatens France and Britain with nuclear strikes, and TASS relayed Zakharova mocking their denials.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s23",
+        "s14"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "The EU released EUR 1.79 billion for Ukrainian air defence, drones and ammunition, and the EU High Representative condemned Russia's attacks on civilians. ERR, citing The Times, reports a British battalion's 2027 Estonia deployment slipped to 2028 after failed readiness tests.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s19",
+        "s25",
+        "s24"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0103",
+      "date": "2026-12-03",
+      "target_name": "Sverdlov Plant (explosives), Dzerzhinsk",
+      "target_type": "defence_industry",
+      "region": "Nizhny Novgorod Oblast",
+      "occupied_territory": false,
+      "lat": 56.24,
+      "lon": 43.46,
+      "distance_km": 780,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and HUR claim drones hit the Sverdlov plant, one of Russia's largest explosives makers, overnight into 4 December. Meduza says it is Russia's only HMX and RDX producer and cites Astra eyewitness footage. We opened no Russian official source.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43066",
+          "published_at": "2026-12-04T18:40:00+08:00"
+        },
+        {
+          "title": "Наші активні дії далекобійних санкцій по російському ВПК цієї ночі (Our long-range sanctions against Russia's defence industry tonight, translated)",
+          "outlet": "Ukrainian military intelligence HUR (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/DIUkraine/10085",
+          "published_at": "2026-12-04T19:24:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones hit a military plant in the Nizhny Novgorod region and a port in the Krasnodar region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+          "published_at": "2026-12-04T16:45:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-05",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0104",
+      "date": "2026-12-03",
+      "target_name": "53rd GRAU arsenal, Yuganets",
+      "target_type": "ammunition_depot",
+      "region": "Nizhny Novgorod Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 780,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on the 53rd arsenal of the Main Missile and Artillery Directorate overnight into 4 December, with explosions and fires. Meduza reports drones attacked the arsenal at Yuganets. Regional authorities made no announcement.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43066",
+          "published_at": "2026-12-04T18:40:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones hit a military plant in the Nizhny Novgorod region and a port in the Krasnodar region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+          "published_at": "2026-12-04T16:45:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-05",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0105",
+      "date": "2026-12-03",
+      "target_name": "Port of Temryuk",
+      "target_type": "other",
+      "region": "Krasnodar Krai",
+      "occupied_territory": false,
+      "lat": 45.28,
+      "lon": 37.38,
+      "distance_km": 280,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and Zelensky claim a hit on Temryuk, a port supplying occupied Crimea, overnight into 4 December. Meduza cites eyewitness material suggesting a ship anchored there was damaged. Krasnodar authorities made no announcement.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43066",
+          "published_at": "2026-12-04T18:40:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones hit a military plant in the Nizhny Novgorod region and a port in the Krasnodar region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+          "published_at": "2026-12-04T16:45:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+          "published_at": "2026-12-05T03:36:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-05",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion reported in the window, though search indexing of the past day was thin. Airspace stays at two logged incidents in 30 days against a 90-day baseline of 13.3 a month. That remains an undercount while Moldovan, Polish and Latvian cases await primary texts.\n\nThe main signal is a Baltic deterrence exchange on top of Russia's Kaliningrad 'blockade' narrative. Estonia's foreign minister Margus Tsahkna said the Baltic would close to Russian shipping if Russia attacked an ally, and ruled out a peacetime blockade. Peskov said this fuels tension and 'Russophobia'. US NATO ambassador Matthew Whitaker called the blockade claims 'absolute nonsense'. We assess Moscow will cite Tsahkna's words as evidence for its narrative, which sustains ind-pretext but adds nothing observable on the ground. Two signals cut the other way. Lithuania ended its extra Kaliningrad border deployment, saying intelligence shows nothing new expected. Estonia's Col. Aron Kalmus sees no increased threat beyond the border. Meduza's review of imagery finds Russian roads, depots and cleared airfields near Estonia and Finland, but no troop build-up. ind-redeployment stays at watch.\n\nTrump said intercepting Russian missiles over Ukraine is 'up to' Poland. With Rubio's earlier backing, we assess Washington is no longer a brake on a national Polish decision, and we raise F-2026-040 to highly unlikely (20%). A Polish shoot-down over Ukraine would test the Kremlin's 'symmetrical measures' threat.\n\nThe Sarov blast that killed five was, by VNIIEF's account, a conventional propellant charge with no radiation release. Kyiv denies involvement and warns that Moscow may use it as a pretext. Nuclear odds stay remote (3%).\n\nJet-powered Gerans flew toward Sokal and across Volyn, close to Poland, so ind-border-tracks stays relevant.\n\nOn the ceasefire paradox, Russia's offer of a local truce for Zaporizhzhia line repairs is technical, not political. Near-term and medium-term risk are unchanged. All five assumptions remain in force.",
+    "change_my_mind": "A Russian naval escort or warship deployment toward the Gulf of Finland, Lithuania re-deploying to the Kaliningrad border on fresh intelligence, or an official Russian claim that Ukraine caused the Sarov blast would raise military-pressure and next-rung odds.",
+    "competing_explanations": [
+      {
+        "subject": "Russian construction near the Estonian and Finnish borders",
+        "hypotheses": [
+          {
+            "label": "Long-term basing for post-war force expansion",
+            "assessment": "Fits the depots, Karelia compounds and Leningrad Military District growth, with units still in Ukraine and no mobilisation seen.",
+            "estimate": {
+              "probability": 60,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Mostly civil or routine works",
+            "assessment": "ICDS's Kohv ties the roads to Gazprom pipelines and power lines, and the EDF compares the clearing to forestry. That does not explain the Karelia military compounds.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Near-term staging for an operation against Estonia",
+            "assessment": "No troop deployments, stockpiling or mobilisation are observed, and Estonian and Lithuanian intelligence see no rising threat.",
+            "estimate": {
+              "probability": 5,
+              "term": "remote",
+              "confidence": "moderate"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-040",
+      "probability": 20,
+      "note": "Trump said downing Russian missiles over Ukraine is 'up to' Poland, which removes a US brake on a national decision. NATO still lacks consensus."
+    },
+    {
+      "id": "F-2026-030",
+      "probability": 15,
+      "note": "Lithuania suspended its extra Kaliningrad border deployment, saying it expects nothing new from Russia, which lowers the odds of closing all crossings soon."
+    },
+    {
+      "id": "F-2026-017",
+      "probability": 98,
+      "note": "Due today. NewsMaker's report of 20 November violations stands, but we have still not opened the ministry's own tally, so we hold before resolving."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct link is air defence supply. The EU's EUR 1.79 billion tranche funds European SAMP/T NG and Piorun, not US Patriots. That should ease marginally the pull on the Patriot interceptor backlog that Taiwan also draws on. NATO officials already attribute delivery delays to shortage rather than policy. Second, the fight against jet-powered Gerans is a direct lesson for Taiwan. Ukraine now pays fivefold bonuses for downing them with short-range guns, which points to cheap gun- and drone-based layers against fast one-way attack drones. Third, Trump's 'up to them' on Polish intercepts suggests Washington is willing to leave escalation choices to frontline allies. Beijing may read that as a sign of looser US control of escalation, not of weaker commitment. The size of each effect is small.",
+  "next_72h": [
+    {
+      "date": "2026-12-06",
+      "event": "IAEA or Rosatom word on whether Russia's proposed 5 December local truce for Ferosplavna line repairs took effect.",
+      "why": "Restoring off-site power would end the plant's reliance on diesel since 25 November."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "Possible Russian official comment blaming Ukraine for the Sarov blast as the investigation proceeds.",
+      "why": "Kyiv warns that Moscow could use it to justify escalation."
+    },
+    {
+      "date": "2026-12-07",
+      "event": "The EU Council's two-week agenda begins, including the Eurogroup on 10 December and Ecofin on 11 December.",
+      "why": "Watch for shadow-fleet sanctions and Ukraine financing decisions."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ua_deep_strikes",
+      "value": 3,
+      "unit": "count",
+      "period": "night of 3–4 Dec",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "note": "Sverdlov plant, Yuganets arsenal and Temryuk port; all at verification 1."
+    },
+    {
+      "id": "znpp_offsite_power_lines",
+      "value": 0,
+      "unit": "count",
+      "period": "since 25 Nov",
+      "source_ids": [
+        "s20"
+      ],
+      "note": "Running on emergency diesel generators; repairs await a local truce."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Сили оборони уразили завод ім. Свердлова, 53 арсенал ГРАУ і порт «Темрюк» (Defence Forces hit the Sverdlov plant, 53rd GRAU arsenal and Temryuk port, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43066",
+      "language": "uk",
+      "published_at": "2026-12-04T18:40:00+08:00",
+      "accessed_at": "2026-12-05T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Наші активні дії далекобійних санкцій по російському воєнно-промисловому комплексу цієї ночі (Our long-range sanctions against Russia's defence industry tonight, translated)",
+      "outlet": "Ukrainian military intelligence HUR (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/DIUkraine/10085",
+      "language": "uk",
+      "published_at": "2026-12-04T19:24:00+08:00",
+      "accessed_at": "2026-12-05T05:50:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Ukrainian drones hit a military plant in the Nizhny Novgorod region and a port in the Krasnodar region",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
+      "language": "en",
+      "published_at": "2026-12-04T16:45:00+08:00",
+      "accessed_at": "2026-12-05T05:50:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+      "language": "en",
+      "published_at": "2026-12-05T03:36:00+08:00",
+      "accessed_at": "2026-12-05T05:55:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Explosion Kills 5 at Top Nuclear Research Facility in Nizhny Novgorod",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449",
+      "language": "en",
+      "published_at": "2026-12-04T15:42:00+08:00",
+      "accessed_at": "2026-12-05T05:50:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-05T02:19:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/",
+      "language": "en",
+      "published_at": "2026-12-05T02:21:00+08:00",
+      "accessed_at": "2026-12-05T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Trump says it's up to Poland whether to shoot down Russian missiles over Ukraine",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066090/",
+      "language": "en",
+      "published_at": "2026-12-04T22:47:00+08:00",
+      "accessed_at": "2026-12-05T05:55:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Minister: Estonia would help close Baltic Sea if Russia attacked EU, NATO",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610215852/minister-estonia-would-help-close-baltic-sea-if-russia-attacked-eu-nato",
+      "language": "en",
+      "published_at": "2026-12-04T20:38:00+08:00",
+      "accessed_at": "2026-12-05T06:00:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "EDF colonel: No increase in military threat other side of the Russian border",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610215897/edf-colonel-no-increase-in-military-threat-other-side-of-the-russian-border",
+      "language": "en",
+      "published_at": "2026-12-04T21:39:00+08:00",
+      "accessed_at": "2026-12-05T05:55:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Open-source analysts have found that Russia is building roads and clearing forests and old airfields near its borders with Estonia and Finland",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us",
+      "language": "en",
+      "published_at": "2026-12-05T03:17:00+08:00",
+      "accessed_at": "2026-12-05T05:55:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Lithuania suspends additional troop deployments along Kaliningrad border",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/",
+      "language": "en",
+      "published_at": "2026-12-05T00:43:00+08:00",
+      "accessed_at": "2026-12-05T05:50:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "US ambassador to NATO: Russia's claims about threats to Kaliningrad Oblast are nonsense",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066117/",
+      "language": "en",
+      "published_at": "2026-12-05T01:29:00+08:00",
+      "accessed_at": "2026-12-05T06:00:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Мария Захарова высмеяла попытку Британии и Франции опровергнуть разговор их лидеров (Maria Zakharova mocked Britain's and France's attempt to deny their leaders' conversation, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409069",
+      "language": "ru",
+      "published_at": "2026-12-05T03:12:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "СБУ викрила міжнародну мережу російських спецслужб (operation 'Proxy break') (The SBU exposed an international network of Russian special services, translated)",
+      "outlet": "Security Service of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/s/SBUkr",
+      "language": "uk",
+      "published_at": "2026-12-04",
+      "accessed_at": "2026-12-05T05:50:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Львівщина: реактивний БпЛА на Сокаль (Lviv oblast: jet drone heading for Sokal, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/102068",
+      "language": "uk",
+      "published_at": "2026-12-05T04:04:00+08:00",
+      "accessed_at": "2026-12-05T05:55:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Волинь: реактивний БпЛА повз Колки на Рожище (Volyn: jet drone past Kolky toward Rozhyshche, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/102065",
+      "language": "uk",
+      "published_at": "2026-12-05T03:54:00+08:00",
+      "accessed_at": "2026-12-05T05:55:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Evening Russian strike on central Kyiv: four injured, including teenager, office building damaged",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066124/",
+      "language": "en",
+      "published_at": "2026-12-05T02:14:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Uniunea Europeană a trimis Ucrainei aproape 1,8 miliarde de euro pentru achiziţii de armament (The EU sent Ukraine almost EUR 1.8 billion for arms purchases, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/uniunea-europeana-a-trimis-ucrainei-aproape-18-miliarde-de-euro-pentru-achizitii-de-armament-4066219",
+      "language": "ro",
+      "published_at": "2026-12-05T02:52:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Russia proposes December 5 ceasefire to repair Zaporizhzhia nuclear plant power line",
+      "outlet": "hromadske",
+      "category": "ua_independent",
+      "url": "https://hromadske.ua/en/war/275302-russia-proposes-december-5-ceasefire-to-repair-zaporizhzhia-nuclear-plant-power-line",
+      "language": "en",
+      "published_at": "2026-12-01",
+      "accessed_at": "2026-12-05T06:05:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Средства ПВО за день сбили 19 украинских беспилотников над регионами РФ (Air defences downed 19 Ukrainian drones over Russian regions during the day, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409060",
+      "language": "ru",
+      "published_at": "2026-12-05T01:19:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Оперативна інформація станом на 22:00 04.12.2026 (Operational update as of 22:00 on 4 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43079",
+      "language": "uk",
+      "published_at": "2026-12-05T04:03:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "A fake transcript had Macron and Burnham plotting to blockade Kaliningrad and Crimea. Now Russian state TV is threatening France and Britain with nuclear annihilation.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/04/a-fake-transcript-had-macron-and-burnham-plotting-to-blockade-kaliningrad-and-crimea-now-russian-state-tv-is-threatening-france-and-britain-with-nuclear-annihilation",
+      "language": "en",
+      "published_at": "2026-12-04T16:05:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "British battalion's 2027 Estonia deployment delayed after readiness test failure",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610215471/british-battalion-s-2027-estonia-deployment-delayed-after-readiness-test-failure",
+      "language": "en",
+      "published_at": "2026-12-04T15:22:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
+      "language": "en",
+      "published_at": "2026-12-05T05:20:00+08:00",
+      "accessed_at": "2026-12-05T05:45:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-05T05:43:03+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 13.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1992,
+    "source_count": 25,
+    "source_category_count": 7
+  }
+}
