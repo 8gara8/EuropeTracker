@@ -1,0 +1,959 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "window": {
+    "start": "2026-12-05T05:30:00+08:00",
+    "end": "2026-12-06T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-06T06:15:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "UK backs allied intercepts over Ukraine; Zaporizhzhia truce for repairs; Kyiv and Warsaw expose Russian poison network; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Russia fired 25 cruise missiles and 123 drones at Ukraine overnight into 5 December, and jet-powered drones again flew across Volyn toward the Polish border. UK Defence Secretary Wes Streeting backed allies downing Russian missiles over Ukraine that threaten their airspace. An IAEA-brokered local ceasefire let repairs begin on Zaporizhzhia's last power line. Kyiv and Warsaw exposed a Russian-run poisoning and sabotage network that reached into the EU. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s2",
+    "s4",
+    "s13"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "We log no new incident. The highest rung in 30 days is still 3: Kh-101s in Poland on 20 November and drones over Lithuania and Latvia on 11 November. Rung-4 odds stay unlikely (35%). Western strike routes keep a deadly debris case possible, but NATO soil has seen only one such death since 2022."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: two logged incidents in 30 days against a baseline of 13 a month, and no serious incident in 12 months. Jet-drone routes across Volyn toward Poland keep the risk live, but no new incursion was confirmed. Unchanged.",
+        "source_ids": [
+          "s24"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: one incident in 30 days against a baseline of 1.7 a month, and one serious incident in 12 months. Proxy Break shows lethal Russian proxy networks reaching the EU, but there was no new attack in Europe. Unchanged.",
+        "source_ids": [
+          "s19",
+          "s20"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: ten serious incidents in 12 months, mostly ship strikes in the Black Sea, and none logged in 30 days. Nothing new in the window, and the winter risk to Baltic cables persists. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base rate: no serious incident in 12 months, against a baseline of 0.7 a month. A cyberattack briefly took Greece's tax site offline; its origin is unknown and there is no Russian attribution. Unchanged.",
+        "source_ids": [
+          "s30"
+        ]
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base rate: no logged incident in 30 days and no serious incident since 2022. Open-source imagery shows Russian roads and an airfield near Estonia, but no troop build-up. Unchanged.",
+        "source_ids": [
+          "s18"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base rate: two plant-safety incidents in 30 days, none serious. The ninth local ceasefire allowed repairs to Zaporizhzhia's last off-site line, and there was no change in nuclear readiness. Unchanged.",
+        "source_ids": [
+          "s10"
+        ]
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: no incident in 30 days, against a baseline of 0.3 a month. No operation was exposed and no energy-coercion step was taken in the window. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3. The active strategic indicator ind-pretext names Estonia: in November Russia's Foreign Ministry said Tallinn was 'on the verge' of triggering open war.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1. GPS interference over the Gulf of Finland (ind-gnss-baltic) and a suspected Russian helicopter violation on 21 November keep Finland at guarded.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. Russian strike routes along the Danube (ind-border-tracks) and November drone hits on ships in Romanian waters justify elevated.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. The ministry reported drone entries on at least five days in November, and ind-border-tracks remains active.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "UK defence secretary backs allies downing Russian missiles over Ukraine",
+      "summary": "Wes Streeting told The i Paper that allies should look closely at doing more together on air defence, including shooting down Russian missiles over Ukraine that threaten their airspace. He called the 20 November missile incursion into Poland 'extremely serious', the Kyiv Independent and Ukrainska Pravda report. NATO still lacks consensus on Poland's plan.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0116"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": "Peskov said on 3 December that Russia would take 'symmetrical' measures if Poland downs Russian missiles over Ukraine.",
+      "source_ids": [
+        "s13",
+        "s29",
+        "s14"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Russia fires 25 cruise missiles and 123 drones; Kaniv dam and Zaporizhzhia square hit",
+      "summary": "Zelensky said Russia used 123 strike drones, 25 cruise missiles and ballistic missiles overnight into 5 December, and that all the cruise missiles were downed. The Kyiv Independent reports seven to eight dead nationwide over the day; The Moscow Times counts 12 and says the Kaniv dam was targeted. A drone struck people at a Zaporizhzhia Christmas tree, injuring five.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims a 'massive strike' with precision weapons on defence-industry and transport targets in Kyiv and Cherkasy Oblast (translated).",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s28"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Ninth IAEA-brokered local ceasefire lets repairs begin on Zaporizhzhia's last power line",
+      "summary": "A localised ceasefire took effect on 5 December so engineers could repair Ferosplavna-1. The plant lost that 330 kV line on 25 November, its 28th total loss of off-site power, the Kyiv Independent reports, and has run on diesel generators with more than ten days of fuel. Pack headlines say power was restored overnight; we have not opened the IAEA text.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0117"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 1,
+      "russian_framing": null,
+      "source_ids": [
+        "s10",
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Kyiv and Polish police expose Russian-run poisoning and sabotage network reaching the EU",
+      "summary": "On 4 December, just before the window, Ukraine's SBU and National Police, working with Polish law enforcement, said they had exposed 42 members of a network run by Russian intelligence. It sent poisoned parcels to soldiers and recruited people through dating apps. Investigators link 23 cases to 13 deaths, and say the network reached Poland and the Baltic states, Interfax-Ukraine and the Kyiv Post report.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s19",
+        "s20",
+        "s21"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "At least 37 drones attack Moscow; three airports restrict flights",
+      "summary": "ASTRA, citing Mayor Sergei Sobyanin, reported at least 37 drones aimed at Moscow on the evening of 5 December and flight restrictions at Sheremetyevo, Vnukovo and Domodedovo. Russia's Defence Ministry claims 332 Ukrainian drones were downed over nine regions between 08:00 and 20:00 Moscow time. The sources we opened report no damage.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS tallies the drones as 'shot down on approach to Moscow' (translated), presenting the raid as repelled.",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Lavrov says Russia will 'never' accept Ukraine in NATO; MI6 chief calls Kaliningrad call fake",
+      "summary": "At the Doha Forum, Lavrov said Russia will 'never, under any circumstances' (translated) allow Ukraine into NATO. He accused France and Britain of using Ukraine to harm Russia and cited the leaked Macron–Burnham call. Speaking in Qatar, MI6 chief Blaise Metreweli called that call fake Russian propaganda and said Britain does not seek Russia's 'strategic defeat', Politico reports.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Lavrov claims France and Britain 'want to use Ukraine to inflict as much damage on Russia as possible' (translated).",
+      "source_ids": [
+        "s8",
+        "s9",
+        "s15"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "France to halve Russian tourist visas; Barrot pledges Estonia's security at Narva",
+      "summary": "Speaking at Narva on the closed Estonia–Russia border, French Foreign Minister Jean-Noël Barrot said France will halve tourist visas for Russians by 2027 compared with 2025. Russian diplomats will need prior approval to travel within Schengen. 'Estonia's security is France's security' (translated), he said, Digi24 and the Kyiv Independent report.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "id": "d8",
+      "headline": "OSINT shows Russian corridor-clearing and airfield work toward Narva, but no troop build-up",
+      "summary": "Digi24, citing The Moscow Times and the OSINT project Shells and Steel, reports Russian units clearing corridors up to 120 metres wide from Luga toward Narva and Lake Peipus, and restoring Smuravyevo airfield. The project describes no visible troop concentration. The report also cites IISS modelling that is sceptical of a successful attack. It carries no Estonian official comment.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s18"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff counted 109 clashes on 5 December. Putin claimed the Zaporizhzhia direction is developing 'positively' and that the 'LNR' is fully under Russian control (translated). Ukrainska Pravda reports a third Ukrainian strike in a month on the Rubicon drone unit's base in Berdiansk. We see no sign of a breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s1",
+        "s27",
+        "s26"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "At least 37 drones targeted Moscow, and three airports restricted flights. The General Staff refined its claims for the 4 December hits on the Sverdlov plant and the 53rd GRAU arsenal; both stay at verification 1.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s5",
+        "s7",
+        "s23"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia used 25 cruise missiles, 123 drones and ballistic missiles overnight into 5 December, targeting Kyiv, the Kaniv dam and Zaporizhzhia. Overnight into 6 December, the Air Force tracked jet-powered drones across Rivne and Volyn toward the state border.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s2",
+        "s4",
+        "s24"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Lavrov ruled out Ukrainian NATO membership 'under any circumstances' (translated) and attacked the role of France and Britain. The MI6 chief rebutted the Kaliningrad call transcript as fake. No talks are scheduled.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s8",
+        "s9",
+        "s15"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "The Proxy Break case, announced on 4 December, ties a Russian-run network of 42 members to 13 soldiers' deaths in Ukraine; investigators say it reached Poland and the Baltic states. We opened no Polish official text and log no incident.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s19",
+        "s20",
+        "s21"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Open-source imagery shows Russian road corridors and the restoration of Smuravyevo airfield near the Estonian border, without a visible troop concentration. ind-redeployment stays at watch.",
+      "development_ids": [
+        "d8"
+      ],
+      "source_ids": [
+        "s18"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "The ninth IAEA-brokered local ceasefire took effect at Zaporizhzhia on 5 December to repair the Ferosplavna-1 line, lost on 25 November. Reports that power has been restored await IAEA confirmation.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s10",
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Britain's Streeting backed allied intercepts over Ukraine. France will halve tourist visas for Russians, and the Baltic states and France agreed closer cooperation against hybrid threats. NBC reports about 60 Patriot interceptors, already paid for by European allies, held up at the Pentagon; a NATO official denies any blockage.",
+      "development_ids": [
+        "d1",
+        "d7"
+      ],
+      "source_ids": [
+        "s13",
+        "s16",
+        "s22",
+        "s25"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [],
+  "strike_updates": [
+    {
+      "id": "STR-2026-0103",
+      "changes": {
+        "verification": null,
+        "damage": null,
+        "effect": null,
+        "summary": "Ukraine's General Staff and HUR claim drones hit the Sverdlov explosives plant overnight into 4 December. On 5 December the General Staff said workshops making HMX and RDX components were damaged and caught fire. Meduza cites Astra eyewitness footage. We opened no Russian official source.",
+        "weapon_detail": null,
+        "western_weapon": null
+      },
+      "add_sources": [
+        {
+          "title": "Результати ураження цехів заводу ім. Свердлова та 53 арсеналу ГРАУ (Results of the strikes on the Sverdlov plant and the 53rd GRAU arsenal, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43086",
+          "published_at": "2026-12-05T18:11:00+08:00"
+        }
+      ],
+      "reason": "The General Staff refined its damage claim. Verification stays at 1 without a Russian official source or geolocation."
+    },
+    {
+      "id": "STR-2026-0104",
+      "changes": {
+        "verification": null,
+        "damage": null,
+        "effect": null,
+        "summary": "Ukraine's General Staff claims a hit on the 53rd GRAU arsenal at Yuganets overnight into 4 December. On 5 December it said workshops for intermediate and final munitions assembly, including aerial bombs, were damaged. Meduza reported the attack; regional authorities made no announcement.",
+        "weapon_detail": null,
+        "western_weapon": null
+      },
+      "add_sources": [
+        {
+          "title": "Результати ураження цехів заводу ім. Свердлова та 53 арсеналу ГРАУ (Results of the strikes on the Sverdlov plant and the 53rd GRAU arsenal, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43086",
+          "published_at": "2026-12-05T18:11:00+08:00"
+        }
+      ],
+      "reason": "The General Staff refined its damage claim. Verification stays at 1 without a Russian official source or geolocation."
+    }
+  ],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion confirmed in the window, though search indexing of the past day was again thin. A pack headline from noi.md reports a drone over Moldova on 5 December. We could not open the original or the ministry's text, so we do not log it. Airspace stays at two logged incidents in 30 days against a baseline of 13 a month. That is an undercount while several cases await primary texts.\n\nThe main signal is a wider Western debate on intercepting Russian missiles over Ukraine. Streeting called the 20 November Kh-101 incursion into Poland 'extremely serious' and said allies must look at doing more together on air defence. Together with Trump's 'up to them' and Rubio's earlier backing, Warsaw now has public cover from its two closest major allies, though NATO still lacks consensus. We hold F-2026-040 at highly unlikely (20%): political cover is growing faster than any decision.\n\nRussia's strike pattern keeps the airspace pathway live. Overnight into 6 December, jet-powered Gerans flew across Rivne and Volyn toward the state border, the route behind November's incursions into Poland. Serious airspace odds stay highly unlikely (20%).\n\nThe Kyiv–Warsaw Proxy Break case fits A4. Investigators tie a 42-member network run by Russian intelligence to 13 soldiers' deaths and say it reached Poland and the Baltic states. We do not log it: the harm occurred in Ukraine, and we opened no Polish official text. Sabotage stays unlikely (35%).\n\nLavrov's 'never' on Ukraine in NATO and Metreweli's public rebuttal of the Kaliningrad 'transcript' show Moscow's pretext narrative being contested openly; ind-pretext stays active. Open-source imagery of Russian road-clearing toward Narva shows infrastructure being prepared, not forces moving; ind-redeployment stays at watch.\n\nOn the ceasefire paradox, the ninth Zaporizhzhia truce is technical and local. Near-term and medium-term risk are both unchanged. All five assumptions remain in force.",
+    "change_my_mind": "We would move the airspace or military-pressure odds on any of three signs: a confirmed impact of Russian drones or debris in Moldova or Poland from this week's western routes, a Polish cabinet decision on interception rules, or evidence that troops, not just roads, are moving toward Narva.",
+    "competing_explanations": [
+      {
+        "subject": "Russian corridor-clearing and airfield works near Narva and Lake Peipus",
+        "hypotheses": [
+          {
+            "label": "Infrastructure enabling a rapid move on Estonia",
+            "assessment": "The corridors and the restored Smuravyevo airfield would let forces reach the border fast, without a visible build-up. That fits Shells and Steel's reading, but no units have been seen moving.",
+            "estimate": {
+              "probability": 35,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Defensive, border-security and garrison works",
+            "assessment": "Russia is hardening its own border after Estonia's closure and NATO's northern build-up, and expanding its Leningrad Military District. Lithuanian and Estonian officials see no increased threat beyond the border.",
+            "estimate": {
+              "probability": 65,
+              "term": "likely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-017",
+      "probability": 98,
+      "note": "Past due. NewsMaker's count of 20 November violations stands, but we have still not opened the ministry's own tally, so we hold before resolving."
+    },
+    {
+      "id": "F-2026-040",
+      "probability": 20,
+      "note": "Streeting backs allied intercepts over Ukraine. UK support adds cover, but no ally has adopted rules and NATO lacks consensus. Unchanged."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct link is the supply of air-defence interceptors. Digi24, citing NBC News, reports that about 60 Patriot interceptors already paid for by European allies are held up at the top of the Pentagon; a NATO official denies any blockage. If Washington is rationing Patriot missiles, Taiwan, which relies on the same missiles and production lines, stands in the same priority queue. We read this as a sign of scarcity, not a direct cut to Taiwanese deliveries. Second, Russia's mass raids with jet-powered drones, and Ukraine's 37-drone attack on Moscow, reinforce a lesson for Taiwan's counter-drone and layered air-defence planning: cheap, fast drones in volume strain defences built for missiles.",
+  "next_72h": [
+    {
+      "date": "2026-12-07",
+      "event": "IAEA update expected on the Zaporizhzhia line repairs under the ninth local ceasefire.",
+      "why": "It will confirm whether the plant's only off-site line is back."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Watch for Polish cabinet steps on the eastern-border no-fly zone and engagement rules.",
+      "why": "This tests F-2026-037 and F-2026-040 after the US and UK signals."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 123,
+      "unit": "count",
+      "period": "night of 4–5 Dec",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "note": "Zelensky's count of strike drones."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 92,
+      "unit": "count",
+      "period": "night of 4–5 Dec",
+      "source_ids": [
+        "s3"
+      ],
+      "note": "Air Force downed count; 73 were jet-powered."
+    },
+    {
+      "id": "ru_missiles_launched",
+      "value": null,
+      "unit": "count",
+      "period": "night of 4–5 Dec",
+      "source_ids": [],
+      "note": "25 cruise missiles plus an unspecified number of ballistic missiles."
+    },
+    {
+      "id": "ru_missiles_intercepted",
+      "value": 25,
+      "unit": "count",
+      "period": "night of 4–5 Dec",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "note": "All 25 Kh-101 cruise missiles downed, per Ukraine."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Оперативна інформація станом на 22:00 05.12.2026 щодо російського вторгнення (Operational update as of 22:00 on 5 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43089",
+      "language": "uk",
+      "published_at": "2026-12-06T04:01:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Цієї ночі був масований російський удар по багатьох цілях в Україні (Tonight there was a massive Russian strike on many targets in Ukraine, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22091",
+      "language": "uk",
+      "published_at": "2026-12-05T17:18:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Russian attacks kill 8, injure 59 across Ukraine over the past day as ballistic missiles target several oblasts",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
+      "language": "en",
+      "published_at": "2026-12-05T20:04:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
+      "language": "en",
+      "published_at": "2026-12-05T20:37:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "В трех аэропортах Москвы ввели ограничения полетов из-за атаки дронов (Flight restrictions at three Moscow airports due to drone attack, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/133136",
+      "language": "ru",
+      "published_at": "2026-12-06T03:08:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Число сбитых БПЛА на подлете к Москве достигло 37 (Drones downed on approach to Moscow reach 37, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409189",
+      "language": "ru",
+      "published_at": "2026-12-06T03:15:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Дежурными силами ПВО перехвачены и уничтожены 332 украинских БПЛА (Air defences intercepted and destroyed 332 Ukrainian drones, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69632",
+      "language": "ru",
+      "published_at": "2026-12-06T01:24:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Выступление и ответы на вопросы С.В.Лаврова на 24-м Дохийском форуме (Lavrov's speech and answers at the 24th Doha Forum, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97625",
+      "language": "ru",
+      "published_at": "2026-12-06T05:15:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Moscow will 'never' accept Ukrainian NATO membership, says Russia's Lavrov",
+      "outlet": "Politico Europe",
+      "category": "intl_press",
+      "url": "https://www.politico.eu/article/russia-sergey-lavrov-never-accept-ukraine-nato-membership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "language": "en",
+      "published_at": "2026-12-05T23:04:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Localized ceasefire in effect for crucial Zaporizhzhia Nuclear Power Plant repairs",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/",
+      "language": "en",
+      "published_at": "2026-12-06T03:48:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Local ceasefire takes effect at Zaporizhzhia nuclear plant to restore external power",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/",
+      "language": "en",
+      "published_at": "2026-12-06T00:13:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Rusia și Ucraina au convenit un armistițiu pentru „reparații cruciale” la centrala nucleară Zaporojie (Russia and Ukraine agree a truce for 'crucial repairs' at Zaporizhzhia, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia-si-ucraina-au-convenit-un-armistitiu-pentru-reparatii-cruciale-la-centrala-nucleara-zaporojie-4067053",
+      "language": "ro",
+      "published_at": "2026-12-06T00:39:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+      "language": "en",
+      "published_at": "2026-12-06T05:06:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+      "language": "en",
+      "published_at": "2026-12-05T11:30:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Britain isn't seeking 'strategic defeat' on Russia, UK top spy says in rare speech",
+      "outlet": "Politico Europe",
+      "category": "intl_press",
+      "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "language": "en",
+      "published_at": "2026-12-05T19:20:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Franța anunță noi măsuri împotriva Rusiei: „Nicio încercare de intimidare nu ne va face să dăm înapoi” (France announces new measures against Russia, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/franta-anunta-noi-masuri-impotriva-rusiei-nicio-incercare-de-intimidare-nu-ne-va-face-sa-dam-inapoi-4067005",
+      "language": "ro",
+      "published_at": "2026-12-05T23:35:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "France to halve number of tourist visas for Russians in 2027, foreign minister says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/france-to-halve-number-of-tourist-visas-for-russians-in-2027-foreign-minister-says/",
+      "language": "en",
+      "published_at": "2026-12-06T00:25:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Rusia poate invada o țară NATO „fără o concentrare vizibilă de forțe.” Imagini din satelit (Russia could invade a NATO country 'without a visible concentration of forces', translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia-poate-invada-o-tara-nato-fara-o-concentrare-vizibila-de-forte-imagini-din-satelit-arata-ce-pregatiri-face-armata-lui-putin-4066901",
+      "language": "ro",
+      "published_at": "2026-12-05T22:00:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Ukraine and Poland Expose Russian Sabotage Network",
+      "outlet": "Kyiv Post",
+      "category": "ua_independent",
+      "url": "https://www.kyivpost.com/post/92056",
+      "language": "en",
+      "published_at": "2026-12-04",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Law enforcement agencies in Ukraine and Poland uncover agent-sabotage network operated by Russian intelligence services",
+      "outlet": "Interfax-Ukraine",
+      "category": "ua_independent",
+      "url": "https://en.interfax.com.ua/news/general/1247180.html",
+      "language": "en",
+      "published_at": "2026-12-04",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Ukraine and Poland bust 'Russia-linked' ring plotting terror across EU",
+      "outlet": "TVP World",
+      "category": "eu_regional_press",
+      "url": "https://tvpworld.com/96873678/joint-ukraine-poland-operation-dismantles-russia-backed-sabotage-network",
+      "language": "en",
+      "published_at": "2026-12-04",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Baltic states and France agree to boost cooperation against hybrid threats",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610216539/baltic-states-and-france-agree-to-boost-cooperation-against-hybrid-threats",
+      "language": "en",
+      "published_at": "2026-12-05T23:08:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Результати ураження цехів заводу ім. Свердлова та 53 арсеналу ГРАУ (Results of the strikes on the Sverdlov plant and the 53rd GRAU arsenal, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43086",
+      "language": "uk",
+      "published_at": "2026-12-05T18:11:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Волинь: реактивний БпЛА повз Новини в напрямку державного кордону (Volyn: jet-powered drone past Novyny toward the state border, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/102314",
+      "language": "uk",
+      "published_at": "2026-12-06T04:09:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "Cine din administrația Trump ar împiedica livrarea celor 60 de rachete Patriot pentru Ucraina (Who in the Trump administration is reportedly blocking 60 Patriot missiles for Ukraine, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/mapamond/cine-din-administratia-trump-ar-impiedica-livrarea-celor-60-de-rachete-patriot-pentru-ucraina-desi-nato-neaga-blocajul-surse-4066965",
+      "language": "ro",
+      "published_at": "2026-12-05T23:03:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s26",
+      "title": "\"Heavy casualties\": Ukrainian drones strike Russian Rubicon base for third time",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066229/",
+      "language": "en",
+      "published_at": "2026-12-06T00:14:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s27",
+      "title": "Ситуация на Запорожском направлении развивается позитивно, отметил Путин (Situation on the Zaporizhzhia direction developing positively, Putin said, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69630",
+      "language": "ru",
+      "published_at": "2026-12-06T01:05:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s28",
+      "title": "Нанесен массированный удар высокоточным оружием по объектам ВПК и транспортной инфраструктуры (Massive precision strike on defence-industry and transport targets, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69620",
+      "language": "ru",
+      "published_at": "2026-12-05T14:26:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s29",
+      "title": "UK backs Poland's call to shoot down Russian missiles over Ukraine",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/",
+      "language": "en",
+      "published_at": "2026-12-06T01:12:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    },
+    {
+      "id": "s30",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-06T04:16:00+08:00",
+      "accessed_at": "2026-12-06T06:10:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-06T05:43:39+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 13
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 2,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1940,
+    "source_count": 30,
+    "source_category_count": 7
+  }
+}

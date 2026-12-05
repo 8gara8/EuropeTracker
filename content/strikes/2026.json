@@ -3533,7 +3533,7 @@
       "verification": 1,
       "damage": null,
       "effect": null,
-      "summary": "Ukraine's General Staff and HUR claim drones hit the Sverdlov plant, one of Russia's largest explosives makers, overnight into 4 December. Meduza says it is Russia's only HMX and RDX producer and cites Astra eyewitness footage. We opened no Russian official source.",
+      "summary": "Ukraine's General Staff and HUR claim drones hit the Sverdlov explosives plant overnight into 4 December. On 5 December the General Staff said workshops making HMX and RDX components were damaged and caught fire. Meduza cites Astra eyewitness footage. We opened no Russian official source.",
       "sources": [
         {
           "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
@@ -3555,11 +3555,18 @@
           "category": "ru_by_independent",
           "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
           "published_at": "2026-12-04T16:45:00+08:00"
+        },
+        {
+          "title": "Результати ураження цехів заводу ім. Свердлова та 53 арсеналу ГРАУ (Results of the strikes on the Sverdlov plant and the 53rd GRAU arsenal, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43086",
+          "published_at": "2026-12-05T18:11:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-05",
-      "updated": null
+      "updated": "2026-12-06"
     },
     {
       "id": "STR-2026-0104",
@@ -3577,7 +3584,7 @@
       "verification": 1,
       "damage": null,
       "effect": null,
-      "summary": "Ukraine's General Staff claims a hit on the 53rd arsenal of the Main Missile and Artillery Directorate overnight into 4 December, with explosions and fires. Meduza reports drones attacked the arsenal at Yuganets. Regional authorities made no announcement.",
+      "summary": "Ukraine's General Staff claims a hit on the 53rd GRAU arsenal at Yuganets overnight into 4 December. On 5 December it said workshops for intermediate and final munitions assembly, including aerial bombs, were damaged. Meduza reported the attack; regional authorities made no announcement.",
       "sources": [
         {
           "title": "Сили оборони уразили одного із найбільших виробників вибухівки в росії (Defence Forces hit one of Russia's largest explosives makers, translated)",
@@ -3592,11 +3599,18 @@
           "category": "ru_by_independent",
           "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
           "published_at": "2026-12-04T16:45:00+08:00"
+        },
+        {
+          "title": "Результати ураження цехів заводу ім. Свердлова та 53 арсеналу ГРАУ (Results of the strikes on the Sverdlov plant and the 53rd GRAU arsenal, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43086",
+          "published_at": "2026-12-05T18:11:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-05",
-      "updated": null
+      "updated": "2026-12-06"
     },
     {
       "id": "STR-2026-0105",
