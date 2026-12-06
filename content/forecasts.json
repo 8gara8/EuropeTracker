@@ -679,7 +679,13 @@
       "base_rate": 35,
       "base_rate_note": "Allied shoot-downs over Estonia (May), Latvia (August) and Lithuania (September) 2026 come to about 0.4 a month, roughly 35% over 30 days. The two failed attempts on 11 November show the difficulty.",
       "opened": "2026-11-12",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-07",
+          "probability": 10,
+          "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and five days remain."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,
@@ -904,6 +910,11 @@
           "date": "2026-12-05",
           "probability": 15,
           "note": "Lithuania suspended its extra Kaliningrad border deployment, saying it expects nothing new from Russia, which lowers the odds of closing all crossings soon."
+        },
+        {
+          "date": "2026-12-07",
+          "probability": 15,
+          "note": "Lithuania reportedly chose mandatory transit routes over closure, which fits regulating rather than shutting crossings. Unchanged."
         }
       ],
       "status": "open",

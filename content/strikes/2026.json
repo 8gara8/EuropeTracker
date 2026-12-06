@@ -3655,6 +3655,36 @@
       "seed": false,
       "added": "2026-12-05",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0106",
+      "date": "2026-12-05",
+      "target_name": "Redkino Experimental Plant (cruise-missile fuel)",
+      "target_type": "defence_industry",
+      "region": "Tver Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 500,
+      "weapon": "unknown",
+      "weapon_detail": "Reported missiles and drones",
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "The Kyiv Independent reports that missiles and drones hit the sanctioned Redkino plant, which makes cruise-missile fuel and fuel additives, overnight into 6 December. It cites a Ukrainian monitoring channel reporting at least 10 explosions. We opened no Russian official source naming the site.",
+      "sources": [
+        {
+          "title": "Ukraine war latest: Ukraine strikes key Russian explosives factory, military arsenal in Nizhny Novgorod",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-strikes-key-russian-explosives-factory-military-arsenal-in-nizhny-novgorod/",
+          "published_at": "2026-12-07T01:46:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-07",
+      "updated": null
     }
   ]
 }
