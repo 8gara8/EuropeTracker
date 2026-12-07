@@ -316,7 +316,13 @@
       "base_rate": 25,
       "base_rate_note": "There were two such announcements in about 14 months: the Romania brigade withdrawal and the cancelled Poland–Romania rotation. That is about 25% over two months. Raised for allied fears reported before the midterms.",
       "opened": "2026-11-02",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-08",
+          "probability": 35,
+          "note": "Trump wrote that a shutdown would force moving troops from Europe and NATO. It is a conditional threat, not an announcement; funding expires on 11 December."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,
@@ -684,6 +690,11 @@
           "date": "2026-12-07",
           "probability": 10,
           "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and five days remain."
+        },
+        {
+          "date": "2026-12-08",
+          "probability": 5,
+          "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and three days remain."
         }
       ],
       "status": "open",
@@ -1176,6 +1187,11 @@
           "date": "2026-12-06",
           "probability": 20,
           "note": "Streeting backs allied intercepts over Ukraine. UK support adds cover, but no ally has adopted rules and NATO lacks consensus. Unchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "probability": 15,
+          "note": "Poland's National Security Bureau head says intercepts over Ukraine are 'a decision for the alliance, not Poland'. NATO still lacks consensus."
         }
       ],
       "status": "open",

@@ -1,0 +1,826 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "window": {
+    "start": "2026-12-07T05:30:00+08:00",
+    "end": "2026-12-08T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-08T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Trump ties US troops in Europe to shutdown fight; UK to send more Storm Shadows; Warsaw says intercepts are NATO's call; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. President Trump wrote that a government shutdown would force him to move troops from Europe, including NATO, and end aid to Ukraine; funding runs out on 11 December. Britain will send a new package of Storm Shadow cruise missiles from January. Poland's National Security Bureau head said intercepting Russian missiles over Ukraine is 'a decision for the alliance, not Poland'. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s4",
+    "s5",
+    "s1",
+    "s7"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "No new European incident logged. Rung 3 rests on the 11 November drone incursion into Lithuania and Latvia and the 20 November Kh-101 incursion into Poland. Rung 4 needs deaths or a deliberate strike; winter mass raids near Poland and Moldova keep that unlikely (35%), not remote."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against a 90-day baseline of 12.3 a month; no serious case in 12 months. Unchanged: jet drones still fly toward western Ukraine, and Poland now defers intercepts to NATO.",
+        "source_ids": [
+          "s7"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a baseline of 1.7 a month; one serious case in 12 months. MI6 and French warnings of more sabotage match the existing assessment, so no move.",
+        "source_ids": [
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against a baseline of 2 a month, but 10 serious cases in 12 months, driven by Black Sea ship strikes. Nothing new today; unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 0.3 a month and no serious case in 12 months. Greece's tax-portal outage has no Russian attribution; unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days, a baseline of zero and no Russian border crossing since 2022. Nothing new on the ground; unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "One plant-safety event in 30 days against a baseline of 0.7 a month; no serious case in 12 months. No readiness change found; unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 0.3 a month. Trump's troop threat is a US domestic lever, not a Russian operation, so this pathway's odds are unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3: ind-pretext stays active, built on Moscow's November warning to Tallinn and its continuing Baltic 'blockade' narrative. Unchanged today.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: GPS interference over the Gulf of Finland (ind-gnss-baltic) and November strikes on Russian vessels near Finnish waters. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: Russian strike routes near the Danube (ind-border-tracks) and repeated drone hits on ships off Romania's coast in November. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: local media report about 20 drone violations in November (ind-border-tracks), not yet logged pending ministry texts. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Trump says a shutdown would force US troop moves from Europe and NATO and end aid to Ukraine",
+      "summary": "On Truth Social, Trump wrote that if Democrats force a shutdown, 'we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO)' and give no further foreign aid, including to Ukraine. Funding expires on 11 December. Yle, citing CNN, reports a Pentagon source saying intelligence sharing with Ukraine would also stop.",
+      "category": "resolve",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Britain to deliver a new package of Storm Shadow missiles to Ukraine from January",
+      "summary": "Prime Minister Andy Burnham announced a 'significant package' of Storm Shadow cruise missiles from January during Zelensky's visit to London; the number was not given. Zelensky called it 'a strong step' (translated). The Kyiv Independent notes the decision comes as Ukraine runs short of Patriot interceptors.",
+      "category": "deep_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Poland's security bureau chief says intercepting Russian missiles over Ukraine is NATO's decision",
+      "summary": "Bartosz Grodecki, head of Poland's National Security Bureau, told Radio ZET that Poland cannot intercept Russian missiles over Ukraine alone: 'This is a decision for the alliance, not Poland.' Former Estonian NATO ambassador Jüri Luik urged Warsaw to consider it in coordination with Kyiv, but noted that NATO lacks consensus.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Drones attack the Tyumen refinery, about 2,000 km from Ukraine",
+      "summary": "Meduza reports a daytime drone attack on the Tyumen (formerly Antipino) refinery on 7 December. Governor Alexander Moor said forces were repelling an attack on 'industrial facilities' without naming the site; witnesses told Astra one drone hit the fence. Russia's Defence Ministry listed Tyumen among regions where it downed 60 drones during the day.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0107"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims air defences destroyed 60 Ukrainian drones over 11 regions, including Tyumen, between 08:00 and 20:00 Moscow time.",
+      "source_ids": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "MI6 and France warn Russia will step up sabotage, drone incursions and cyberattacks in Europe",
+      "summary": "MI6 chief Blaise Metreweli said Russia is ramping up subversion across Europe, including sabotage and cyberattacks, while saying Britain seeks no 'strategic defeat' of Russia. French minister Alice Rufo said Russia could intensify sabotage, drone incursions and disinformation against European countries in the coming months, Digi24 reports, citing Reuters.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s13",
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Russia claims strikes on Kharkiv data centre as Kyiv counts 150 attacks on energy in a week",
+      "summary": "Russia's Defence Ministry claimed daytime drone strikes on data centres, transport and energy sites, including a Ukrtelecom data centre in Kharkiv, TASS reports. Ukraine's first deputy energy minister said Russia made nearly 150 targeted attacks on energy infrastructure in a week, cutting power in five oblasts, the Kyiv Independent reports.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The Defence Ministry says it hits only facilities 'used in the interests of the Ukrainian armed forces' (translated).",
+      "source_ids": [
+        "s11",
+        "s12",
+        "s2"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff counted 91 clashes on 7 December. Russia's Defence Ministry disputes Kyiv's 'Operation Whale' gains on the Oleksandrivka axis. Estonian reserve general Neeme Väli says Russia struggles to man the front without mobilisation. ind-mobilisation stays dormant.",
+      "development_ids": [],
+      "source_ids": [
+        "s17",
+        "s18",
+        "s19"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Britain will deliver more Storm Shadows from January. Drones attacked the Tyumen refinery about 2,000 km from Ukraine; only the governor's unnamed 'industrial facilities' reference confirms an attack, so it stays at claimed (level 1).",
+      "development_ids": [
+        "d2",
+        "d4"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia claims strikes on a Ukrtelecom data centre in Kharkiv and on energy sites. Kyiv reports nearly 150 attacks on energy in a week. Jet-powered drones flew over Vinnytsia and Zhytomyr in the evening; we found no track reaching the Polish or Moldovan borders.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s11",
+        "s12",
+        "s2",
+        "s20"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Politico, cited by Meduza, reports that the EU would consider easing sanctions only after a ceasefire, with snap-back. Rutte told The Moscow Times that Europe is ready to talk but 'Russia is not there'. Drapatyi says no ceasefire is under discussion.",
+      "development_ids": [],
+      "source_ids": [
+        "s21",
+        "s22",
+        "s2"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Poland's security bureau chief says intercepts over Ukraine need NATO's agreement. A noi.md headline reports a drone over Moldova; we could not open it or the ministry's text, so we do not log it. Searches found no confirmed incursion elsewhere.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "MI6's Metreweli and France's Rufo warn of more Russian sabotage, cyberattacks and drone incursions in Europe. We found no new incident or arrest in a tier-1 country inside the window.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s13",
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Trump says a shutdown would force US troop moves from Europe and NATO and end Ukraine aid. Funding expires on 11 December. Separately, Britain's Storm Shadow package marks continued European long-range support.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6",
+        "s1"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0107",
+      "date": "2026-12-07",
+      "target_name": "Tyumen oil refinery (formerly Antipino)",
+      "target_type": "refinery",
+      "region": "Tyumen Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 2000,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Meduza reports a daytime drone attack on the Tyumen refinery on 7 December. Governor Moor cited an attack on 'industrial facilities' without naming the site. Witnesses told Astra one drone hit the fence and another was downed; staff were evacuated. No damage confirmed.",
+      "sources": [
+        {
+          "title": "Ukrainian drones attack oil refinery in Russia's Tyumen",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen",
+          "published_at": "2026-12-07T22:11:00+08:00"
+        },
+        {
+          "title": "В течение дня дежурными силами ПВО перехвачены и уничтожены 60 украинских БПЛА (Air defences destroyed 60 Ukrainian drones during the day, translated)",
+          "outlet": "Russian Ministry of Defence (Telegram)",
+          "category": "ru_gov",
+          "url": "https://t.me/mod_russia/69681",
+          "published_at": "2026-12-08T01:33:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-08",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion confirmed in the window. A noi.md headline reports a drone over Moldova on 7 December, but we could not open it or the ministry's text, so we do not log it. Airspace stays at two logged incidents in 30 days against a baseline of 12.3 a month, an undercount while Moldovan cases await primary texts.\n\nThe main signal is a new strain on US commitment. Trump wrote that a shutdown would force him to move troops from Europe, 'including Ukraine and NATO', and end aid to Ukraine. Funding expires on 11 December. We assess it is likely (70%) that this is leverage in a budget fight, not a decided withdrawal; shutdown rules normally exempt deployed forces. It still matters. It fits the pending Pentagon posture review and May's announced cuts in Germany, and it tells Moscow that US presence is negotiable. We raise F-2026-013 to unlikely (35%) and keep A2 in force: no Article 5 commitment has been withdrawn.\n\nPoland's line softened. Grodecki said intercepts over Ukraine are 'a decision for the alliance, not Poland', which contradicts last week's reading that Trump's 'up to them' cleared a national decision. NATO still lacks consensus. We cut F-2026-040 to highly unlikely (15%).\n\nBritain's Storm Shadow package keeps Ukraine's deep-strike campaign supplied into 2027. Moscow has called earlier British missile support participation in the war. The Kremlin has not yet reacted in public, but the 'blockade' and fake-transcript narratives give it ready framing against London. MI6 and France both warn of more sabotage and drone incursions this winter, consistent with A4; sabotage stays unlikely (35%).\n\nOn the ceasefire paradox, Brussels is designing snap-back sanctions relief only after a ceasefire, and Rutte says Russia is not engaging. Near-term and medium-term risk are unchanged. All five assumptions remain in force.",
+    "change_my_mind": "A Pentagon order moving units out of Poland, Romania or the Baltic states, a shutdown that halts US intelligence sharing with Ukraine, or a Polish decision to intercept over Ukraine without NATO would move US-posture and airspace judgements.",
+    "competing_explanations": [
+      {
+        "subject": "Trump's threat to move US troops from Europe if the government shuts down",
+        "hypotheses": [
+          {
+            "label": "Budget leverage aimed at Congress",
+            "assessment": "The threat is tied to the 11 December deadline, and deployed forces are normally exempt from shutdown rules. Its main audience is Democrats in Congress, not Moscow or allies.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Signal of a real cut in Europe",
+            "assessment": "It follows May's cuts in Germany and a delayed posture review. The shutdown could become a pretext for announcing reductions already planned.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-013",
+      "probability": 35,
+      "note": "Trump wrote that a shutdown would force moving troops from Europe and NATO. It is a conditional threat, not an announcement; funding expires on 11 December."
+    },
+    {
+      "id": "F-2026-040",
+      "probability": 15,
+      "note": "Poland's National Security Bureau head says intercepts over Ukraine are 'a decision for the alliance, not Poland'. NATO still lacks consensus."
+    },
+    {
+      "id": "F-2026-022",
+      "probability": 5,
+      "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and three days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A2",
+      "text": null,
+      "reason": "Trump tied troop moves from Europe to a shutdown fight, but no Article 5 commitment was withdrawn and no unit has been ordered out. We keep A2 under closer watch."
+    }
+  ],
+  "taiwan": "The most direct effect is Trump's statement that a shutdown would force him to move troops from Asia as well as Europe. Even as budget leverage, it shows US forward presence in both theatres can be bargained over in domestic fights. That is a signal Beijing will note alongside Europe's. Britain's Storm Shadow package and the Kyiv Independent's report of Ukraine's Patriot shortage show allied air-defence interceptors remain scarce. Every Patriot sent to Europe competes with Taiwan's backlog. Ukrainian intelligence reports Chinese components in Russia's Molniya drones, so China's role in Russia's drone supply chain remains a factor in Western sanctions decisions that could later apply to a Taiwan contingency.",
+  "next_72h": [
+    {
+      "date": "2026-12-10",
+      "event": "F-2026-020 on Polish sabotage or espionage detentions reaches its resolution date.",
+      "why": "It tests whether Poland's monthly tempo of arrests for Russian-directed plots holds."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "US government funding expires unless Congress passes a stopgap bill.",
+      "why": "A shutdown would test Trump's threat to move troops from Europe and cut Ukraine aid and intelligence."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "F-2026-022 on an allied drone shoot-down over the Baltic states or Finland resolves.",
+      "why": "It checks our Baltic airspace tempo against the 35% base rate."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ua_deep_strikes",
+      "value": 1,
+      "unit": "count",
+      "period": "7 Dec",
+      "source_ids": [
+        "s9"
+      ],
+      "note": "Tyumen refinery only; strikes on occupied areas not counted."
+    },
+    {
+      "id": "ua_max_strike_depth_km",
+      "value": 2000,
+      "unit": "km",
+      "period": "7 Dec",
+      "source_ids": [
+        "s9"
+      ],
+      "note": "Approximate distance to Tyumen."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Зустрілися з Прем'єр-міністром Великої Британії Енді Бернемом у Лондоні (Met UK Prime Minister Andy Burnham in London, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22118",
+      "language": "uk",
+      "published_at": "2026-12-08T00:59:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+      "language": "en",
+      "published_at": "2026-12-08T03:04:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+      "language": "en",
+      "published_at": "2026-12-08T02:12:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Trump uhkaa vetää joukkoja Euroopasta, jos hallinnon sulku toteutuu (Trump threatens to pull troops from Europe if a government shutdown happens, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20261134?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-08T04:51:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+      "language": "en",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Donald Trump warns shutdown would force troop withdrawals, cuts to foreign aid",
+      "outlet": "The Hill",
+      "category": "intl_press",
+      "url": "https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Poland says shooting down Russian missiles over Ukraine needs NATO approval",
+      "outlet": "Türkiye Today",
+      "category": "intl_press",
+      "url": "https://www.turkiyetoday.com/world/poland-says-shooting-down-russian-missiles-over-ukraine-needs-nato-approval-3234023",
+      "language": "en",
+      "published_at": "2026-12-07T15:01:00+03:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Security expert: Poland should consider intercepting Russian missiles over Ukraine",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610217473/security-expert-poland-should-consider-intercepting-russian-missiles-over-ukraine",
+      "language": "en",
+      "published_at": "2026-12-07T17:40:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Ukrainian drones attack oil refinery in Russia's Tyumen",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen",
+      "language": "en",
+      "published_at": "2026-12-07T22:11:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "В течение дня дежурными силами ПВО перехвачены и уничтожены 60 украинских БПЛА (Air defences destroyed 60 Ukrainian drones during the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69681",
+      "language": "ru",
+      "published_at": "2026-12-08T01:33:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Сегодня днем нанесены удары по центрам обработки данных, объектам транспортной и энергетической инфраструктуры (Daytime strikes on data centres, transport and energy sites, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69678",
+      "language": "ru",
+      "published_at": "2026-12-07T23:00:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Главные новости к этому часу (Top news at this hour, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409423",
+      "language": "ru",
+      "published_at": "2026-12-08T02:00:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "MI6 chief says Britain has no plans to inflict a 'strategic defeat' on Russia",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/07/mi6-chief-says-britain-has-no-plans-to-inflict-a-strategic-defeat-on-russia",
+      "language": "en",
+      "published_at": "2026-12-08T01:40:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Avertisment de la Paris: Rusia ar putea intensifica sabotajele, incursiunile cu drone și dezinformarea în Europa (Warning from Paris on Russian sabotage and drones, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/avertisment-de-la-paris-rusia-ar-putea-intensifica-sabotajele-incursiunile-cu-drone-si-dezinformarea-in-europa-4068403",
+      "language": "ro",
+      "published_at": "2026-12-07T18:03:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "French Defence Ministry: We can expect an even harder winter for Ukrainians",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066531/",
+      "language": "en",
+      "published_at": "2026-12-08T00:58:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "В течение прошедшей ночи перехвачены и уничтожены 210 украинских БПЛА (210 Ukrainian drones destroyed overnight, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69668",
+      "language": "ru",
+      "published_at": "2026-12-07T13:18:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Оперативна інформація станом на 22:00 07.12.2026 (Operational update as of 22:00 on 7 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43112",
+      "language": "uk",
+      "published_at": "2026-12-08T04:00:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "«Кит» в мешке: что на самом деле происходит на Александровском направлении ('Whale' in the bag: what is really happening on the Oleksandrivka axis, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69676",
+      "language": "ru",
+      "published_at": "2026-12-07T20:56:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Reserve general: Russia increasingly struggling to man the front line in Ukraine",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610217535/reserve-general-russia-increasingly-struggling-to-man-the-front-line-in-ukraine",
+      "language": "en",
+      "published_at": "2026-12-07T19:00:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Житомирщина: реактивний БпЛА на Радомишль (Zhytomyr region: jet-powered drone toward Radomyshl, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/102932",
+      "language": "uk",
+      "published_at": "2026-12-08T02:32:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Europe ready to discuss lifting sanctions on Russia — but only after a ceasefire",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire",
+      "language": "en",
+      "published_at": "2026-12-07T17:10:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Europe Is Ready For Peace Talks But Russia Isn't, Rutte Tells MT",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/07/europe-is-ready-for-peace-talks-but-russia-isn-t-rutte-tells-mt-a812469",
+      "language": "en",
+      "published_at": "2026-12-08T00:40:00+08:00",
+      "accessed_at": "2026-12-08T06:12:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-08T05:42:01+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 12.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1697,
+    "source_count": 22,
+    "source_category_count": 7
+  }
+}

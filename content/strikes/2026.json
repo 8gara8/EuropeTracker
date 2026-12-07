@@ -3685,6 +3685,43 @@
       "seed": false,
       "added": "2026-12-07",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0107",
+      "date": "2026-12-07",
+      "target_name": "Tyumen oil refinery (formerly Antipino)",
+      "target_type": "refinery",
+      "region": "Tyumen Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 2000,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Meduza reports a daytime drone attack on the Tyumen refinery on 7 December. Governor Moor cited an attack on 'industrial facilities' without naming the site. Witnesses told Astra one drone hit the fence and another was downed; staff were evacuated. No damage confirmed.",
+      "sources": [
+        {
+          "title": "Ukrainian drones attack oil refinery in Russia's Tyumen",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen",
+          "published_at": "2026-12-07T22:11:00+08:00"
+        },
+        {
+          "title": "В течение дня дежурными силами ПВО перехвачены и уничтожены 60 украинских БПЛА (Air defences destroyed 60 Ukrainian drones during the day, translated)",
+          "outlet": "Russian Ministry of Defence (Telegram)",
+          "category": "ru_gov",
+          "url": "https://t.me/mod_russia/69681",
+          "published_at": "2026-12-08T01:33:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-08",
+      "updated": null
     }
   ]
 }
