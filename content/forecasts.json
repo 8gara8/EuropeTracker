@@ -321,6 +321,11 @@
           "date": "2026-12-08",
           "probability": 35,
           "note": "Trump wrote that a shutdown would force moving troops from Europe and NATO. It is a conditional threat, not an announcement; funding expires on 11 December."
+        },
+        {
+          "date": "2026-12-09",
+          "probability": 40,
+          "note": "Reuters reports a Hegseth draft memo to withdraw troops from Europe if funding lapses on 11 December. It is conditional and unsigned, but goes beyond Trump's post."
         }
       ],
       "status": "open",
@@ -619,6 +624,11 @@
           "date": "2026-12-01",
           "probability": 97,
           "note": "The Kyiv Post reports that Siemoniak announced detentions on 30 November of five Ukrainians acting on Russian orders. We resolve once we open the ABW's own text."
+        },
+        {
+          "date": "2026-12-09",
+          "probability": 98,
+          "note": "Polish prosecutors charged two Turkish nationals over a Russian-ordered Starlink arson, reported 8 December. We resolve once we open the prosecutors' text."
         }
       ],
       "status": "open",
@@ -695,6 +705,11 @@
           "date": "2026-12-08",
           "probability": 5,
           "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and three days remain."
+        },
+        {
+          "date": "2026-12-09",
+          "probability": 3,
+          "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and two days remain."
         }
       ],
       "status": "open",

@@ -1,0 +1,826 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "window": {
+    "start": "2026-12-08T05:30:00+08:00",
+    "end": "2026-12-09T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-09T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Reuters reports Pentagon draft to pull troops from Europe in a shutdown; Poland charges Starlink arsonists; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Searches in all seven frontline states found no incursion confirmed in the window. NATO's Mark Rutte said he has 'every trust' in the Trump administration after Reuters reported a draft Pentagon memo to pull troops from Europe if US funding lapses on 11 December. Polish prosecutors charged two Turkish nationals over a Starlink station arson ordered by Russia, and Serbia indicted seven people for smuggling Russian explosives toward the EU. Russian officials say a Ukrainian drone attack in Krasnodar injured five. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s7",
+    "s1",
+    "s3",
+    "s10",
+    "s11"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "No new incident. The highest logged incident in 30 days is still rung 3: Kh-101s over Poland on 20 November and drones over Lithuania and Latvia on 11 November. No death on NATO soil has been caused by Russian munitions since 2022, so the odds of rung 4 stay unlikely."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against a baseline of 11.7 a month, with no serious incident in 12 months. Unchanged: there was no incursion in the window, though jet drones still fly routes toward Rivne.",
+        "source_ids": [
+          "s14"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a baseline of 1.7 and one serious incident in 12 months. Unchanged: the Polish charges and the Serbian indictment confirm the network is active but add no new attack.",
+        "source_ids": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious incidents in 12 months, driven by Black Sea strikes on shipping. Unchanged: no new strike or detention in the window, and Estonia's PM endorsed Ukraine's right to hit ships in the Baltic.",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 0.3 a month, and no serious incident in 12 months. Unchanged: nothing material in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No incident in 30 days, and no deliberate Russian border crossing since 2022. Unchanged: the Duma's nuclear warning over Kaliningrad is rhetoric, and Lithuania withdrew troops from border support.",
+        "source_ids": [
+          "s12",
+          "s20"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "One plant-safety event in 30 days against a baseline of 0.7 a month, and no serious incident in 12 months. Unchanged: no readiness change in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 0.3 a month. Unchanged: KAPO exposed an intimidation campaign over Threod, but no NATO or EU decision is blocked.",
+        "source_ids": [
+          "s4"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3. The active pretext indicator names Estonia, and KAPO says a Russian-linked group is running an intimidation campaign over the GRU-ordered Threod attacks.",
+        "source_ids": [
+          "s4"
+        ],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1. Finland suspects a Russian helicopter violated its airspace off Loviisa on 21 November, the case is unconfirmed, and GPS interference over the Gulf of Finland persists.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. A drone hit Larissa 1 in Romanian waters on 13 November, and Russian strike routes along the Danube stay active.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. NewsMaker reported 20 drone violations in November, and Russian strike routes near the border stay active.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Reuters reports draft Pentagon memo to pull US troops from Europe if funding lapses; Rutte says he has 'every trust' in Trump",
+      "summary": "Digi24, relaying Reuters, reports a draft memorandum by Defense Secretary Pete Hegseth. It would suspend US support for Ukraine and withdraw American troops from Europe if Congress fails to agree spending; funding expires on 11 December. Asked about Trump's threat, NATO Secretary General Mark Rutte told Reuters he has 'every trust' in the administration.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s7"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Poland charges two Turkish nationals over a Starlink station arson ordered by Russia; Serbia indicts seven over a Russian explosives route",
+      "summary": "Polish prosecutors charged two Turkish nationals, extradited from Germany, with setting fire to the Starlink ground station at Wola Krobowska on 23 September on Russian intelligence orders. They face life imprisonment. Separately, Serbian prosecutors in Subotica indicted seven people for smuggling Russian explosives and FPV drones toward the EU between December 2025 and October 2026.",
+      "category": "sabotage",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "KAPO says Russia is running an information operation over the Threod attacks to intimidate Estonians",
+      "summary": "Estonia's Internal Security Service said the group GCAW1984, which claimed the Threod attacks and threatened more, is linked to Russian special services. KAPO says its ultimatum is an information operation to divide and intimidate Estonian society. Spokesperson Marta Tuul said: 'This is not a real threat.' KAPO attributes both arson attempts to the GRU.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0115"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": null,
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Zelensky urges allies to down Russian missiles over western Ukraine; Estonia would back a Polish–Ukrainian arrangement",
+      "summary": "Zelensky urged partners to use their aircraft against Russian missiles over western Ukraine: 'You're not attacking anyone.' He said Ukraine lacks enough aircraft and air-to-air missiles. Estonian PM Kristen Michal told Yle that Estonia would support Poland and Ukraine if they agreed to down drones together, and that Ukraine has the right to strike ships in the Baltic (translated).",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Peskov said on 3 December that allied intercepts would force Russia to take 'symmetrical actions'.",
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Ukrainian drones hit a Rosneft oil depot in Dinskaya, Krasnodar; Russian officials report five injured",
+      "summary": "Krasnodar's emergency task force said five people were injured in a drone attack on the Dinskoy district, where debris started a fire at a 'civilian infrastructure' site. Meduza reports that Astra's open-source analysis confirmed the Rosneft depot was hit, and the Kyiv Independent reports a large fire. Officials did not name the site.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0108"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "TASS, citing the regional task force, describes a fire at a civilian infrastructure site caused by falling drone debris.",
+      "source_ids": [
+        "s10",
+        "s11",
+        "s18"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "State Duma appeal to European parliaments warns any threat to Russian territory risks 'nuclear catastrophe'",
+      "summary": "Russia's Foreign Ministry posted a State Duma appeal to European parliaments. The appeal cites the purported Macron–Burnham transcript, which London and Paris call fake, as proof of plans to take Crimea and Kaliningrad. It warns that any threat to Russia's territorial integrity would bring a full-scale response risking nuclear catastrophe (translated). In Kaliningrad, The Moscow Times finds unease but little alarm.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The Duma claims European leaders are preparing 'crimes against humanity' and warns that any future attack on Russia will be its last (translated).",
+      "source_ids": [
+        "s12",
+        "s16"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff reported 129 clashes on 8 December, and Russia's Defence Ministry claims progress in Donetsk. The General Staff says about 50 commanders at brigade level and above were replaced after a leadership audit. No sign of collapse or breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s13",
+        "s5"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Drones hit a Rosneft depot in Dinskaya, Krasnodar, and Russian officials report five injured. Romanian media, citing Russian reports, say Tatneft, Gazprom Neft and Rosneft are limiting fuel sales after refinery strikes, which keeps ind-fuel-export-ban active.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s10",
+        "s11",
+        "s19"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims a daytime drone strike on the DniproHES overpass in Zaporizhzhia. Ukraine's Air Force tracked jet-powered drones overnight, one heading toward Rivne in the west, and a ballistic missile toward Kyiv. We opened no overnight totals.",
+      "development_ids": [],
+      "source_ids": [
+        "s15",
+        "s14"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Kushner says US, Ukrainian, European and NATO military officials will meet in Brussels in the coming days on post-war security, with Europe leading. TASS quotes Peskov saying no Putin–Trump contact is scheduled before year-end.",
+      "development_ids": [],
+      "source_ids": [
+        "s8",
+        "s9"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Polish prosecutors charged two Turkish nationals over the September Starlink station arson, which they say Russian intelligence ordered. Serbia indicted seven people over a route that brought Russian explosives and FPV drones toward the EU. Both are older cases moving through the courts, so we log no new incident.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Estonian PM Michal said Ukraine has the right to defend itself by striking ships in the Baltic, which he says carry munitions used against Ukraine (translated). He called the Baltic a sensitive area. No new strike or detention in the window.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "A State Duma appeal warns of nuclear catastrophe over the purported plan to take Kaliningrad, which sustains ind-pretext. Lithuania withdrew the troops that had been helping border guards on the Kaliningrad frontier, but says they could return if security worsens.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s12",
+        "s20",
+        "s16"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "KAPO says a Russian-linked group's ultimatum over Threod Systems is an information operation to intimidate Estonians. Kaliningrad's governor denies a fuel shortage, blaming a missing AI-92 delivery on a ship repair.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s4",
+        "s21"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Reuters reports a draft Pentagon memo to pull troops from Europe if funding lapses, and Rutte says he trusts the administration. Sweden's armed forces are deploying a Patriot unit to Poland's Rzeszów hub. Zelensky and Estonia's Michal pressed for allied intercepts.",
+      "development_ids": [
+        "d1",
+        "d4"
+      ],
+      "source_ids": [
+        "s7",
+        "s22",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0108",
+      "date": "2026-12-08",
+      "target_name": "Rosneft oil depot, Dinskaya",
+      "target_type": "oil_depot",
+      "region": "Krasnodar Krai",
+      "occupied_territory": false,
+      "lat": 45.22,
+      "lon": 39.23,
+      "distance_km": 300,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Krasnodar's task force reported five injured and a fire at a 'civilian infrastructure' site in Dinskoy district after a drone attack on 8 December. Meduza says Astra's open-source analysis confirmed a hit on the Rosneft depot, which officials did not name. The damage is unknown.",
+      "sources": [
+        {
+          "title": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/08/ukrainian-drones-hit-a-depot-belonging-to-state-oil-giant-rosneft-in-southern-russia-officials-reported-five-people-injured",
+          "published_at": "2026-12-09T04:28:00+08:00"
+        },
+        {
+          "title": "Пять человек пострадали в результате атаки БПЛА в Динском районе Краснодарского края (Five injured in a drone attack in Krasnodar's Dinskoy district, translated)",
+          "outlet": "TASS (Telegram)",
+          "category": "ru_state_media",
+          "url": "https://t.me/tass_agency/409612",
+          "published_at": "2026-12-09T03:26:00+08:00"
+        },
+        {
+          "title": "Large fire reported following Ukrainian strike on oil depot",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+          "published_at": "2026-12-09T03:53:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-09",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion confirmed in the window. A Gândul headline about Moldova closing its airspace over a drone could not be matched to a ministry text, so we do not log it. Airspace stays at two logged incidents in 30 days against a baseline of 11.7 a month. That is an undercount while late-November cases await primary texts.\n\nThe main signal is again US commitment. Digi24, relaying Reuters, reports a draft memorandum by Defense Secretary Hegseth that would suspend US support for Ukraine and withdraw troops from Europe if Congress fails to agree spending. Rutte replied that he has 'every trust' in the administration. We assess it is likely (70%) that this is budget leverage, not a decided withdrawal. Still, a written draft goes further than a social-media post. We raise F-2026-013 to realistic possibility (40%) and keep A2 in force, because no Article 5 commitment has been withdrawn. Funding lapses on 11 December.\n\nThe covert campaign keeps surfacing in court, consistent with A4. Polish prosecutors charged two Turkish nationals over the September Starlink arson, which Warsaw blames on Russian services. Serbia indicted seven people over a Russian explosives route into the EU. KAPO calls the Threod ultimatum an intimidation operation. Sabotage stays unlikely (35%).\n\nThe Duma's appeal, posted by the Foreign Ministry, warns that any threat to Russian territory risks nuclear catastrophe. That sustains ind-pretext, but it is rhetoric, not a posture change.\n\nZelensky urged allies to intercept missiles over western Ukraine, and Michal said Estonia would back a Polish–Ukrainian arrangement. No ally has adopted rules, so F-2026-040 stays at 15%.\n\nOn the ceasefire paradox, Kushner's Brussels military talks concern post-war guarantees, but Peskov says no Putin–Trump contact is scheduled this year. Near-term and medium-term risk are unchanged.",
+    "change_my_mind": "A Pentagon or White House order actually moving forces out of Europe, a confirmed Russian drone or missile on NATO soil causing casualties, or Russian forces moving toward Kaliningrad or the Baltic borders after the Duma's warning.",
+    "competing_explanations": [
+      {
+        "subject": "Draft Pentagon memo on withdrawing US troops from Europe in a shutdown",
+        "hypotheses": [
+          {
+            "label": "Budget leverage over Congress",
+            "assessment": "The threat is tied to the 11 December funding deadline. Shutdown rules normally exempt deployed forces, and Rutte publicly signalled confidence.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Genuine plan to cut US presence in Europe",
+            "assessment": "It fits the pending posture review and earlier cuts. A written draft suggests planning beyond rhetoric, but it is conditional and unsigned.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-013",
+      "probability": 40,
+      "note": "Reuters reports a Hegseth draft memo to withdraw troops from Europe if funding lapses on 11 December. It is conditional and unsigned, but goes beyond Trump's post."
+    },
+    {
+      "id": "F-2026-020",
+      "probability": 98,
+      "note": "Polish prosecutors charged two Turkish nationals over a Russian-ordered Starlink arson, reported 8 December. We resolve once we open the prosecutors' text."
+    },
+    {
+      "id": "F-2026-022",
+      "probability": 3,
+      "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and two days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A2",
+      "text": null,
+      "reason": "A draft Pentagon memo ties troops in Europe to the budget fight, but no Article 5 commitment has been withdrawn, and Rutte says he trusts the administration."
+    }
+  ],
+  "taiwan": "The most direct impact is on US commitment and air-defence supply. Reuters reports a draft Pentagon memo that would pull troops from Europe and suspend Ukraine support if funding lapses. That shows Washington's overseas posture now bends to domestic budget fights, a signal Beijing will read as applying to Asia too, since Trump's post also named Asia. Ukraine's acute Patriot missile shortage keeps demand on the same interceptor lines Taiwan relies on, with the Netherlands buying more through NATO's PURL scheme. Russia's protest at Japan's planned hypersonic missiles near Hokkaido adds Russian friction in Northeast Asia. Tusk's appeal in Beijing for China to restrain Moscow tests whether China will use its leverage. We judge the size of these effects small but cumulative.",
+  "next_72h": [
+    {
+      "date": "2026-12-10",
+      "event": "F-2026-020 on Polish detentions or charges for Russian intelligence resolves.",
+      "why": "Tests our sabotage-tempo judgement; the Starlink charges look decisive."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "US government funding expires; the reported Pentagon memo would suspend Ukraine aid and move troops from Europe.",
+      "why": "This is the key test of A2 and F-2026-013."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "F-2026-022 window for an allied drone shoot-down over the Baltic states or Finland closes.",
+      "why": "It will likely resolve no and calibrates our Baltic airspace estimates."
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Planned US–Ukraine–European–NATO military talks in Brussels on post-war security.",
+      "why": "The ceasefire paradox: guarantees shape medium-term risk on NATO's eastern flank."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Poland suspects two Turkish nationals of Starlink station arson on Russian intelligence orders",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066733/",
+      "language": "en",
+      "published_at": "2026-12-08T23:47:00+08:00",
+      "accessed_at": "2026-12-09T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Poland says two Turks arrested over Russia-linked Starlink station fire",
+      "outlet": "Al Jazeera",
+      "category": "intl_press",
+      "url": "https://aljazeera.com/news/2026/10/12/poland-says-two-turks-arrested-over-russia-linked-starlink-station-fire",
+      "language": "en",
+      "published_at": "2026-10-12",
+      "accessed_at": "2026-12-09T06:02:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Cum foloseau serviciile lui Putin Serbia pentru a organiza sabotaje în Europa (How Putin's services used Serbia to organise sabotage in Europe, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/cum-foloseau-serviciile-lui-putin-serbia-pentru-a-organiza-sabotaje-in-europa-rolul-agentilor-consumabili-4071041",
+      "language": "ro",
+      "published_at": "2026-12-08T17:32:00+02:00",
+      "accessed_at": "2026-12-09T06:02:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "KAPO: Russia wants to intimidate Estonian society with Threod Systems info op",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610219134/kapo-russia-wants-to-intimidate-estonian-society-with-threod-systems-info-op",
+      "language": "en",
+      "published_at": "2026-12-09T05:18:00+08:00",
+      "accessed_at": "2026-12-09T05:58:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Ukraine war latest: Ukraine says AI-guided interceptor drone downed Russian jet-powered Geran-5 in head-on strike",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/",
+      "language": "en",
+      "published_at": "2026-12-09T02:53:00+08:00",
+      "accessed_at": "2026-12-09T05:50:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Viron pääministeri laivaiskuista Itämerellä: Ukrainalla on oikeus puolustaa itseään (Estonia's PM on ship strikes in the Baltic: Ukraine has the right to defend itself, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20261354",
+      "language": "fi",
+      "published_at": "2026-12-09T00:32:00+08:00",
+      "accessed_at": "2026-12-09T05:58:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Șeful NATO, după amenințarea lui Trump: „Am toată încrederea în această administrație” (NATO chief after Trump's threat: 'I have every trust in this administration', translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ue/seful-nato-dupa-amenintarea-lui-trump-privind-retragerea-trupelor-sua-din-europa-am-toata-increderea-in-aceasta-administratie-4071299",
+      "language": "ro",
+      "published_at": "2026-12-08T20:55:00+02:00",
+      "accessed_at": "2026-12-09T06:02:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Jared Kushner anunță discuții militare cu Ucraina, UE și țări europene cheie, la Bruxelles (Kushner announces military talks with Ukraine and the EU in Brussels, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/jared-kushner-anunta-discutii-militare-cu-ucraina-ue-si-tari-europene-cheie-la-bruxelles-pentru-viitorul-post-razboi-4071373",
+      "language": "ro",
+      "published_at": "2026-12-08T22:35:00+02:00",
+      "accessed_at": "2026-12-09T05:58:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Главные новости к этому часу (Top news at this hour, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409607",
+      "language": "ru",
+      "published_at": "2026-12-09T02:01:00+08:00",
+      "accessed_at": "2026-12-09T05:58:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Пять человек пострадали в результате атаки БПЛА в Динском районе Краснодарского края (Five injured in a drone attack in Krasnodar's Dinskoy district, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409612",
+      "language": "ru",
+      "published_at": "2026-12-09T03:26:00+08:00",
+      "accessed_at": "2026-12-09T05:58:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/08/ukrainian-drones-hit-a-depot-belonging-to-state-oil-giant-rosneft-in-southern-russia-officials-reported-five-people-injured",
+      "language": "en",
+      "published_at": "2026-12-09T04:28:00+08:00",
+      "accessed_at": "2026-12-09T05:50:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Единственный путь к миру — это победа в специальной военной операции (The only path to peace is victory in the special military operation, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97811",
+      "language": "ru",
+      "published_at": "2026-12-09T01:32:00+08:00",
+      "accessed_at": "2026-12-09T05:58:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Оперативна інформація станом на 22:00 08.12.2026 (Operational update as of 22:00 on 8 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43119",
+      "language": "uk",
+      "published_at": "2026-12-09T04:01:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Реактивний БпЛА курсом на Рівне (Jet-powered drone heading for Rivne, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/103153",
+      "language": "uk",
+      "published_at": "2026-12-09T01:53:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Сегодня днем нанесены удары беспилотными летательными аппаратами по объектам транспортной и энергетической инфраструктуры (Drone strikes on transport and energy infrastructure today, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69706",
+      "language": "ru",
+      "published_at": "2026-12-08T22:42:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "In Kaliningrad, Moscow's Claims of a European Blockade Stir Unease but Little Alarm",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/08/in-kaliningrad-moscow-s-claims-of-a-european-blockade-stir-unease-but-little-a812477",
+      "language": "en",
+      "published_at": "2026-12-08T22:14:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Zelensky's speech in Finland on Moscow's demand that NATO return to 1997 (translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22134",
+      "language": "uk",
+      "published_at": "2026-12-08T23:50:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Large fire reported following Ukrainian strike on oil depot",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+      "language": "en",
+      "published_at": "2026-12-09T03:53:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Rusia: Criza carburanților se agravează. Trei companii petroliere au limitat vânzările de benzină (Russia: fuel crisis deepens as three oil companies limit petrol sales, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/rusia-criza-carburantilor-se-agraveaza-trei-companii-petroliere-au-limitat-vanzarile-de-benzina-dupa-atacurile-asupra-rafinariilor-4071037",
+      "language": "ro",
+      "published_at": "2026-12-09T00:21:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Lithuania ends military assistance to border guards along Kaliningrad frontier",
+      "outlet": "LRT English",
+      "category": "eu_regional_press",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3138131/lithuania-ends-military-assistance-to-border-guards-along-kaliningrad-frontier",
+      "language": "en",
+      "published_at": "2026-12-08T16:53:00+08:00",
+      "accessed_at": "2026-12-09T05:45:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "В Калининграде достаточно топлива для ежемесячных потребностей без ограничений (Kaliningrad has enough fuel for monthly needs without restrictions, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409608",
+      "language": "ru",
+      "published_at": "2026-12-09T02:13:00+08:00",
+      "accessed_at": "2026-12-09T05:58:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Sweden deploys Patriot to strengthen NATO's eastern flank",
+      "outlet": "Swedish Armed Forces (Försvarsmakten)",
+      "category": "eu_gov_security",
+      "url": "https://mynewsdesk.com/forsvarsmakten/pressreleases/sweden-deploys-patriot-to-strengthen-natos-eastern-flank-3471049",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-09T06:05:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-09T05:42:02+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 11.7
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1894,
+    "source_count": 22,
+    "source_category_count": 8
+  }
+}

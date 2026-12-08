@@ -3722,6 +3722,50 @@
       "seed": false,
       "added": "2026-12-08",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0108",
+      "date": "2026-12-08",
+      "target_name": "Rosneft oil depot, Dinskaya",
+      "target_type": "oil_depot",
+      "region": "Krasnodar Krai",
+      "occupied_territory": false,
+      "lat": 45.22,
+      "lon": 39.23,
+      "distance_km": 300,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Krasnodar's task force reported five injured and a fire at a 'civilian infrastructure' site in Dinskoy district after a drone attack on 8 December. Meduza says Astra's open-source analysis confirmed a hit on the Rosneft depot, which officials did not name. The damage is unknown.",
+      "sources": [
+        {
+          "title": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/08/ukrainian-drones-hit-a-depot-belonging-to-state-oil-giant-rosneft-in-southern-russia-officials-reported-five-people-injured",
+          "published_at": "2026-12-09T04:28:00+08:00"
+        },
+        {
+          "title": "Пять человек пострадали в результате атаки БПЛА в Динском районе Краснодарского края (Five injured in a drone attack in Krasnodar's Dinskoy district, translated)",
+          "outlet": "TASS (Telegram)",
+          "category": "ru_state_media",
+          "url": "https://t.me/tass_agency/409612",
+          "published_at": "2026-12-09T03:26:00+08:00"
+        },
+        {
+          "title": "Large fire reported following Ukrainian strike on oil depot",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+          "published_at": "2026-12-09T03:53:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-09",
+      "updated": null
     }
   ]
 }
