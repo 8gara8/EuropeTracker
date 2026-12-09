@@ -3734,12 +3734,12 @@
       "lon": 39.23,
       "distance_km": 300,
       "weapon": "drone",
-      "weapon_detail": null,
+      "weapon_detail": "SBU Alpha drones (claimed)",
       "western_weapon": null,
       "verification": 1,
       "damage": null,
       "effect": null,
-      "summary": "Krasnodar's task force reported five injured and a fire at a 'civilian infrastructure' site in Dinskoy district after a drone attack on 8 December. Meduza says Astra's open-source analysis confirmed a hit on the Rosneft depot, which officials did not name. The damage is unknown.",
+      "summary": "Krasnodar's task force reported five injured and a fire at a 'civilian infrastructure' site in Dinskoy district on 8 December. The SBU then claimed its Alpha centre hit the Rosneft-Kubannefteprodukt depot, citing explosions and a large fire. Officials did not name the site, and the damage is unknown.",
       "sources": [
         {
           "title": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
@@ -3761,10 +3761,54 @@
           "category": "ua_independent",
           "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
           "published_at": "2026-12-09T03:53:00+08:00"
+        },
+        {
+          "title": "СБУ уразила важливий об'єкт нафтової інфраструктури рф на Кубані (SBU hits an important Russian oil facility in Kuban, translated)",
+          "outlet": "Security Service of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/SBUkr/19251",
+          "published_at": "2026-12-09T18:01:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-09",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "STR-2026-0109",
+      "date": "2026-12-09",
+      "target_name": "Atlant-Aero drone plant, Taganrog",
+      "target_type": "defence_industry",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "The Kyiv Independent reports a 9 December afternoon strike on Atlant-Aero, citing the Exilenova+ channel. It cites Russia's Health Ministry saying 27 people were hospitalised in Taganrog, and RIA calling it an 'attack'. Kyiv has not claimed it; damage is unverified. We opened no Russian official source naming the site.",
+      "sources": [
+        {
+          "title": "Ukraine reportedly strikes drone factory in Russia's Taganrog, at least 27 injured",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
+          "published_at": "2026-12-09T23:47:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+          "published_at": "2026-12-10T02:59:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-10",
       "updated": null
     }
   ]

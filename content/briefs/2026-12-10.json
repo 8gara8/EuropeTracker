@@ -1,0 +1,851 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "window": {
+    "start": "2026-12-09T05:30:00+08:00",
+    "end": "2026-12-10T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-10T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Two drones cross Moldova and one crashes near Edineț; Zaporizhzhia plant loses grid power; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths). Moldova's army reported two drones crossing its north during Russia's strike on Chernivtsi. Police found wreckage near Tîrnova that they say is likely a Geran. We do not log it yet because we could not open a Moldovan primary text. The Zaporizhzhia plant ran on diesel for about two hours. Russia's Foreign Ministry called cooperation with Britain 'a dead end'. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s6",
+    "s8",
+    "s13",
+    "s10",
+    "s11"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the 11 and 20 November incursions. Today's Moldovan drone crash would also be rung 3; it injured no one. Nothing points to a deliberate strike or deaths, so next-rung odds stay at 35%."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 2 logged incidents in 30 days against a baseline of 11.7 a month, and no serious one in 12 months. The Geran crash near Tîrnova shows the route risk, but no one was hurt. Unchanged.",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 1 incident in 30 days against a baseline of 1.7 a month, and 1 serious in 12 months. No new case in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 10 serious incidents in 12 months, driven by Black Sea ship strikes. Merz's pledge of denser Baltic patrols in 2027 does not change the 30-day picture.",
+        "source_ids": [
+          "s17"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base rate: 0 incidents in 30 days against a baseline of 0.3 a month, and none serious in 12 months. Nothing new in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base rate: no border crossing by Russian forces since 2022, and 0.1 incidents a month. Herem's 2028 warning is a medium-term judgement. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base rate: 1 incident in 30 days and none serious since 2022. Zaporizhzhia's two-hour loss of grid power had no release, and diesel generators ran safety systems. Unchanged.",
+        "source_ids": [
+          "s10"
+        ]
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 0 incidents in 30 days against a baseline of 0.3 a month. Zakharova's attack on London is rhetoric with no blocking effect. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3 because the active ind-pretext names Estonia, after Moscow warned Tallinn it was near 'open war'.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1 because GPS interference over the Gulf of Finland (ind-gnss-baltic) and Ukraine's Baltic strikes keep a stray-drone risk.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2 because Russian strike routes near the border stay active (ind-border-tracks); Chernivtsi, next to Romania, was hit again on 9 December.",
+        "source_ids": [
+          "s13"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: two drones crossed northern Moldova on 9 December and one crashed near Tîrnova, pending a logged incident (ind-border-tracks).",
+        "source_ids": [
+          "s6",
+          "s8"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Two drones cross northern Moldova during Russia's Chernivtsi strike; police find likely Geran wreckage near Tîrnova",
+      "summary": "UNN reports that the National Army's Air Operations Center tracked two drones entering from Ukraine on the morning of 9 December. One vanished from radar near Gordinești at about 06:50; the other left toward Chernivtsi at 07:06. Police found wreckage after an explosion near Tîrnova and Trinca, Edineț, and say it is likely a Geran variant. No one was hurt. We have not yet opened a Moldovan primary text.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s8",
+        "s6",
+        "s7",
+        "s13"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Russia hits Chernivtsi near the Romanian border and a Chernihiv shopping centre",
+      "summary": "Digi24, citing Governor Osipenko, reports that Chernivtsi's Epicentr shopping centre burned down after drone strikes on 9 December, and businesses in nearby Mahala were hit. Zelensky said a Shahed struck a Chernihiv shopping centre that evening, injuring 20 people, four of them children. Ukraine's General Staff counted 151 clashes on 9 December.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claimed the Chernivtsi Epicentr was a logistics centre serving Ukraine's armed forces, and that it struck energy infrastructure used by the military.",
+      "source_ids": [
+        "s13",
+        "s14",
+        "s19",
+        "s1"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Gerasimov claims Orikhiv; Ukraine's General Staff mocks the report",
+      "summary": "Russia's Defence Ministry published Gerasimov's claim that Russian forces took 161 settlements and about 3,500 km² since 1 September, including Orikhiv. Ukraine's General Staff thanked Gerasimov for 'systematically misleading' Putin (translated). The Kyiv Independent cites DeepState placing some claimed areas over 25 km inside Ukrainian-held territory, and Zaporizhzhia's administration denies the capture.",
+      "category": "battlefield",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Gerasimov told Putin the strategic initiative is 'fully in the hands' of Russia's forces on all directions (translated).",
+      "source_ids": [
+        "s3",
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Reported Ukrainian strike on Taganrog drone plant; Russia says 27 hospitalised",
+      "summary": "The Kyiv Independent reports a 9 December afternoon strike on Atlant-Aero in Taganrog, which makes Molniya drones and Orion components. It cites Russia's Health Ministry saying 27 people were hospitalised, and RIA calling it an 'attack'. Kyiv has not claimed it, and damage is unverified. Separately, the SBU claimed its Alpha centre hit Rosneft's Dinskaya depot.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0109",
+        "STR-2026-0108"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s5",
+        "s4",
+        "s18"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Zaporizhzhia plant loses grid power for about two hours",
+      "summary": "LB.ua reports that Energoatom said the occupied plant lost external power at 15:07 on 9 December because a 150 kV line overloaded. Diesel generators ran safety systems until grid supply returned at 17:20. Energoatom called it the 18th such loss this year. We found no IAEA statement yet, so we do not log it.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Zakharova calls work with Britain 'a dead end' and vows to defend Crimea with all available means",
+      "summary": "Commenting on Zelensky's visit to Britain, Foreign Ministry spokeswoman Maria Zakharova said Moscow saw 'no meaningful signs' of London reconsidering (translated). She accused Britain of supplying long-range missiles and backing Crimea's separation. Crimea and Sevastopol 'will be defended by all available means', she said (translated). Zelensky said Kyiv's deep-strike team would negotiate European missile and satellite cooperation.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Zakharova claims London does not want a genuine settlement and that the leaked Burnham–Macron call exposed its hostility.",
+      "source_ids": [
+        "s11",
+        "s21"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "Herem warns Europe could absorb Russia's strike tempo for about a week; TASS reports Rubio says US lacks interceptors",
+      "summary": "Meduza, citing the FT, reports Estonian Defence Minister Martin Herem said no European country could withstand 200 Gerans a day for more than a week, and that a war could come as early as 2028. TASS reported Secretary of State Rubio saying Washington has no interceptors available for Ukraine. Sweden's Patriot unit is due to guard the Rzeszów hub from December.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS framed Rubio's remark as Washington lacking interceptor stocks, not willingness.",
+      "source_ids": [
+        "s12",
+        "s15",
+        "s20",
+        "s16"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Gerasimov claims Orikhiv and 3,500 km² since September. Kyiv's General Staff says the claims are inflated 'by tens of times' (translated), and DeepState mapping contradicts them. A Russian advance on Zaporizhzhia city would add strike pressure on the south, not the NATO border.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s3",
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "A strike on Taganrog's Atlant-Aero drone plant is reported (verification 1); Russia says 27 people were hospitalised. The SBU claims the 8 December Dinskaya depot strike. Zelensky ordered talks with Europeans on missile and satellite technology.",
+      "development_ids": [
+        "d4",
+        "d6"
+      ],
+      "source_ids": [
+        "s5",
+        "s18",
+        "s21"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Drone strikes destroyed a shopping centre in Chernivtsi, near the Romanian and Moldovan borders. Twenty people were injured in Chernihiv. We could not open the Air Force's overnight total.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s13",
+        "s14",
+        "s19"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Zakharova said cooperating with Britain is 'a dead end' (translated) and that Crimea will be defended by all available means. No talks moved in the window.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Two drones crossed northern Moldova on 9 December, and likely Geran wreckage fell near Tîrnova. We hold logging until we open a Moldovan primary text. Wreckage found on a beach at Krynica Morska, Poland, is of undetermined origin; we do not log it.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s8",
+        "s6",
+        "s9"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Chancellor Merz pledged denser German Baltic patrols against the shadow fleet in 2027. He noted that Federal Police checks have so far been made without force.",
+      "development_ids": [],
+      "source_ids": [
+        "s17"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Energoatom says Zaporizhzhia lost grid power for about two hours on 9 December, its 18th loss this year. Diesel generators carried the safety systems. We await an IAEA statement before logging.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Herem warned that European air defences would last about a week against Russia's current strike tempo. TASS reports Rubio saying the US has no interceptors to spare. The US–Baltic counter-drone dialogue met in Latvia, and Sweden's Patriot unit takes over at Rzeszów.",
+      "development_ids": [
+        "d7"
+      ],
+      "source_ids": [
+        "s12",
+        "s15",
+        "s16",
+        "s20"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0109",
+      "date": "2026-12-09",
+      "target_name": "Atlant-Aero drone plant, Taganrog",
+      "target_type": "defence_industry",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "The Kyiv Independent reports a 9 December afternoon strike on Atlant-Aero, citing the Exilenova+ channel. It cites Russia's Health Ministry saying 27 people were hospitalised in Taganrog, and RIA calling it an 'attack'. Kyiv has not claimed it; damage is unverified. We opened no Russian official source naming the site.",
+      "sources": [
+        {
+          "title": "Ukraine reportedly strikes drone factory in Russia's Taganrog, at least 27 injured",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
+          "published_at": "2026-12-09T23:47:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+          "published_at": "2026-12-10T02:59:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-10",
+      "updated": null
+    }
+  ],
+  "strike_updates": [
+    {
+      "id": "STR-2026-0108",
+      "changes": {
+        "verification": null,
+        "damage": null,
+        "effect": null,
+        "summary": "Krasnodar's task force reported five injured and a fire at a 'civilian infrastructure' site in Dinskoy district on 8 December. The SBU then claimed its Alpha centre hit the Rosneft-Kubannefteprodukt depot, citing explosions and a large fire. Officials did not name the site, and the damage is unknown.",
+        "weapon_detail": "SBU Alpha drones (claimed)",
+        "western_weapon": null
+      },
+      "add_sources": [
+        {
+          "title": "СБУ уразила важливий об'єкт нафтової інфраструктури рф на Кубані (SBU hits an important Russian oil facility in Kuban, translated)",
+          "outlet": "Security Service of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/SBUkr/19251",
+          "published_at": "2026-12-09T18:01:00+08:00"
+        }
+      ],
+      "reason": "The SBU formally claimed the strike. This is a claim, so verification stays at 1."
+    }
+  ],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident.\n\nThe main signal is again the southern border route. The UNN report on the Air Operations Center's statement says two drones crossed northern Moldova during Russia's morning strike on Chernivtsi, near both the Moldovan and Romanian borders. Police found wreckage near Tîrnova after an explosion and say it is likely a Geran variant. No one was hurt. We do not log it yet: every account we opened relays the army or police second-hand, and the counting rules need the host statement. We expect to log it once a Moldovan text opens. Without it, airspace stays at two logged incidents in 30 days against a baseline of 11.7 a month, an acknowledged undercount. We assess it is likely (70%) that the drones strayed from the Chernivtsi strike rather than probed Moldova. Repeated strikes on Bukovina keep ind-border-tracks active and make a casualty in Moldova a live risk; F-2026-008 holds at 60%.\n\nSearches covering Poland, Lithuania, Latvia, Estonia, Finland and Romania found no confirmed incursion in the window, though search indexing of the past day was thin. Wreckage on a Polish beach at Krynica Morska is of undetermined origin.\n\nZaporizhzhia's two-hour loss of grid power, Energoatom's 18th this year, shows the plant stays fragile even under the IAEA-brokered local truce. It is not a radiological risk on this evidence.\n\nMoscow's tone toward London hardened. Zakharova called cooperation 'a dead end' (translated) and promised to defend Crimea 'by all available means'. That is rhetoric, not a posture change, and ind-nuclear-posture shows no new evidence.\n\nOn resolve, Herem's warning and Rubio's reported admission that the US has no interceptors to spare point the same way: European air defence is thin against mass raids. That raises the stakes of any spillover, not its near-term odds. On the ceasefire paradox, Gerasimov's maximalist claims signal no Russian interest in a truce. Near-term and medium-term risk are unchanged, and all five assumptions remain in force.",
+    "change_my_mind": "A Moldovan or Romanian casualty from a Russian drone, a Russian munition reaching Polish or Baltic territory, or an IAEA report of damage to Zaporizhzhia's safety systems would raise our airspace or nuclear odds.",
+    "competing_explanations": [
+      {
+        "subject": "Drones over northern Moldova and the Tîrnova crash, 9 December",
+        "hypotheses": [
+          {
+            "label": "Strays from the Chernivtsi strike",
+            "assessment": "The timing and route match Russia's morning strike on Chernivtsi, just across the border. Electronic warfare or navigation errors commonly push Gerans off course.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Deliberate route through Moldova to test responses",
+            "assessment": "Moldova has no means to intercept, and its airspace offers an approach to Bukovina from the south. But one drone left back toward Ukraine, which fits routing more than probing.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-022",
+      "probability": 2,
+      "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and one day remains."
+    },
+    {
+      "id": "F-2026-020",
+      "probability": 98,
+      "note": "Due today. The 30 November detentions and 8 December charges stand, but we have still not opened an ABW or prosecutors' text, so we hold before resolving."
+    },
+    {
+      "id": "F-2026-008",
+      "probability": 60,
+      "note": "Likely Geran wreckage fell near Tîrnova on 9 December after an explosion; no one was hurt. This confirms the risk but does not change the odds."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct impact is interceptor scarcity. TASS reports Rubio saying Washington has no interceptors available for Ukraine. If accurate, Patriot and similar missiles are so short that every European or Ukrainian request competes with Taiwan's own backlog, and Sweden's Patriot deployment to Poland draws on the same pool. Estonia's Herem said Europe could last about a week against 200 Gerans a day, with each intercept costing €300,000–500,000. That is the cost-exchange problem Taiwan faces against massed Chinese drones, and it argues for cheaper counter-drone layers over more high-end missiles. Russia's continued strikes on shopping centres and energy sites near the Romanian border show how a grid-and-civilian campaign is sustained. That is a lesson for Taiwan's grid resilience and civil defence planning.",
+  "next_72h": [
+    {
+      "date": "2026-12-11",
+      "event": "US federal funding lapses unless Congress agrees spending; the draft Pentagon memo ties a lapse to troop moves from Europe.",
+      "why": "It tests F-2026-013 and assumption A2 on US commitment."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "F-2026-022, on an allied drone shoot-down over the Baltics or Finland, resolves.",
+      "why": "It closes a 30-day test of Baltic air-policing tempo."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "EU ECOFIN council meets in Brussels.",
+      "why": "Possible discussion of Ukraine financing and frozen Russian assets."
+    },
+    {
+      "date": "2026-12-13",
+      "event": "F-2026-023, on a drone entering Baltic or Finnish airspace, resolves.",
+      "why": "We still need the Latvian military's text for 27 November."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": null,
+      "unit": "count",
+      "period": "night of 8–9 Dec",
+      "source_ids": [],
+      "note": "We could not open the Air Force's overnight summary."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Оперативна інформація станом на 22:00 09.12.2026 (Operational update as of 22:00, 9 December, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43124",
+      "language": "uk",
+      "published_at": "2026-12-10T04:02:00+08:00",
+      "accessed_at": "2026-12-10T06:05:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Генеральний штаб ЗСУ висловлює подяку начальнику Генерального штабу ЗС рф Герасимову (General Staff thanks Russia's chief of general staff Gerasimov, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43123",
+      "language": "uk",
+      "published_at": "2026-12-09T22:26:00+08:00",
+      "accessed_at": "2026-12-10T06:05:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Доклад начальника Генерального штаба ВС РФ генерала армии Валерия Герасимова (Report by Chief of the General Staff Valery Gerasimov, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69736",
+      "language": "ru",
+      "published_at": "2026-12-09T19:54:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+      "language": "en",
+      "published_at": "2026-12-10T02:59:00+08:00",
+      "accessed_at": "2026-12-10T05:50:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Ukraine reportedly strikes drone factory in Russia's Taganrog, at least 27 injured",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
+      "language": "en",
+      "published_at": "2026-12-09T23:47:00+08:00",
+      "accessed_at": "2026-12-10T05:50:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Drone wreckage found in Moldova near Ukrainian border",
+      "outlet": "European Pravda",
+      "category": "ua_independent",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/9/7251737/",
+      "language": "en",
+      "published_at": "2026-12-09",
+      "accessed_at": "2026-12-10T05:58:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Police say drone that crashed in Moldova is Russian Geran",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066925/",
+      "language": "en",
+      "published_at": "2026-12-09T22:54:00+08:00",
+      "accessed_at": "2026-12-10T05:45:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Two drones violated Moldova's airspace; one of them disappeared from radar",
+      "outlet": "UNN",
+      "category": "ua_independent",
+      "url": "https://unn.ua/en/news/two-drones-violated-moldovas-airspace-one-of-them-disappeared-from-radar",
+      "language": "en",
+      "published_at": "2026-12-09T15:26:00+02:00",
+      "accessed_at": "2026-12-10T05:58:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Drone wreckage found on Polish beach",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066948/",
+      "language": "en",
+      "published_at": "2026-12-09T23:58:00+08:00",
+      "accessed_at": "2026-12-10T05:45:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Energoatom: Zaporizhzhia Nuclear Power Plant Loses External Power From Ukraine's Grid for Two Hours",
+      "outlet": "LB.ua",
+      "category": "ua_independent",
+      "url": "https://en.lb.ua/news/2026/12/09/53684_energoatom_zaporizhzhia_nuclear.html",
+      "language": "en",
+      "published_at": "2026-12-09T18:39:00+02:00",
+      "accessed_at": "2026-12-10T05:58:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Комментарий официального представителя МИД России М.В.Захаровой в связи с эскалацией антироссийского курса Лондона (Zakharova on the escalation of London's anti-Russian course, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97865",
+      "language": "ru",
+      "published_at": "2026-12-10T02:44:00+08:00",
+      "accessed_at": "2026-12-10T06:05:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Estonian defense minister warns no European country could withstand Russian drone and missile strikes for more than a week",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/09/estonian-defense-minister-warns-no-european-country-could-withstand-russian-drone-and-missile-strikes-for-more-than-a-week",
+      "language": "en",
+      "published_at": "2026-12-09T23:52:00+08:00",
+      "accessed_at": "2026-12-10T06:05:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Atac rusesc cu drone la Cernăuţi. Un centru comercial a ars complet (Russian drone attack on Chernivtsi; a shopping centre burned down, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/atac-rusesc-cu-drone-la-cernauti-un-centru-comercial-a-ars-complet-4071569",
+      "language": "ro",
+      "published_at": "2026-12-09T14:21:00+08:00",
+      "accessed_at": "2026-12-10T06:05:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Триває рятувальна операція у Чернігові (Rescue operation continues in Chernihiv, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22158",
+      "language": "uk",
+      "published_at": "2026-12-10T02:20:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Украина запрашивает у США ракеты-перехватчики, но у Вашингтона нет в наличии таких боеприпасов, заявил Рубио (Rubio: Ukraine requests interceptors, but Washington has none available, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/409851",
+      "language": "ru",
+      "published_at": "2026-12-10T04:14:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Baltics and United States talk about drone warfare",
+      "outlet": "LSM",
+      "category": "eu_regional_press",
+      "url": "https://eng.lsm.lv/article/society/defence/09.12.2026-baltics-and-united-states-talk-about-drone-warfare.a675361/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "language": "en",
+      "published_at": "2026-12-09T16:46:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "German chancellor promises to press harder on Russia's shadow fleet",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066934/",
+      "language": "en",
+      "published_at": "2026-12-09T23:14:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "СБУ уразила важливий об'єкт нафтової інфраструктури рф на Кубані (SBU hits an important Russian oil facility in Kuban, translated)",
+      "outlet": "Security Service of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/SBUkr/19251",
+      "language": "uk",
+      "published_at": "2026-12-09T18:01:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами (Russian forces carried out drone strikes today, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69746",
+      "language": "ru",
+      "published_at": "2026-12-09T22:39:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Sweden deploys Patriot to strengthen NATO's eastern flank",
+      "outlet": "Swedish Armed Forces (Mynewsdesk)",
+      "category": "eu_gov_security",
+      "url": "https://mynewsdesk.com/forsvarsmakten/pressreleases/sweden-deploys-patriot-to-strengthen-natos-eastern-flank-3471049",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-10T06:08:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Building on the many meetings we have already held in Europe on missile technologies and communications",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22159",
+      "language": "en",
+      "published_at": "2026-12-10T03:08:00+08:00",
+      "accessed_at": "2026-12-10T06:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-10T05:43:13+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 11.7
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1851,
+    "source_count": 21,
+    "source_category_count": 7
+  }
+}

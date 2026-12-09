@@ -196,6 +196,11 @@
           "date": "2026-11-18",
           "probability": 60,
           "note": "Five drones crashed near Moldovan villages on 17 November, one about 11 km from Chișinău; no injuries yet."
+        },
+        {
+          "date": "2026-12-10",
+          "probability": 60,
+          "note": "Likely Geran wreckage fell near Tîrnova on 9 December after an explosion; no one was hurt. This confirms the risk but does not change the odds."
         }
       ],
       "status": "open",
@@ -629,6 +634,11 @@
           "date": "2026-12-09",
           "probability": 98,
           "note": "Polish prosecutors charged two Turkish nationals over a Russian-ordered Starlink arson, reported 8 December. We resolve once we open the prosecutors' text."
+        },
+        {
+          "date": "2026-12-10",
+          "probability": 98,
+          "note": "Due today. The 30 November detentions and 8 December charges stand, but we have still not opened an ABW or prosecutors' text, so we hold before resolving."
         }
       ],
       "status": "open",
@@ -710,6 +720,11 @@
           "date": "2026-12-09",
           "probability": 3,
           "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and two days remain."
+        },
+        {
+          "date": "2026-12-10",
+          "probability": 2,
+          "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and one day remains."
         }
       ],
       "status": "open",
