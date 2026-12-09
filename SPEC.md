@@ -119,6 +119,7 @@ section in the same PR and is listed here.
 | 5 | `routine/TASK.md`: check on the background run at most every 5 minutes; approve the command and the summary read | The task ends its turn and waits for the app to wake it when the command finishes, and reads files only with the Read tool. Only the command needs approval | The app skips a scheduled run while the previous run is waiting on a permission prompt (seen on Kobol), and checking on the run could have triggered a prompt. The summary is inside the task's folder, so reading it doesn't |
 | 5 | §8.3: verify start-time jitter and long background commands | Verified on 4 November: a fixed 7-minute delay (start 05:37), and a 7.5-minute background run woke the task when it ended, so one task is enough | The first unattended morning |
 | After go-live | The front page shows today's snapshot; history sits on `/board` (ladder and odds lines over the briefs, a pathway heat grid) | Every brief gets a "How it's moving" section (rung over 12 months, next-rung odds, incidents per month since 2022, country scores) and a 12-month sparkline on each pathway card. `/board` becomes `/trends` (and redirects there). The rung and 30-day counts are rebuilt from the incident database for every day since February 2022; days with a brief keep the rung they published | JL, 22 November: show how things move over time, not just a snapshot |
+| After go-live | `next` pinned at 16.4.3 | 16.4.6, the newest patch of the same minor. Only the ten `next` and `@next/*` entries change in the lock file | Seven published advisories cover Next 16.0.0 to 16.4.4 and are fixed in 16.4.5. The site is prerendered and uses none of the features they name (no Cache Components or `use cache`, no Edge routes, no image optimiser, no middleware), so none is reachable here; the bump clears `npm audit` and the framework's security notice in the build output |
 
 ---
 
@@ -185,7 +186,7 @@ fails to install, use the newest patch of the same major version and note it in 
 ```json
 {
   "dependencies": {
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "4.6.7"
