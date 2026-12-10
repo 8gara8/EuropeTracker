@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "ladder": {
     "current_rung": 3,
     "next_rung_odds": {
@@ -206,10 +206,10 @@
         "EE",
         "FI"
       ],
-      "status": "watch",
-      "since": "2026-10-05",
-      "last_evidence": "Estonia was reported to be moving troops toward the border over fears of a Russian operation; earlier imagery showed new facilities near Finland.",
-      "last_evidence_date": "2026-10-05"
+      "status": "active",
+      "since": "2026-12-11",
+      "last_evidence": "Putin pledged on 10 December to strengthen Kaliningrad's military component. Zelensky, citing HUR documents, says a new 40,000-plus combined-arms army is planned there and that the build-up has begun. The size is unverified.",
+      "last_evidence_date": "2026-12-11"
     },
     {
       "id": "ind-mobilisation",

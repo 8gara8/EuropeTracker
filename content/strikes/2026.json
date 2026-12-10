@@ -3790,7 +3790,7 @@
       "verification": 1,
       "damage": null,
       "effect": null,
-      "summary": "The Kyiv Independent reports a 9 December afternoon strike on Atlant-Aero, citing the Exilenova+ channel. It cites Russia's Health Ministry saying 27 people were hospitalised in Taganrog, and RIA calling it an 'attack'. Kyiv has not claimed it; damage is unverified. We opened no Russian official source naming the site.",
+      "summary": "Ukraine's General Staff claims a 9 December hit on Atlant Aero, which it says makes Molniya drones. Governor Slyusar, per Meduza, reports nine killed, 78 injured and 'a workshop at a commercial equipment plant' hit, without naming it. We opened no Russian official text directly.",
       "sources": [
         {
           "title": "Ukraine reportedly strikes drone factory in Russia's Taganrog, at least 27 injured",
@@ -3805,11 +3805,25 @@
           "category": "ua_independent",
           "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
           "published_at": "2026-12-10T02:59:00+08:00"
+        },
+        {
+          "title": "Сили оборони уразили завод, на якому рф виробляє дрони для фронту (Defence Forces hit a plant where Russia makes drones for the front, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43133",
+          "published_at": "2026-12-10T19:15:00+08:00"
+        },
+        {
+          "title": "Ukraine launches its largest attack on Russia's Taganrog since the start of the full-scale war, likely targeting a drone factory",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+          "published_at": "2026-12-10T23:52:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-10",
-      "updated": null
+      "updated": "2026-12-11"
     }
   ]
 }

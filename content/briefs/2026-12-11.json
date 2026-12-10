@@ -1,0 +1,960 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "window": {
+    "start": "2026-12-10T05:30:00+08:00",
+    "end": "2026-12-11T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-11T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Putin vows Kaliningrad build-up, Kyiv claims a 40,000-strong army plan; Poland detains sabotage suspect; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths). Putin said Russia will strengthen its forces in Kaliningrad. Zelensky said Ukrainian intelligence holds documents showing a planned new army of more than 40,000 troops there. We cannot verify that figure, but we move the redeployment indicator to active. Polish police detained a Ukrainian teenager in an operation against a sabotage network that Kyiv says Russian services ran. Searches in all seven frontline states found no new incursion. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the Kh-101s that fell in Poland on 20 November. Today's two new incidents sit at rungs 1 and 2. No death or deliberate strike on European soil makes rung 4 more likely today, so the odds hold at 35%."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One logged incident in 30 days against a baseline of 11.7 a month, an undercount while Moldovan cases await primary texts. No serious incident in 12 months. We found no new incursion. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two incidents in 30 days including today's, against a baseline of 1.3 a month, and one serious incident in 12 months. The Proxy Break detentions fit the existing tempo. Unchanged.",
+        "source_ids": [
+          "s4"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious incidents in 12 months, driven by Black Sea strikes on shipping. Nothing new is logged in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incidents in 30 days, a baseline of 0.3 a month, and no serious incident in 12 months. Nothing new. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No Russian border crossing since 2022. The announced Kaliningrad build-up raises medium-term pressure, but it does not raise the 30-day odds of a deliberate crossing. Unchanged.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "One plant-safety incident in 30 days and no serious incident in 12 months. Putin's arsenal boast is rhetoric, not a readiness change. Unchanged.",
+        "source_ids": [
+          "s10"
+        ]
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incidents in 30 days, against a baseline of 0.3 a month. Bulgaria's hold on the 22nd sanctions package is a bargaining stance, not a Russian operation. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext",
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above floor: Russia's announced Kaliningrad reinforcement borders Lithuania, and the active indicators ind-pretext and ind-redeployment both name it.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext",
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Two above floor, allowed because the active strategic indicators ind-pretext and ind-redeployment name Latvia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext",
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "ind-pretext names Estonia after Russia's Foreign Ministry warned that Tallinn was 'on the verge of triggering open war'. KAPO attributes the Threod arson to the GRU.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext",
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above floor: GPS interference over the Gulf of Finland persists, and the active indicator ind-redeployment names Finland.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above floor: Russian strike routes near the Romanian border keep ind-border-tracks active, and drones have repeatedly hit shipping near Romanian waters.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above floor: drones keep crossing Moldova, including the likely Geran wreckage found near Tîrnova on 9 December, which still awaits a Moldovan primary text.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Putin vows to reinforce Kaliningrad; Zelensky says Russia plans a new army of over 40,000 there",
+      "summary": "At his year-end press conference, Putin said Russia 'will strengthen the military component for Kaliningrad's defence' (translated), citing talk of annexing the exclave. Zelensky said military intelligence (HUR) obtained internal documents. He says they show a planned new combined-arms army of more than 40,000, against about 3,000 personnel now, and an option of an 'enhanced counter-terrorism regime'.",
+      "category": "military_pressure",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0120"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 2,
+      "russian_framing": "Putin says the reinforcement answers threats of 'annexation' of Kaliningrad. He also says Russia has never planned to attack Europe and has 'no interests' there (translated).",
+      "source_ids": [
+        "s1",
+        "s9",
+        "s2",
+        "s3",
+        "s11"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Polish police detain Ukrainian teen in 'Proxy Break' operation against sabotage network",
+      "summary": "Polish police said they detained a 17-year-old Ukrainian in Pruszków county on 8 December, after a 19-year-old in Kalisz on 4 December. Both are suspected of intelligence work and of preparing sabotage and terrorist acts. Ukraine's SBU says the FSB and GRU coordinated the network. Police say it also reached Lithuania, Latvia, Romania, Czechia, Germany and Turkey.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0119"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 2,
+      "russian_framing": null,
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Putin claims Russia's tactical nuclear arsenal dwarfs NATO's; six killed in Sarov weapons-lab blast",
+      "summary": "Putin said Russia's tactical nuclear arsenal is 'many times greater than the combined potential of all NATO countries' (translated). Meduza, relaying Reuters, reports that the 3 December blast at the Sarov nuclear weapons centre killed six. Two of them were scientists working on experimental systems for the Defence Ministry. Officials had reported five deaths and called it accidental.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Putin called NATO officials who threaten Russia with new weapons 'complete amateurs' and told them to 'compare the potentials' first (translated).",
+      "source_ids": [
+        "s1",
+        "s10",
+        "s12"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Taganrog toll rises to nine killed; Ukraine's General Staff claims hit on Atlant Aero drone plant",
+      "summary": "Rostov governor Slyusar, as reported by Meduza, said nine people were killed and 78 injured, and that 'a workshop at a commercial equipment plant' was hit. Ukraine's General Staff says it struck the Atlant Aero plant on 9 December. It says the plant makes the Molniya drones Russia uses at the front.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0109"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Slyusar did not name the plant; Taganrog declared a day of mourning for 11 December.",
+      "source_ids": [
+        "s6",
+        "s8"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Russia fires ballistic missiles at Kyiv and Dnipro; Chernihiv mall hit; Lithuanian-owned plant destroyed",
+      "summary": "The Kyiv Independent reports two waves of ballistic missiles on Kyiv on the evening of 10 December, with at least three injured and water and power cuts. Zelensky says Dnipro was also hit. Meduza reports one killed and 33 injured in Chernihiv. Lithuania's Grigeo says an overnight attack destroyed its cardboard factory in northern Ukraine.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says its Geran drones struck three 110 kV substations and production sites at two thermal power plants in Ukraine's rear (translated).",
+      "source_ids": [
+        "s7",
+        "s24",
+        "s6",
+        "s15",
+        "s26"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims the capture of Blakytne in Zaporizhzhia oblast. Ukraine's General Staff reported 108 clashes on 10 December and 4,258 kamikaze drones used against its forces. Putin claimed 'the strategic initiative is entirely ours' (translated). We see no sign of collapse or breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "The Taganrog toll from the 9 December strike rose to nine killed, and Ukraine's General Staff claimed the Atlant Aero hit. TASS reports Bryansk's governor saying a Ukrainian drone struck a 16-storey building. We log no new strike.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s6",
+        "s8",
+        "s21"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Ballistic missiles hit Kyiv and Dnipro on the evening of 10 December. Chernihiv's shopping centre was hit, with one killed. Ternopil lost power and water. Ukraine's Air Force warned of Tu-22 take-offs and possible Kh-22 launches before dawn. No strike reported near the Polish, Romanian or Moldovan borders.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s7",
+        "s24",
+        "s6",
+        "s23"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Ukraine's ombudsman says Kyiv, Washington and Moscow are negotiating a humanitarian mission in occupied Kherson and Zaporizhzhia. The Kyiv Independent reports Bulgaria is holding the EU's 22nd sanctions package to extract concessions before the 14 December foreign ministers' meeting. No ceasefire talks in view.",
+      "development_ids": [],
+      "source_ids": [
+        "s18",
+        "s20",
+        "s19"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Polish police announced a second detention in Operation Proxy Break, a 17-year-old Ukrainian held on 8 December on suspicion of preparing sabotage and terrorist acts. The SBU says the FSB and GRU ran the network.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Putin pledged to reinforce Kaliningrad. Zelensky, citing HUR documents, says a new army of more than 40,000 is planned and that the build-up has begun. We log it as a rung-1 build-up and move ind-redeployment to active.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s9",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Putin claimed Russia's tactical nuclear arsenal is many times NATO's combined. Reuters, via Meduza, says the Sarov blast killed six, including scientists on experimental military systems. We could not open the IAEA's latest Ukraine update.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s1",
+        "s10",
+        "s12"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Notes from Poland reports that support for Ukraine in Poland has fallen to 55%, with 12% backing Russia or both sides equally. That points to slowly eroding public support in a frontline state, though we see no Russian operation behind it.",
+      "development_ids": [],
+      "source_ids": [
+        "s17"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Zelensky says France is preparing decisions on the FREYJA anti-ballistic system. LRT reports that the Baltic states and Poland are pressing NATO to intercept missiles over Ukraine. US federal funding expires on 11 December, and we found no confirmation of a deal.",
+      "development_ids": [],
+      "source_ids": [
+        "s16",
+        "s22"
+      ]
+    }
+  ],
+  "incidents_new": [
+    {
+      "id": "INC-2026-0119",
+      "date": "2026-12-08",
+      "date_precision": "day",
+      "location_country": "PL",
+      "affected": [
+        "PL"
+      ],
+      "location": "Pruszków county, Masovia",
+      "sea": null,
+      "pathway": "sabotage",
+      "type": "sabotage_arrest",
+      "rung": 2,
+      "serious": false,
+      "summary": "Warsaw police detained a 17-year-old Ukrainian in Operation Proxy Break, after a 19-year-old in Kalisz on 4 December. Both are suspected of intelligence work and of preparing sabotage and terrorist acts against critical and defence infrastructure. Both were handed to the border guard for deportation.",
+      "attribution": 2,
+      "attribution_note": "Ukraine's SBU says the FSB and GRU coordinated the network. Polish police have not named Russia in their statement.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Kolejny zatrzymany w operacji specjalnej „Proxy Break” (Another detainee in special operation 'Proxy Break', translated)",
+          "outlet": "Polish Police (Policja.pl)",
+          "category": "eu_gov_security",
+          "url": "https://www.policja.pl/pol/aktualnosci/284953,Kolejny-zatrzymany-w-operacji-specjalnej-Proxy-Break.html",
+          "published_at": "2026-12-10"
+        },
+        {
+          "title": "Poland detains Ukrainian teen in operation targeting Russian spy network in EU and Ukraine",
+          "outlet": "Notes from Poland",
+          "category": "eu_regional_press",
+          "url": "https://notesfrompoland.com/2026/12/10/poland-detains-ukrainian-teen-in-operation-targeting-russian-spy-network-in-eu-and-ukraine/",
+          "published_at": "2026-12-11T00:43:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-11",
+      "updated": null
+    },
+    {
+      "id": "INC-2026-0120",
+      "date": "2026-12-10",
+      "date_precision": "day",
+      "location_country": "RU",
+      "affected": [
+        "PL",
+        "LT"
+      ],
+      "location": "Kaliningrad Oblast",
+      "sea": null,
+      "pathway": "military_pressure",
+      "type": "force_buildup",
+      "rung": 1,
+      "serious": false,
+      "summary": "Putin announced that Russia will strengthen its military presence in Kaliningrad. Zelensky said HUR documents show a new combined-arms army of more than 40,000 is planned, against about 3,000 personnel now, and that the build-up has begun. We have not verified the size or timing independently.",
+      "attribution": 2,
+      "attribution_note": "Announced by Putin; the scale is a Ukrainian intelligence claim. Polish and Lithuanian governments have not yet commented in sources we opened.",
+      "host_statement": "none_yet",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Президент России В.В.Путин подвёл итоги года и ответил на вопросы журналистов (Putin's year-end results press conference, translated)",
+          "outlet": "Russian Foreign Ministry (Telegram)",
+          "category": "ru_gov",
+          "url": "https://t.me/MID_Russia/97933",
+          "published_at": "2026-12-11T03:29:00+08:00"
+        },
+        {
+          "title": "Росіяни готують подальші дестабілізаційні операції в Європі (Russians are preparing further destabilisation operations in Europe, translated)",
+          "outlet": "President of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/V_Zelenskiy_official/22160",
+          "published_at": "2026-12-10T22:46:00+08:00"
+        },
+        {
+          "title": "Zelenskyy: Russia plans to build 40,000-strong army with aircraft and drones in Kaliningrad Oblast",
+          "outlet": "Ukrainska Pravda",
+          "category": "ua_independent",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067138/",
+          "published_at": "2026-12-10T23:05:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-11",
+      "updated": null
+    }
+  ],
+  "incident_updates": [],
+  "strikes_new": [],
+  "strike_updates": [
+    {
+      "id": "STR-2026-0109",
+      "changes": {
+        "verification": null,
+        "damage": null,
+        "effect": null,
+        "summary": "Ukraine's General Staff claims a 9 December hit on Atlant Aero, which it says makes Molniya drones. Governor Slyusar, per Meduza, reports nine killed, 78 injured and 'a workshop at a commercial equipment plant' hit, without naming it. We opened no Russian official text directly.",
+        "weapon_detail": null,
+        "western_weapon": null
+      },
+      "add_sources": [
+        {
+          "title": "Сили оборони уразили завод, на якому рф виробляє дрони для фронту (Defence Forces hit a plant where Russia makes drones for the front, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43133",
+          "published_at": "2026-12-10T19:15:00+08:00"
+        },
+        {
+          "title": "Ukraine launches its largest attack on Russia's Taganrog since the start of the full-scale war, likely targeting a drone factory",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+          "published_at": "2026-12-10T23:52:00+08:00"
+        }
+      ],
+      "reason": "Ukraine has now claimed the strike, and the governor's toll rose to nine killed. Verification stays at 1 because we opened no ru_gov or ru_state_media text."
+    }
+  ],
+  "indicator_changes": [
+    {
+      "id": "ind-redeployment",
+      "to": "active",
+      "evidence": "Putin pledged on 10 December to strengthen Kaliningrad's military component. Zelensky, citing HUR documents, says a new 40,000-plus combined-arms army is planned there and that the build-up has begun. The size is unverified.",
+      "source_ids": [
+        "s1",
+        "s9",
+        "s2"
+      ]
+    }
+  ],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log two incidents that do not change the rung: Poland's Proxy Break detention (rung 2) and Russia's announced Kaliningrad build-up (rung 1). Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion confirmed in the window, though search indexing of the past day was thin. Airspace stays at one logged incident in 30 days against a baseline of 11.7 a month, an acknowledged undercount while Moldovan cases await primary texts.\n\nThe main signal is Kaliningrad. At his year-end press conference, Putin said Russia 'will strengthen the military component for Kaliningrad's defence' (translated). He framed it as a response to talk of annexing the exclave and insisted Russia has no plans to attack Europe. Hours later, Zelensky said HUR had internal documents showing a new combined-arms army of more than 40,000, against about 3,000 personnel now, and an option of an 'enhanced counter-terrorism regime'. We cannot verify the documents, and Kyiv has an interest in alarming Europe. But Moscow's own statement confirms the direction, so we move ind-redeployment to active. We assess it is a realistic possibility (45%) that Russia stands up a materially larger formation there within a year. That raises medium-term pressure on Lithuania and Poland, but not the 30-day odds of a deliberate border crossing, which stay remote (3%).\n\nPutin's claim that Russia's tactical nuclear arsenal is 'many times greater' than NATO's is rhetoric, not a posture change. ind-nuclear-posture shows no new deployment.\n\nThe covert campaign keeps surfacing, consistent with A4. Polish police detained a 17-year-old Ukrainian on 8 December. The SBU says the network was run by the FSB and GRU, and police say it reached six other countries. That resolves F-2026-020 yes. Sabotage stays unlikely (35%).\n\nRussia's ballistic strikes on Kyiv and Dnipro and the Taganrog toll of nine show both strike campaigns are intense, but neither touched European territory. US funding lapses on 11 December; we found no confirmed deal, so F-2026-013 stays at 40% and A2 remains in force.",
+    "change_my_mind": "Imagery or allied intelligence showing units arriving in Kaliningrad, or a counter-terrorism regime declared there, would raise military pressure. A US funding lapse followed by signed orders to withdraw troops from Europe would weaken A2.",
+    "competing_explanations": [
+      {
+        "subject": "Claimed 40,000-strong new Russian army in Kaliningrad",
+        "hypotheses": [
+          {
+            "label": "Real force-generation plan aimed at NATO",
+            "assessment": "Fits Putin's public pledge and Russia's earlier stand-up of new formations near Finland. It would take a year or more to field and would draw on troops needed in Ukraine.",
+            "estimate": {
+              "probability": 45,
+              "term": "realistic_possibility",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Mainly signalling against 'blockade' talk, with modest real growth",
+            "assessment": "Putin tied it to annexation fears and the fake UK–French transcript. Manpower is committed in Ukraine, so a token reinforcement could serve the deterrent message.",
+            "estimate": {
+              "probability": 40,
+              "term": "realistic_possibility",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Ukrainian figure inflated to lobby Europe",
+            "assessment": "Kyiv benefits from European alarm, and the documents are unpublished. But HUR's past disclosures on Russian force plans have often been broadly borne out.",
+            "estimate": {
+              "probability": 15,
+              "term": "highly_unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [
+    {
+      "id": "F-2026-041",
+      "question": "Will Russia declare a counter-terrorist operation regime in any part of Kaliningrad Oblast by 31 January 2027?",
+      "resolution_criteria": "Yes if Russia's National Anti-Terrorism Committee, the FSB, the Kremlin or the Kaliningrad governor announces a counter-terrorist operation regime, or an enhanced counter-terrorism regime, covering any part of Kaliningrad Oblast between 11 December 2026 and 31 January 2027.",
+      "resolves_by": "2027-01-31",
+      "horizon": "90d",
+      "pathway": "military_pressure",
+      "probability": 10,
+      "base_rate": 5,
+      "base_rate_note": "Russia declared such regimes in Belgorod, Bryansk and Kursk after cross-border raids in 2023–24, but never in Kaliningrad. Raised slightly because Zelensky says the option is under consideration."
+    }
+  ],
+  "forecast_updates": [
+    {
+      "id": "F-2026-022",
+      "probability": 1,
+      "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November. The window closes at the end of today."
+    }
+  ],
+  "forecast_resolutions": [
+    {
+      "id": "F-2026-020",
+      "outcome": "yes",
+      "note": "Polish police announced Proxy Break detentions on 4 and 8 December of suspects preparing sabotage. The SBU says the FSB and GRU ran the network. This adds to the 30 November detentions and 8 December charges, all within the window.",
+      "source_id": "s4"
+    }
+  ],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A1",
+      "text": null,
+      "reason": "Putin said Russia has no plans to attack Europe while pledging to reinforce Kaliningrad. The build-up raises medium-term capability, but there is no sign of a deliberate armed attack on NATO territory."
+    }
+  ],
+  "taiwan": "The most direct impact is on interceptor demand. Russia's ballistic salvos on Kyiv and Dnipro, and France's push on the FREYJA anti-ballistic system, keep European and Ukrainian demand for Patriot-class interceptors high. Those interceptors compete with Taiwan's PAC-3 MSE backlog. A European system would ease that competition only over years. For Beijing, Putin's Kaliningrad build-up and his boast that Russia's tactical nuclear arsenal is many times NATO's test whether Europe answers with deterrence or division. Separately, LRT reports that Taiwan's representative in Vilnius, Constance Wang, said Taipei may close its office if relations turn 'toxic'. That would set back Taiwan's most visible European foothold.",
+  "next_72h": [
+    {
+      "date": "2026-12-12",
+      "event": "First day after the 11 December US funding deadline: whether a stopgap passed or funding lapsed.",
+      "why": "A lapse could trigger the reported Pentagon draft to pull troops from Europe, which bears on A2 and F-2026-013."
+    },
+    {
+      "date": "2026-12-13",
+      "event": "F-2026-023 on Baltic or Finnish drone entries resolves.",
+      "why": "Tests the Baltic airspace tempo that underpins tier-1 scores."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "EU foreign ministers meet; the 22nd sanctions package may be agreed.",
+      "why": "Tests EU unity on sanctions and Bulgaria's leverage."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Президент России В.В.Путин подвёл итоги года и ответил на вопросы журналистов и жителей страны (Putin's year-end press conference, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97933",
+      "language": "ru",
+      "published_at": "2026-12-11T03:29:00+08:00",
+      "accessed_at": "2026-12-11T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Росіяни готують подальші дестабілізаційні операції в Європі (Russians are preparing further destabilisation operations in Europe, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22160",
+      "language": "uk",
+      "published_at": "2026-12-10T22:46:00+08:00",
+      "accessed_at": "2026-12-11T05:55:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Zelenskyy: Russia plans to build 40,000-strong army with aircraft and drones in Kaliningrad Oblast",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067138/",
+      "language": "en",
+      "published_at": "2026-12-10T23:05:00+08:00",
+      "accessed_at": "2026-12-11T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Kolejny zatrzymany w operacji specjalnej „Proxy Break” (Another detainee in special operation 'Proxy Break', translated)",
+      "outlet": "Polish Police (Policja.pl)",
+      "category": "eu_gov_security",
+      "url": "https://www.policja.pl/pol/aktualnosci/284953,Kolejny-zatrzymany-w-operacji-specjalnej-Proxy-Break.html",
+      "language": "pl",
+      "published_at": "2026-12-10",
+      "accessed_at": "2026-12-11T06:00:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Poland detains Ukrainian teen in operation targeting Russian spy network in EU and Ukraine",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/10/poland-detains-ukrainian-teen-in-operation-targeting-russian-spy-network-in-eu-and-ukraine/",
+      "language": "en",
+      "published_at": "2026-12-11T00:43:00+08:00",
+      "accessed_at": "2026-12-11T05:55:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Ukraine launches its largest attack on Russia's Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+      "language": "en",
+      "published_at": "2026-12-10T23:52:00+08:00",
+      "accessed_at": "2026-12-11T05:55:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Ukraine war latest: 'We'll see what can be done by tourist season' — Putin leaves timing of Crimean Bridge repairs unclear",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-well-see-what-can-be-done-by-tourist-season-putin-leaves-timing-of-crimean-bridge-repairs-unclear/",
+      "language": "en",
+      "published_at": "2026-12-11T03:24:00+08:00",
+      "accessed_at": "2026-12-11T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Сили оборони уразили завод, на якому рф виробляє дрони для фронту (Defence Forces hit a plant where Russia makes drones for the front, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43133",
+      "language": "uk",
+      "published_at": "2026-12-10T19:15:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Об угрозах аннексии Калининграда (On threats to annex Kaliningrad, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69765",
+      "language": "ru",
+      "published_at": "2026-12-10T17:40:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Арсенал ядерного оружия России в разы больше потенциала всех стран НАТО (Russia's nuclear arsenal is many times NATO's combined, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69766",
+      "language": "ru",
+      "published_at": "2026-12-10T17:49:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Zelenski: Rusia pregăteşte desfăşurarea a peste 40.000 de soldaţi în Kaliningrad (Zelensky: Russia is preparing to deploy over 40,000 soldiers in Kaliningrad, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/zelenski-rusia-pregateste-desfasurarea-a-peste-40-000-de-soldati-in-kaliningrad-4074607",
+      "language": "ro",
+      "published_at": "2026-12-11T03:27:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Reuters identifies six employees killed in last week's accidental blast at Russia's top nuclear weapons lab",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
+      "language": "en",
+      "published_at": "2026-12-11T01:20:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Оперативна інформація станом на 22:00 10.12.2026 (Operational update as of 22:00 on 10 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43138",
+      "language": "uk",
+      "published_at": "2026-12-11T04:05:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Взломали оборону: детали штурма Блакитного (Defences broken: details of the assault on Blakytne, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69774",
+      "language": "ru",
+      "published_at": "2026-12-10T22:57:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Russian attack destroys Lithuanian-owned cardboard factory in Ukraine",
+      "outlet": "LRT English",
+      "category": "eu_regional_press",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3140125/russian-attack-destroys-lithuanian-owned-cardboard-factory-in-ukraine",
+      "language": "en",
+      "published_at": "2026-12-10T16:54:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Франція готує важливі рішення на підтримку України (France is preparing important decisions in support of Ukraine, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22163",
+      "language": "uk",
+      "published_at": "2026-12-11T01:44:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Support for Ukraine in war with Russia falls to 55% in Poland",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/10/support-for-ukraine-in-war-with-russia-falls-to-55-in-poland/",
+      "language": "en",
+      "published_at": "2026-12-10T18:32:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Kyiv, Washington, and Moscow are negotiating a new humanitarian mission in the Kherson and Zaporizhzhia regions, says Ukraine's human rights commissioner",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/10/kyiv-washington-and-moscow-are-negotiating-a-new-humanitarian-mission-in-occupied-kherson-and-zaporizhzhia-says-ukraine-s-human-rights-commissioner",
+      "language": "en",
+      "published_at": "2026-12-11T02:21:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Press briefing - Foreign Affairs Council of 14 December 2026",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/press-briefing-foreign-affairs-council-of-14-december-2026/",
+      "language": "en",
+      "published_at": "2026-12-10T20:44:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/bulgaria-holding-eus-22nd-russia-sanctions-package-hostage-in-bid-to-extract-concessions/",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-11T06:05:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Беспилотник ВСУ врезался в 16-этажный дом в центре Брянска, сообщил губернатор (A Ukrainian drone hit a 16-storey building in central Bryansk, the governor said, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/410255",
+      "language": "ru",
+      "published_at": "2026-12-11T04:21:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Baltics and Poland urge NATO to shoot down missiles over Ukraine. Would it work?",
+      "outlet": "LRT English",
+      "category": "eu_regional_press",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work",
+      "language": "en",
+      "published_at": "2026-12-10T14:00:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Зліт групи бортів Ту-22 із аеродрому «Оленья» (Group of Tu-22s takes off from Olenya airfield, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/103884",
+      "language": "uk",
+      "published_at": "2026-12-11T05:07:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Росіяни завдали ударів по Києву та Дніпру балістикою (Russians struck Kyiv and Dnipro with ballistic missiles, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22166",
+      "language": "uk",
+      "published_at": "2026-12-11T04:58:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "Taiwan may close Vilnius office if things turn 'toxic', representative says",
+      "outlet": "LRT English",
+      "category": "eu_regional_press",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3140271/taiwan-may-close-vilnius-office-if-things-turn-toxic-representative-says",
+      "language": "en",
+      "published_at": "2026-12-10T20:23:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    },
+    {
+      "id": "s26",
+      "title": "«Варяги» тушат свет: расчеты «Гераней» поразили три электроподстанции 110 кВ и объекты двух ТЭЦ (Geran crews hit three 110 kV substations and two thermal plants, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69762",
+      "language": "ru",
+      "published_at": "2026-12-10T17:15:00+08:00",
+      "accessed_at": "2026-12-11T05:50:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-11T05:43:23+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 11.7
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.3
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1977,
+    "source_count": 26,
+    "source_category_count": 8
+  }
+}

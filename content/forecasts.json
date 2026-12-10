@@ -641,12 +641,18 @@
           "note": "Due today. The 30 November detentions and 8 December charges stand, but we have still not opened an ABW or prosecutors' text, so we hold before resolving."
         }
       ],
-      "status": "open",
-      "resolved_on": null,
-      "resolution_note": null,
-      "resolution_source": null,
-      "brier": null,
-      "brier_base": null
+      "status": "resolved_yes",
+      "resolved_on": "2026-12-11",
+      "resolution_note": "Polish police announced Proxy Break detentions on 4 and 8 December of suspects preparing sabotage. The SBU says the FSB and GRU ran the network. This adds to the 30 November detentions and 8 December charges, all within the window.",
+      "resolution_source": {
+        "title": "Kolejny zatrzymany w operacji specjalnej „Proxy Break” (Another detainee in special operation 'Proxy Break', translated)",
+        "outlet": "Polish Police (Policja.pl)",
+        "category": "eu_gov_security",
+        "url": "https://www.policja.pl/pol/aktualnosci/284953,Kolejny-zatrzymany-w-operacji-specjalnej-Proxy-Break.html",
+        "published_at": "2026-12-10"
+      },
+      "brier": 0.0004,
+      "brier_base": 0.09
     },
     {
       "id": "F-2026-021",
@@ -725,6 +731,11 @@
           "date": "2026-12-10",
           "probability": 2,
           "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November, and one day remains."
+        },
+        {
+          "date": "2026-12-11",
+          "probability": 1,
+          "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November. The window closes at the end of today."
         }
       ],
       "status": "open",
@@ -1224,6 +1235,25 @@
           "note": "Poland's National Security Bureau head says intercepts over Ukraine are 'a decision for the alliance, not Poland'. NATO still lacks consensus."
         }
       ],
+      "status": "open",
+      "resolved_on": null,
+      "resolution_note": null,
+      "resolution_source": null,
+      "brier": null,
+      "brier_base": null
+    },
+    {
+      "id": "F-2026-041",
+      "question": "Will Russia declare a counter-terrorist operation regime in any part of Kaliningrad Oblast by 31 January 2027?",
+      "resolution_criteria": "Yes if Russia's National Anti-Terrorism Committee, the FSB, the Kremlin or the Kaliningrad governor announces a counter-terrorist operation regime, or an enhanced counter-terrorism regime, covering any part of Kaliningrad Oblast between 11 December 2026 and 31 January 2027.",
+      "resolves_by": "2027-01-31",
+      "horizon": "90d",
+      "pathway": "military_pressure",
+      "probability": 10,
+      "base_rate": 5,
+      "base_rate_note": "Russia declared such regimes in Belgorod, Bryansk and Kursk after cross-border raids in 2023–24, but never in Kaliningrad. Raised slightly because Zelensky says the option is under consideration.",
+      "opened": "2026-12-11",
+      "updates": [],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,

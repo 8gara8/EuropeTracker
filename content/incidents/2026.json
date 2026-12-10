@@ -4586,6 +4586,100 @@
       "seed": false,
       "added": "2026-11-26",
       "updated": null
+    },
+    {
+      "id": "INC-2026-0119",
+      "date": "2026-12-08",
+      "date_precision": "day",
+      "location_country": "PL",
+      "affected": [
+        "PL"
+      ],
+      "location": "Pruszków county, Masovia",
+      "sea": null,
+      "pathway": "sabotage",
+      "type": "sabotage_arrest",
+      "rung": 2,
+      "serious": false,
+      "summary": "Warsaw police detained a 17-year-old Ukrainian in Operation Proxy Break, after a 19-year-old in Kalisz on 4 December. Both are suspected of intelligence work and of preparing sabotage and terrorist acts against critical and defence infrastructure. Both were handed to the border guard for deportation.",
+      "attribution": 2,
+      "attribution_note": "Ukraine's SBU says the FSB and GRU coordinated the network. Polish police have not named Russia in their statement.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Kolejny zatrzymany w operacji specjalnej „Proxy Break” (Another detainee in special operation 'Proxy Break', translated)",
+          "outlet": "Polish Police (Policja.pl)",
+          "category": "eu_gov_security",
+          "url": "https://www.policja.pl/pol/aktualnosci/284953,Kolejny-zatrzymany-w-operacji-specjalnej-Proxy-Break.html",
+          "published_at": "2026-12-10"
+        },
+        {
+          "title": "Poland detains Ukrainian teen in operation targeting Russian spy network in EU and Ukraine",
+          "outlet": "Notes from Poland",
+          "category": "eu_regional_press",
+          "url": "https://notesfrompoland.com/2026/12/10/poland-detains-ukrainian-teen-in-operation-targeting-russian-spy-network-in-eu-and-ukraine/",
+          "published_at": "2026-12-11T00:43:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-11",
+      "updated": null
+    },
+    {
+      "id": "INC-2026-0120",
+      "date": "2026-12-10",
+      "date_precision": "day",
+      "location_country": "RU",
+      "affected": [
+        "PL",
+        "LT"
+      ],
+      "location": "Kaliningrad Oblast",
+      "sea": null,
+      "pathway": "military_pressure",
+      "type": "force_buildup",
+      "rung": 1,
+      "serious": false,
+      "summary": "Putin announced that Russia will strengthen its military presence in Kaliningrad. Zelensky said HUR documents show a new combined-arms army of more than 40,000 is planned, against about 3,000 personnel now, and that the build-up has begun. We have not verified the size or timing independently.",
+      "attribution": 2,
+      "attribution_note": "Announced by Putin; the scale is a Ukrainian intelligence claim. Polish and Lithuanian governments have not yet commented in sources we opened.",
+      "host_statement": "none_yet",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Президент России В.В.Путин подвёл итоги года и ответил на вопросы журналистов (Putin's year-end results press conference, translated)",
+          "outlet": "Russian Foreign Ministry (Telegram)",
+          "category": "ru_gov",
+          "url": "https://t.me/MID_Russia/97933",
+          "published_at": "2026-12-11T03:29:00+08:00"
+        },
+        {
+          "title": "Росіяни готують подальші дестабілізаційні операції в Європі (Russians are preparing further destabilisation operations in Europe, translated)",
+          "outlet": "President of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/V_Zelenskiy_official/22160",
+          "published_at": "2026-12-10T22:46:00+08:00"
+        },
+        {
+          "title": "Zelenskyy: Russia plans to build 40,000-strong army with aircraft and drones in Kaliningrad Oblast",
+          "outlet": "Ukrainska Pravda",
+          "category": "ua_independent",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067138/",
+          "published_at": "2026-12-10T23:05:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-11",
+      "updated": null
     }
   ]
 }
