@@ -270,6 +270,11 @@
           "date": "2026-11-20",
           "probability": 10,
           "note": "Putin ruled out even partial energy and Black Sea truces on 19 November, though Europe now joins the talks format."
+        },
+        {
+          "date": "2026-12-12",
+          "probability": 20,
+          "note": "Putin and Trump agreed holiday truces along the whole front, and Zelensky backs them. We read the question as an open-ended ceasefire; editors should confirm whether time-limited truces count."
         }
       ],
       "status": "open",
@@ -736,6 +741,11 @@
           "date": "2026-12-11",
           "probability": 1,
           "note": "We found no allied shoot-down over the Baltic states or Finland since 12 November. The window closes at the end of today."
+        },
+        {
+          "date": "2026-12-12",
+          "probability": 1,
+          "note": "The window closed on 11 December, and our searches found no allied shoot-down over the Baltic states or Finland. We resolve no once we open an official air-policing summary."
         }
       ],
       "status": "open",
@@ -1253,7 +1263,13 @@
       "base_rate": 5,
       "base_rate_note": "Russia declared such regimes in Belgorod, Bryansk and Kursk after cross-border raids in 2023–24, but never in Kaliningrad. Raised slightly because Zelensky says the option is under consideration.",
       "opened": "2026-12-11",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-12",
+          "probability": 10,
+          "note": "Ushakov says Russia will take 'all necessary steps' to protect Kaliningrad but named no counter-terrorism regime. Unchanged."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,

@@ -3790,7 +3790,7 @@
       "verification": 1,
       "damage": null,
       "effect": null,
-      "summary": "Ukraine's General Staff claims a 9 December hit on Atlant Aero, which it says makes Molniya drones. Governor Slyusar, per Meduza, reports nine killed, 78 injured and 'a workshop at a commercial equipment plant' hit, without naming it. We opened no Russian official text directly.",
+      "summary": "Ukraine's General Staff claims a 9 December hit on Atlant Aero, which it says makes Molniya drones, destroying three workshops. Governor Slyusar, according to Meduza, now reports 16 killed, at least 101 injured and nine missing. Rostov declared a day of mourning. We opened no Russian official text directly.",
       "sources": [
         {
           "title": "Ukraine reportedly strikes drone factory in Russia's Taganrog, at least 27 injured",
@@ -3819,11 +3819,92 @@
           "category": "ru_by_independent",
           "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
           "published_at": "2026-12-10T23:52:00+08:00"
+        },
+        {
+          "title": "Russia's Rostov region declares a day of mourning for 16 people killed in Taganrog",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/feature/2026/12/11/russia-s-rostov-region-declares-a-day-of-mourning-for-14-people-killed-in-taganrog-it-was-one-of-ukraine-s-deadliest-attacks-of-the-war-yet-almost-nothing-is-known-about-the-aftermath",
+          "published_at": "2026-12-11T21:12:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-10",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
+    },
+    {
+      "id": "STR-2026-0110",
+      "date": "2026-12-10",
+      "target_name": "Novatek-Ust-Luga gas-condensate processing complex",
+      "target_type": "refinery",
+      "region": "Leningrad Oblast",
+      "occupied_territory": false,
+      "lat": 59.68,
+      "lon": 28.4,
+      "distance_km": 950,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and the SBU claim an overnight strike on the Novatek complex at Ust-Luga port, which they say processes over 6 million tonnes of gas condensate a year. Governor Drozdenko, as reported by Meduza, reported a fire near the port and no casualties. Damage is being clarified.",
+      "sources": [
+        {
+          "title": "Уражено НПЗ в Ленінградській області (Refinery in Leningrad region hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43145",
+          "published_at": "2026-12-11T21:45:00+08:00"
+        },
+        {
+          "title": "СБУ спільно із Силами оборони уразила морський порт «Усть-Луга» (SBU and Defence Forces hit Ust-Luga seaport, translated)",
+          "outlet": "Security Service of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/SBUkr/19262",
+          "published_at": "2026-12-11T21:45:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones strike Russia's Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
+          "published_at": "2026-12-11T16:27:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-12",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0111",
+      "date": "2026-12-10",
+      "target_name": "Bolkhov semiconductor devices plant",
+      "target_type": "defence_industry",
+      "region": "Oryol Oblast",
+      "occupied_territory": false,
+      "lat": 53.44,
+      "lon": 36,
+      "distance_km": 200,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a 10 December hit on a production workshop at the Bolkhov semiconductor plant. It says the plant supplies at least 19 defence firms making Iskander and Kinzhal missiles and Su aircraft. We found no Russian official or independent confirmation.",
+      "sources": [
+        {
+          "title": "Удар по електроніці для «Іскандерів»: Уражено Болховський завод напівпровідникових приладів (Strike on electronics for Iskanders: Bolkhov semiconductor plant hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43142",
+          "published_at": "2026-12-11T19:10:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-12",
+      "updated": null
     }
   ]
 }

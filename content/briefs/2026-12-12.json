@@ -1,0 +1,975 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "window": {
+    "start": "2026-12-11T05:30:00+08:00",
+    "end": "2026-12-12T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-12T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Putin and Trump agree holiday truces as Moscow threatens 'harshest' response over Kaliningrad; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Putin and Trump agreed truces along the whole front for 31 December to 2 January and 6 to 8 January, plus a large prisoner exchange. Zelensky says Ukraine supports a ceasefire. In the same call, Putin warned of 'the harshest retaliatory measures' (translated) if Ukrainian drones threaten Kaliningrad. Russian strikes on buses in Zaporizhzhia killed 25 people. Searches in all seven frontline states found no new incursion. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s6",
+    "s4",
+    "s8"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the Kh-101 missiles that fell in Poland on 20 November (INC-2026-0116), and we log no new incident today. Next-rung odds stay unlikely (35%). Mass raids near Poland and Moldova continue, and the announced holiday truces cover only four of the next 30 days."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 1 logged incident in 30 days against a baseline of 11 a month, an undercount, and none serious in 12 months. Unchanged: the holiday truces cover few days, and Russia's adherence is untested.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 2 incidents in 30 days against 1.3 a month, and 1 serious in 12 months. Unchanged: Estonia is still hunting the second Threod attacker, and we found no new attack in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 0 incidents in 30 days against 2 a month, but 10 serious in 12 months, mostly Black Sea ship strikes. Unchanged: we found no new strike, and neither truce readout names shipping.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base: 0 incidents in 30 days against 0.3 a month, and none serious in 12 months. Unchanged: we found no disruptive or attributed attack in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base: 1 incident in 30 days against a baseline of 0 a month, and none serious. Unchanged: Ushakov's Kaliningrad warning is rhetoric, and no Russian force movement toward NATO borders was reported.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base: 1 incident in 30 days against 0.7 a month, and none serious. Unchanged: Sikorski's warning about warheads in Kaliningrad restates the known posture, and no readiness change was reported.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 0 incidents in 30 days against 0.3 a month. Unchanged: EU ambassadors agreed the 22nd sanctions package, and we saw no Hungarian or Slovak block.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor. Ushakov's warning of the 'harshest' response over Kaliningrad and the planned build-up there bear directly on Lithuania. The active indicators ind-redeployment and ind-pretext both name it.",
+        "source_ids": [
+          "s6"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor because the active strategic indicators ind-redeployment and ind-pretext name Latvia. Ukrainian drone routes to Leningrad-region targets pass close to it.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "One above the floor of 3. ind-pretext and ind-redeployment name Estonia, and its prosecutor is pursuing the possibility that Russian intelligence commissioned the second Threod attack.",
+        "source_ids": [
+          "s16"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor because the active indicator ind-redeployment names Finland.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor. Russian strikes on Bukovina and the Odesa region keep drone tracks close to Romania, and drones crossed northern Moldova near the Romanian border on 9 December.",
+        "source_ids": [
+          "s21"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor. Moldovan police found likely drone wreckage near Tîrnova after two drones crossed on 9 December. We will log it once we open a Moldovan primary text.",
+        "source_ids": [
+          "s21"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Putin and Trump agree New Year and Orthodox Christmas truces and a large prisoner exchange; Zelensky backs a ceasefire",
+      "summary": "Ushakov says Putin proposed truces along the whole line of contact from 00:01 on 31 December to 00:01 on 2 January and from 00:01 on 6 January to 00:01 on 8 January, plus a large exchange around 15–16 December. Trump backed them. Zelensky says Ukraine supports a ceasefire and lists a third window, 24–26 December, which Moscow's readout omits.",
+      "category": "diplomacy",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Ushakov says Putin initiated the truces and exchange, Trump backed them at once, and Moscow is ready to receive Europeans to learn how their position differs from their 'militant' public statements.",
+      "source_ids": [
+        "s6",
+        "s4",
+        "s8"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Kremlin warns of 'harshest' response to Ukrainian drone threats to Kaliningrad; Sikorski says Russia stores tactical nukes there",
+      "summary": "Ushakov relayed Putin's warning to Trump. If Ukrainian drones create real threats to the Kaliningrad region, Russia will take 'the harshest retaliatory measures' (translated) and all necessary steps to protect it. Separately, Polish Foreign Minister Sikorski said Russia stores tactical nuclear weapons in Kaliningrad and can use them against several European capitals.",
+      "category": "military_pressure",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Ushakov presents the measures as defensive: Russia will protect Kaliningrad against Ukrainian drones. Putin earlier framed the Kaliningrad build-up as a reply to Western talk of annexing the exclave.",
+      "source_ids": [
+        "s6",
+        "s7",
+        "s11",
+        "s20"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Ukraine strikes the Novatek complex at Ust-Luga again and claims a hit on a missile-electronics plant in Oryol",
+      "summary": "Ukraine's General Staff and the SBU claim an overnight strike on the Novatek gas-condensate complex at Ust-Luga port, close to the Estonian border. Governor Drozdenko, as reported by Meduza, reported a fire near the port and 69 drones downed over the region. The General Staff also claims a hit on the Bolkhov semiconductor plant.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0110",
+        "STR-2026-0111"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says air defences destroyed 482 Ukrainian drones overnight, including over Leningrad region, and does not mention damage.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s9",
+        "s18"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Russian strikes on Zaporizhzhia buses kill 25 as Zelensky reports 28 ballistic missiles in one day",
+      "summary": "Prime Minister Koretskyi said 20 people died in a strike on a municipal bus in Zaporizhzhia, and five more died on a minibus, according to the Kyiv Independent. Zelensky reported 28 ballistic and more than 30 cruise missiles fired at Ukraine in one day and thanked the US for interceptors. We found no strike route crossing NATO or Moldovan territory.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says its massed strike hit defence-industry, energy and transport sites 'used in the interests of' the Ukrainian armed forces (translated).",
+      "source_ids": [
+        "s8",
+        "s5",
+        "s28"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "EU ambassadors agree the 22nd Russia sanctions package, with shadow-fleet listings and a three-year rollover",
+      "summary": "EU ambassadors agreed the 22nd package on 11 December, according to Ukrainska Pravda. It extends sectoral sanctions for 36 months, lists more shadow-fleet vessels and bans entry for Russian combatants. Foreign ministers are expected to adopt it on 14 December.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s12",
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "FT: Germany negotiating to station missile-warning radars in Poland and Romania",
+      "summary": "Meduza, relaying the Financial Times, reports that Germany is negotiating to deploy TRL-4D LR radars able to detect ballistic missiles in Poland and Romania. Four to ten stations would form the backbone of a European early-warning system, and an agreement could come by the end of 2026.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s15"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "Estonia has not identified the second Threod attacker and is investigating whether Russian intelligence commissioned the attack",
+      "summary": "Chief State Prosecutor Taavi Pern said the person who tried to break a window at the Threod Systems drone maker has not been identified. One hypothesis is that Russian intelligence commissioned it. Separately, an Estonian court sentenced an FSB collaborator to eight years.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0115"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": null,
+      "source_ids": [
+        "s16",
+        "s17"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims Tykhyi Bor in Kharkiv region. The SBU calls a Kyiv car bombing that killed four, reportedly including a general, a terrorist act. The front's trajectory is unchanged.",
+      "development_ids": [],
+      "source_ids": [
+        "s27",
+        "s24",
+        "s8"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims strikes on Ust-Luga and Bolkhov, both at verification 1. Rostov's governor puts the Taganrog toll at 16 dead, per Meduza. Sobyanin, via TASS, reported more drones downed near Moscow.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s1",
+        "s3",
+        "s9",
+        "s10",
+        "s19"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Strikes on Zaporizhzhia buses killed 25. Strikes also hit Dnipro and Kyiv's Southern Bridge. Jet drones were tracked over Odesa region, but we found no crossing into Moldova or Romania.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s8",
+        "s5",
+        "s23",
+        "s26"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Putin and Trump agreed holiday truces and a prisoner exchange; Zelensky backs a ceasefire. EU ambassadors agreed the 22nd sanctions package, due for adoption on 14 December.",
+      "development_ids": [
+        "d1",
+        "d5"
+      ],
+      "source_ids": [
+        "s6",
+        "s4",
+        "s12"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Estonia is investigating whether Russian intelligence commissioned the second Threod attack. Dutch police suspect the 6 December Rotterdam hydrogen pipeline fire was deliberate, but no official has raised a Russian link, so we do not log it.",
+      "development_ids": [
+        "d7"
+      ],
+      "source_ids": [
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Ushakov said Russia will respond with 'the harshest retaliatory measures' (translated) to real threats to Kaliningrad from Ukrainian drones. That adds to Putin's pledged build-up there. It is rhetoric, not a reported force movement.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Sikorski said Russia stores tactical nuclear weapons in Kaliningrad, calling it 'a real threat, not a figment of our imagination'. That restates the known posture, and we found no readiness change. ind-nuclear-posture is unchanged.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "The FT, via Meduza, reports German talks to station missile-warning radars in Poland and Romania. We could not confirm whether US funding lapsed on 11 December.",
+      "development_ids": [
+        "d6",
+        "d5"
+      ],
+      "source_ids": [
+        "s15",
+        "s12"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0110",
+      "date": "2026-12-10",
+      "target_name": "Novatek-Ust-Luga gas-condensate processing complex",
+      "target_type": "refinery",
+      "region": "Leningrad Oblast",
+      "occupied_territory": false,
+      "lat": 59.68,
+      "lon": 28.4,
+      "distance_km": 950,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff and the SBU claim an overnight strike on the Novatek complex at Ust-Luga port, which they say processes over 6 million tonnes of gas condensate a year. Governor Drozdenko, as reported by Meduza, reported a fire near the port and no casualties. Damage is being clarified.",
+      "sources": [
+        {
+          "title": "Уражено НПЗ в Ленінградській області (Refinery in Leningrad region hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43145",
+          "published_at": "2026-12-11T21:45:00+08:00"
+        },
+        {
+          "title": "СБУ спільно із Силами оборони уразила морський порт «Усть-Луга» (SBU and Defence Forces hit Ust-Luga seaport, translated)",
+          "outlet": "Security Service of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/SBUkr/19262",
+          "published_at": "2026-12-11T21:45:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones strike Russia's Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
+          "published_at": "2026-12-11T16:27:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-12",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0111",
+      "date": "2026-12-10",
+      "target_name": "Bolkhov semiconductor devices plant",
+      "target_type": "defence_industry",
+      "region": "Oryol Oblast",
+      "occupied_territory": false,
+      "lat": 53.44,
+      "lon": 36,
+      "distance_km": 200,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a 10 December hit on a production workshop at the Bolkhov semiconductor plant. It says the plant supplies at least 19 defence firms making Iskander and Kinzhal missiles and Su aircraft. We found no Russian official or independent confirmation.",
+      "sources": [
+        {
+          "title": "Удар по електроніці для «Іскандерів»: Уражено Болховський завод напівпровідникових приладів (Strike on electronics for Iskanders: Bolkhov semiconductor plant hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43142",
+          "published_at": "2026-12-11T19:10:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-12",
+      "updated": null
+    }
+  ],
+  "strike_updates": [
+    {
+      "id": "STR-2026-0109",
+      "changes": {
+        "verification": null,
+        "damage": null,
+        "effect": null,
+        "summary": "Ukraine's General Staff claims a 9 December hit on Atlant Aero, which it says makes Molniya drones, destroying three workshops. Governor Slyusar, according to Meduza, now reports 16 killed, at least 101 injured and nine missing. Rostov declared a day of mourning. We opened no Russian official text directly.",
+        "weapon_detail": null,
+        "western_weapon": null
+      },
+      "add_sources": [
+        {
+          "title": "Russia's Rostov region declares a day of mourning for 16 people killed in Taganrog",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/feature/2026/12/11/russia-s-rostov-region-declares-a-day-of-mourning-for-14-people-killed-in-taganrog-it-was-one-of-ukraine-s-deadliest-attacks-of-the-war-yet-almost-nothing-is-known-about-the-aftermath",
+          "published_at": "2026-12-11T21:12:00+08:00"
+        }
+      ],
+      "reason": "The governor's casualty figures rose to 16 killed and 101 injured. Verification is unchanged because we opened no Russian official source naming the site."
+    }
+  ],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion confirmed in the window, though search indexing of the past day was thin. The 9 December crossings into Moldova stay unlogged. European Pravda relays Moldovan police on wreckage near Tîrnova, but we have still not opened a Moldovan primary text. Airspace stays at one logged incident in 30 days against a baseline of 11 a month, an acknowledged undercount.\n\nThe main signal is diplomatic. Ushakov's readout of the Putin–Trump call says Putin proposed truces along the whole line from 00:01 on 31 December to 00:01 on 2 January and from 00:01 on 6 January to 00:01 on 8 January, plus a large prisoner exchange around 15–16 December. Zelensky wrote that 'the President of America proposed a ceasefire, and Ukraine supports it' (translated). He listed a third window, 24–26 December, which Moscow's readout omits. Ukraine's General Staff counted 10,721 Russian violations of the April Easter truce, so we assess it is unlikely (30%) that long-range strikes pause for the full windows. If they do pause, the main source of stray drones near Poland, Romania and Moldova goes quiet for a few days. That is too short to move the 30-day airspace odds. On the ceasefire paradox, short truces free no Russian forces, so medium-term risk is unchanged and A5 holds.\n\nThe same readout carries a threat. Putin warned of 'the harshest retaliatory measures' (translated) if Ukrainian drones create real threats to Kaliningrad. Sikorski said Russia stores tactical nuclear weapons there. Both sustain ind-pretext and ind-redeployment, which are already active. The warning is rhetoric, not a posture change, so the odds of a deliberate border crossing stay remote (3%).\n\nUkraine struck Ust-Luga again, on a route that passes close to Estonia, so F-2026-023 stays live. On resolve, EU ambassadors agreed a 22nd package with more shadow-fleet listings, and the FT reports German missile-warning radars planned for Poland and Romania. Estonia is investigating whether Russian intelligence commissioned the second Threod attack, consistent with A4.",
+    "change_my_mind": "A confirmed Russian drone or missile crossing into Poland, Romania or Moldova during the truce windows would raise our airspace odds. So would a reported Russian force movement toward Lithuania or Poland after Ushakov's warning, for military pressure.",
+    "competing_explanations": [
+      {
+        "subject": "Ushakov's warning of 'the harshest' response over Kaliningrad",
+        "hypotheses": [
+          {
+            "label": "Deterrence signalling to Europe and Washington",
+            "assessment": "Aimed at deterring Ukrainian drone routes over the Baltic and at framing the Kaliningrad build-up as defensive while talks with Trump continue. This fits its delivery inside a call readout.",
+            "estimate": {
+              "probability": 60,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Bargaining leverage in US-brokered talks",
+            "assessment": "Raises the price of European involvement and pushes Washington to restrain Kyiv's Baltic strikes, alongside Moscow's offer to receive Europeans.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Pretext-building for action against Lithuania or Poland",
+            "assessment": "No force movement, counter-terrorism regime or transit restriction has been reported, and A1 holds. We keep it as an outside case.",
+            "estimate": {
+              "probability": 15,
+              "term": "highly_unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-022",
+      "probability": 1,
+      "note": "The window closed on 11 December, and our searches found no allied shoot-down over the Baltic states or Finland. We resolve no once we open an official air-policing summary."
+    },
+    {
+      "id": "F-2026-011",
+      "probability": 20,
+      "note": "Putin and Trump agreed holiday truces along the whole front, and Zelensky backs them. We read the question as an open-ended ceasefire; editors should confirm whether time-limited truces count."
+    },
+    {
+      "id": "F-2026-041",
+      "probability": 10,
+      "note": "Ushakov says Russia will take 'all necessary steps' to protect Kaliningrad but named no counter-terrorism regime. Unchanged."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "The announced holiday truces last a few days and free no Russian forces. Near-term airspace odds barely move, and medium-term risk is unchanged."
+    }
+  ],
+  "taiwan": "The most direct link is interceptor supply. Zelensky reported 28 ballistic and more than 30 cruise missiles fired at Ukraine in one day and thanked Washington for interceptors. Raids on that scale keep demand high for the Patriot interceptors Taiwan is also waiting for, lengthening an existing backlog rather than creating a new one. Germany's reported plan for missile-warning radars in Poland and Romania shows Europe building its own early-warning layer, which could ease pressure on US sensors over time. Ukraine's first combat use of a drone swarm run by one operator is a direct lesson for Taiwan's uncrewed-systems plans. The Putin–Trump holiday truces matter little for Taiwan unless they lead to a wider settlement.",
+  "next_72h": [
+    {
+      "date": "2026-12-13",
+      "event": "F-2026-023 resolves: Baltic or Finnish report of a drone entering their airspace since 14 November.",
+      "why": "It tests the drone-incursion tempo on NATO's northern flank."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "EU Foreign Affairs Council is expected to adopt the 22nd sanctions package.",
+      "why": "It tests EU unity, including Hungary and Slovakia, and the shadow-fleet listings."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Large Russia–Ukraine prisoner exchange expected around 15–16 December, per Ushakov.",
+      "why": "It is the first test of whether the call's commitments hold before the holiday truces."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "F-2026-025 and F-2026-028 resolve: the Larissa 1 attribution and ship hits in Romanian waters.",
+      "why": "They measure the maritime threat on NATO's Black Sea coast."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ua_deep_strikes",
+      "value": 2,
+      "unit": "count",
+      "period": "logged 12 Dec (strikes of 10–11 Dec)",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "note": "Ust-Luga and Bolkhov, both claimed only."
+    },
+    {
+      "id": "ua_max_strike_depth_km",
+      "value": 950,
+      "unit": "km",
+      "period": "night of 10–11 Dec",
+      "source_ids": [
+        "s1",
+        "s9"
+      ],
+      "note": "Ust-Luga, Leningrad region; approximate distance."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Уражено НПЗ в Ленінградській області (Refinery in Leningrad region hit, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43145",
+      "language": "uk",
+      "published_at": "2026-12-11T21:45:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "СБУ спільно із Силами оборони уразила морський порт «Усть-Луга» (SBU and Defence Forces hit Ust-Luga seaport, translated)",
+      "outlet": "Security Service of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/SBUkr/19262",
+      "language": "uk",
+      "published_at": "2026-12-11T21:45:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Уражено Болховський завод напівпровідникових приладів (Bolkhov semiconductor plant hit, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43142",
+      "language": "uk",
+      "published_at": "2026-12-11T19:10:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Важлива розмова з Президентом Америки (An important conversation with the President of America, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22196",
+      "language": "uk",
+      "published_at": "2026-12-12T04:30:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Запросив сьогодні ще раз Президента Трампа в Україну (Invited President Trump to Ukraine again today, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22197",
+      "language": "uk",
+      "published_at": "2026-12-12T04:52:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Комментарий Юрия Ушакова по итогам телефонного разговора Путина с Трампом (Ushakov's comment on the Putin–Trump call, 11 December, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/97974",
+      "language": "ru",
+      "published_at": "2026-12-12T02:19:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Путин обсудил с Трампом фейковую стенограмму — Ушаков (Putin discussed a fake transcript with Trump — Ushakov, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/133702",
+      "language": "ru",
+      "published_at": "2026-12-12T01:29:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/",
+      "language": "en",
+      "published_at": "2026-12-12T02:55:00+08:00",
+      "accessed_at": "2026-12-12T05:50:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Ukrainian drones strike Russia's Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
+      "language": "en",
+      "published_at": "2026-12-11T16:27:00+08:00",
+      "accessed_at": "2026-12-12T05:50:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Russia's Rostov region declares a day of mourning for 16 people killed in Taganrog",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/11/russia-s-rostov-region-declares-a-day-of-mourning-for-14-people-killed-in-taganrog-it-was-one-of-ukraine-s-deadliest-attacks-of-the-war-yet-almost-nothing-is-known-about-the-aftermath",
+      "language": "en",
+      "published_at": "2026-12-11T21:12:00+08:00",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Polish foreign minister warns of threat posed by Russian nuclear weapons in Kaliningrad",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067374/",
+      "language": "en",
+      "published_at": "2026-12-12T02:06:00+08:00",
+      "accessed_at": "2026-12-12T05:55:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Visa bans and shadow fleet: EU ambassadors agree on 22nd Russia sanctions package",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067340/",
+      "language": "en",
+      "published_at": "2026-12-11T23:51:00+08:00",
+      "accessed_at": "2026-12-12T05:55:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Media advisory - Foreign Affairs Council of 14 December 2026",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-foreign-affairs-council-of-14-december-2026/",
+      "language": "en",
+      "published_at": "2026-12-12T00:03:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Дякуємо країнам Євросоюзу за погодження 22-го пакету санкцій (We thank EU countries for agreeing the 22nd sanctions package, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22192",
+      "language": "uk",
+      "published_at": "2026-12-12T01:31:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Germany wants to deploy radars capable of detecting ballistic missiles on NATO's eastern flank",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank",
+      "language": "en",
+      "published_at": "2026-12-11T17:37:00+08:00",
+      "accessed_at": "2026-12-12T06:05:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Suspect in attempted attack on Threod remains at large",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610222374/suspect-in-attempted-attack-on-threod-remains-at-large",
+      "language": "en",
+      "published_at": "2026-12-11T22:19:00+08:00",
+      "accessed_at": "2026-12-12T06:05:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Estonian court sentences FSB collaborator to 8 years in prison",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison",
+      "language": "en",
+      "published_at": "2026-12-11T17:04:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "В течение прошедшей ночи перехвачены и уничтожены 482 украинских БПЛА (482 Ukrainian drones intercepted overnight, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69786",
+      "language": "ru",
+      "published_at": "2026-12-11T13:17:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Сбиты еще 15 БПЛА, летевших на Москву, сообщил Собянин (15 more drones flying at Moscow downed, Sobyanin says, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/410466",
+      "language": "ru",
+      "published_at": "2026-12-12T04:45:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+      "language": "en",
+      "published_at": "2026-12-10T23:37:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Drone wreckage found in Moldova near Ukrainian border",
+      "outlet": "European Pravda",
+      "category": "ua_independent",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/9/7251737/",
+      "language": "en",
+      "published_at": "2026-12-09",
+      "accessed_at": "2026-12-12T06:00:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Russian strikes kill four in Dnipro and Kyiv region, damage Kyiv's Southern Bridge and metro infrastructure",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/11/russian-strikes-kill-four-in-dnipro-and-kyiv-region-damage-kyiv-s-southern-bridge-and-metro-infrastructure",
+      "language": "en",
+      "published_at": "2026-12-11T16:15:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "СБУ кваліфікує сьогоднішній вибух у центрі Києва як теракт (SBU classifies today's blast in central Kyiv as a terrorist act, translated)",
+      "outlet": "Security Service of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/SBUkr/19261",
+      "language": "uk",
+      "published_at": "2026-12-11T20:47:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s26",
+      "title": "Одещина: реактивні БпЛА на Одесу з північного заходу (Odesa region: jet drones heading for Odesa from the northwest, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/104168",
+      "language": "uk",
+      "published_at": "2026-12-12T03:46:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s27",
+      "title": "Подразделения группировки войск «Север» установили контроль над населенным пунктом Тихий Бор (North group takes control of Tykhyi Bor, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69792",
+      "language": "ru",
+      "published_at": "2026-12-11T17:09:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    },
+    {
+      "id": "s28",
+      "title": "Сегодня ночью нанесен массированный удар высокоточным оружием (A massed precision strike was carried out tonight, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69787",
+      "language": "ru",
+      "published_at": "2026-12-11T13:34:00+08:00",
+      "accessed_at": "2026-12-12T05:30:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-12T05:44:22+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 11
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.3
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1998,
+    "source_count": 26,
+    "source_category_count": 8
+  }
+}
