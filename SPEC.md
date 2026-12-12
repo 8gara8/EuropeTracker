@@ -120,6 +120,7 @@ section in the same PR and is listed here.
 | 5 | §8.3: verify start-time jitter and long background commands | Verified on 4 November: a fixed 7-minute delay (start 05:37), and a 7.5-minute background run woke the task when it ended, so one task is enough | The first unattended morning |
 | After go-live | The front page shows today's snapshot; history sits on `/board` (ladder and odds lines over the briefs, a pathway heat grid) | Every brief gets a "How it's moving" section (rung over 12 months, next-rung odds, incidents per month since 2022, country scores) and a 12-month sparkline on each pathway card. `/board` becomes `/trends` (and redirects there). The rung and 30-day counts are rebuilt from the incident database for every day since February 2022; days with a brief keep the rung they published | JL, 22 November: show how things move over time, not just a snapshot |
 | After go-live | `next` pinned at 16.4.3 | 16.4.6, the newest patch of the same minor. Only the ten `next` and `@next/*` entries change in the lock file | Seven published advisories cover Next 16.0.0 to 16.4.4 and are fixed in 16.4.5. The site is prerendered and uses none of the features they name (no Cache Components or `use cache`, no Edge routes, no image optimiser, no middleware), so none is reachable here; the bump clears `npm audit` and the framework's security notice in the build output |
+| After go-live | No link to the other trackers | A "Trackers" bar at the top of every page: ME, Europe (this site, filled and `aria-current`), Cyber, Unveiling, plain links to their production sites (`TRACKERS` in `lib/site.ts`, `components/layout/TrackerRow.tsx`), the same four in the same order on each tracker | JL, 2026-12-12: from the Unveiling Tracker you can click through to the others, so every tracker should link to the other three |
 
 ---
 
@@ -1271,7 +1272,8 @@ interface IncidentExplorerProps { incidents: Incident[] }
 
 `app/layout.tsx` contains:
 - **Nav:** EuropeTracker wordmark; Today, Board, Incidents, Strikes, Indicators, Forecasts, Archive,
-  Method.
+  Method. Above the wordmark, a "Trackers" bar links the four trackers: ME, Europe (this site, filled),
+  Cyber, Unveiling (§0.5, after go-live).
 - **Footer:** "Updated daily at about 06:15 Taipei", RSS, Methodology, corrections.
 - **SampleBanner:** shown when `ET_CONTENT_DIR` isn't `content`, reading "Sample data for layout
   testing — not real reporting".
