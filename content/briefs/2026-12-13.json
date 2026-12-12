@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "window": {
+    "start": "2026-12-12T05:30:00+08:00",
+    "end": "2026-12-13T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-13T06:15:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Blast at Serbian explosives plant kills 11, sabotage not ruled out; Sikorski warns on Kaliningrad nukes; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Searches in all seven frontline states found no new incursion. Outside our scope, a blast at a Serbian explosives plant near Belgrade killed 11 people. Serbia's defence minister would not rule out sabotage, but no official has named Russia. Sikorski called Russian tactical nuclear weapons in Kaliningrad a real threat to Europe. Russia says it struck the 750 kV Kyivska substation, and Ukraine says it hit a missile-electronics plant in Veliky Novgorod. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s8",
+    "s7",
+    "s3",
+    "s1"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The computed rung is 3, set by the Kh-101 incursion into Poland on 20 November, and no incident was added today. Next-rung odds stay unlikely (35%). There have been no war deaths on NATO soil in 12 months, but repeated crashes near homes in Moldova and Poland keep a rung-4 event plausible."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: one logged incident in 30 days against a baseline of 11 a month, and no serious incident in 12 months. We found no incursion in the window; the truce windows are too short to move the odds. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: two incidents in 30 days against a baseline of 1.3 a month, and one serious in 12 months. The Serbian blast is outside our scope and unattributed. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: none logged in 30 days against a baseline of 2 a month, but 10 serious in 12 months, mostly ship strikes off Romania and Bulgaria. Nothing new in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base rate: none in 30 days against a baseline of 0.3 a month, and none serious in 12 months. Nothing in the window disrupted essential services. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base rate: one incident in 30 days (the Kaliningrad build-up), and no Russian border crossing since 2022. Sikorski's warning is rhetoric, not a new movement. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base rate: one incident in 30 days against a baseline of 0.7 a month, and none serious in 12 months. Russia's claimed strike on a 750 kV substation adds grid stress but no plant event. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: none in 30 days against a baseline of 0.3 a month. The Trump–Zelensky friction is pressure on Kyiv, not a blocked NATO or EU decision. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "The floor is 2, from the rung-1 Kaliningrad build-up. Held at 3 because the active strategic indicators ind-redeployment and ind-pretext both name Lithuania.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "The floor is 1, with no logged incident in 30 days. Held at 3 because the active strategic indicators ind-redeployment and ind-pretext both name Latvia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "The floor is 3, from the Threod arson attempt. Held at 4 because the active strategic indicators ind-redeployment and ind-pretext name Estonia, including Moscow's 'open war' warning.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "The floor is 1. Held one above it because ind-redeployment names Finland and Russia may rebuild forces near its border.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "The floor is 2. Held one above it because Russian strike routes near Romania keep drone crossings and ship strikes near the Danube likely.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "The floor is 2. Held one above it because drones crossed northern Moldova on 9 December and wreckage fell near Tîrnova. That case is not yet logged because we have no Moldovan primary text.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Sikorski calls Russian tactical nuclear weapons in Kaliningrad a 'real threat' to Europe",
+      "summary": "ASTRA, citing Onet, reports that Polish Foreign Minister Radosław Sikorski spoke at a joint press conference with the EU's Kaja Kallas. He said Russia keeps tactical nuclear weapons and delivery systems in Kaliningrad that can reach several European capitals. The remarks follow Putin's 10 December pledge to strengthen the exclave. Sikorski offered no new evidence of a deployment.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Putin said on 10 December that the build-up and extra deterrent systems in Kaliningrad are defensive. He framed them as a response to talk of annexing the exclave.",
+      "source_ids": [
+        "s5",
+        "s15",
+        "s6"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Russia says it hit the 750 kV Kyivska substation in a daytime strike",
+      "summary": "Russia's Defence Ministry said precision air-launched weapons and drones hit the 750 kV Kyivska substation near Nalyvaikivka on 12 December. Overnight into 12 December, Ukraine's General Staff counted 151 strike drones, 86 of them jet-powered, of which 134 were downed or suppressed. We found no route reported near NATO borders.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The Defence Ministry claims the substation transmits power to military-industrial facilities in Kyiv and Kyiv Oblast.",
+      "source_ids": [
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Ukraine claims a strike on OKB-Planeta, an Iskander electronics maker in Veliky Novgorod",
+      "summary": "Ukraine's General Staff says its forces hit OKB-Planeta in Veliky Novgorod overnight into 12 December and recorded explosions and a fire. It says the plant makes boards for Iskander-M and Kinzhal missiles. TASS reported 892 drones downed overnight, including over Novgorod region, but named no damaged site.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0112"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "TASS, citing the Defence Ministry, said 892 Ukrainian drones were shot down over 15 regions, Crimea and the Black Sea. It mentioned no damage.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Trump reportedly raised his voice at Zelensky and urged him to negotiate in Moscow",
+      "summary": "Yle, citing the FT and Axios, reports a tense 50-minute call after the Putin–Trump truce agreement. In it, Trump reportedly questioned whether Kyiv wants peace and told Zelensky to go to Moscow. Zelensky wrote that he had asked Trump to influence Putin: 'he does not want to stop this war' (translated). The White House has not commented.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Blast at a Serbian explosives plant near Belgrade kills 11; sabotage not ruled out",
+      "summary": "The BBC reports that explosions at the Prva Iskra plant in Barič on 12 December killed 11 people and injured more than 1,700. Serbia's interim defence minister, Bratislav Gašić, said sabotage could not be excluded. Analysts on Digi24 raised a possible Russian link, but no official has. Serbia is outside our scope, so we log no incident.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s8",
+        "s7",
+        "s9"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims a hit on OKB-Planeta in Veliky Novgorod (d3), the day after its claimed strike on the Bolkhov semiconductor plant. Both target the supply of Iskander electronics. Russia acknowledged drones over Novgorod region but no damage, so verification stays at 1.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia claims a daytime strike on the 750 kV Kyivska substation (d2). Overnight, 151 drones were launched. In the week to 11 December Russia launched 1,738 drones, about 250 a night, the General Staff says. None reached a European border that we found.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s3",
+        "s2",
+        "s12"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Reports of a tense Trump–Zelensky call (d4) show strain inside the truce package. Trump reportedly pressed Kyiv to negotiate in Moscow. The truce windows of 31 December to 2 January and 6 to 8 January, and the prisoner exchange, remain the near-term tests.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Outside our scope, Serbia did not rule out sabotage at the Barič explosives plant (d5). Suspilne reports that a Ukrainian plant in Germany making Bars missile-drones suffered a cyberattack and was filmed by a stranger, whom police detained. No official has named Russia, so we log nothing.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s8",
+        "s7",
+        "s13"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Sikorski's warning about Russian tactical nuclear weapons in Kaliningrad (d1) keeps attention on the exclave. It is rhetoric without new deployment evidence, so ind-nuclear-posture is unchanged. The strike on a 750 kV backbone substation (d2) adds stress to the grid that Ukraine's nuclear plants rely on.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s5",
+        "s3"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0112",
+      "date": "2026-12-11",
+      "target_name": "OKB-Planeta (missile electronics), Veliky Novgorod",
+      "target_type": "defence_industry",
+      "region": "Novgorod Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 690,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on OKB-Planeta overnight into 12 December, with explosions and a fire on site. It says the plant makes electronic boards for Iskander-M and Kinzhal missiles. TASS reported drones downed over Novgorod region but named no site.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили виробництво компонентів ракет: уражено «ОКБ-Планета» (Defence Forces hit missile-component production: OKB-Planeta struck, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43154",
+          "published_at": "2026-12-12T20:43:00+08:00"
+        },
+        {
+          "title": "Russian air defenses shoot down 892 Ukrainian drones overnight",
+          "outlet": "TASS",
+          "category": "ru_state_media",
+          "url": "https://tass.com/defense/2234023",
+          "published_at": "2026-12-12T17:01:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-13",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion confirmed in the window, though search indexing of the past day was again thin. The 9 December crossings into Moldova stay unlogged until we open a Moldovan primary text. Airspace stays at one logged incident in 30 days against a baseline of 11 a month, an acknowledged undercount. The computed rung rests on the 20 November Kh-101 incursion into Poland. Unless a new rung-3 incident is logged, it falls to 2 after 20 December. That would reflect the counting window, not lower risk.\n\nThe largest event in Europe was outside our scope. The BBC reports that explosions at the Prva Iskra explosives plant at Barič, near Belgrade, killed 11 people and injured more than 1,700. Serbia's interim defence minister, Bratislav Gašić, said sabotage could not be ruled out. Only analysts have raised a Russian link. Serbia is not on our country list, so we log nothing. We assess an accident is likely (65%). If Belgrade later points to a Russian-directed attack, it would show the campaign against arms makers reaching beyond the EU and NATO, consistent with A4. Suspilne reports that a Ukrainian plant in Germany making Bars missile-drones was hit by a cyberattack and filmed by a stranger, whom police detained. That fits the same pattern, but we cannot log it without an official Russian link.\n\nThe Kaliningrad rhetoric continues. As reported by ASTRA, Sikorski said Russian tactical nuclear weapons there are a 'real threat' to Europe. That sustains ind-pretext and ind-redeployment, but it is not new evidence of a deployment. The odds of a deliberate border crossing stay remote (3%).\n\nDiplomacy is strained. Yle, citing the FT and Axios, reports that Trump raised his voice at Zelensky and told him to go to Moscow. Russia's claimed daylight strike on the 750 kV Kyivska substation and Ukraine's hits on missile-electronics plants show neither side easing off before the truce windows. A5 holds, and near-term risk is unchanged.",
+    "change_my_mind": "Our view would change if a Polish, Romanian or Moldovan official confirmed a new drone or missile crossing, or if Serbian investigators named a Russian-directed saboteur. Evidence of new nuclear warheads or launchers moving into Kaliningrad would also change it.",
+    "competing_explanations": [
+      {
+        "subject": "Barič explosives plant blast, Serbia, 12 December",
+        "hypotheses": [
+          {
+            "label": "Industrial accident",
+            "assessment": "Serbian munitions plants have a record of accidental blasts. The explosion came at night with few staff present, and officials have cited no evidence of foul play.",
+            "estimate": {
+              "probability": 65,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Sabotage, possibly Russian-directed",
+            "assessment": "The defence minister did not rule it out. Analysts note Serbian ammunition reaching Ukraine and Russia's pattern of attacks on European arms makers. There is no official attribution.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [
+    {
+      "id": "F-2026-042",
+      "question": "Will Ukraine's Air Force report Russian long-range drones or missiles launched at Ukraine during the 31 December–2 January holiday truce?",
+      "resolution_criteria": "Yes if Ukraine's Air Force reports at least one Russian strike drone or missile launched at Ukrainian territory between 00:01 Kyiv time on 31 December 2026 and 00:01 on 2 January 2027.",
+      "resolves_by": "2027-01-03",
+      "horizon": "30d",
+      "pathway": null,
+      "probability": 70,
+      "base_rate": 75,
+      "base_rate_note": "Russia kept fighting through past partial truces; Ukraine's General Staff counted 10,721 violations of the April Easter truce. Lowered slightly because Putin proposed these windows himself."
+    }
+  ],
+  "forecast_updates": [],
+  "forecast_resolutions": [
+    {
+      "id": "F-2026-023",
+      "outcome": "yes",
+      "note": "Latvia's armed forces said an unidentified drone entered Latvian airspace near the eastern border on 27 November. That falls inside the 14 November–13 December window.",
+      "source_id": "s14"
+    }
+  ],
+  "assumption_updates": [],
+  "taiwan": "The most direct signal is diplomatic. Reports that Trump pressed Zelensky to negotiate in Moscow, days after agreeing truces directly with Putin, show Washington willing to lean on a partner under attack. Beijing will read that as evidence that US backing can be traded in a leader-to-leader deal, and Taipei should plan for similar pressure. Militarily, Ukraine's back-to-back strikes on Russian missile-electronics plants (Bolkhov, OKB-Planeta) show supply-chain targeting as a way to slow ballistic-missile production. Russia's claimed daylight strike on a 750 kV backbone substation underlines the case for hardening and redundancy in Taiwan's own transmission grid. The effect on US interceptor supply is unchanged today.",
+  "next_72h": [
+    {
+      "date": "2026-12-15",
+      "event": "The large prisoner exchange agreed in the Putin–Trump call is expected around 15–16 December.",
+      "why": "It is the first test of whether the holiday-truce package survives the friction between Trump and Zelensky."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "F-2026-025 and F-2026-028, on Romanian attribution of the Larissa 1 strike and new ship hits, resolve.",
+      "why": "They test Black Sea spillover into Romanian waters."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "F-2026-029, on ship hits in Bulgaria's waters or economic zone, resolves.",
+      "why": "Gas Husky's sinking points to yes; resolution confirms the maritime base rate."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 151,
+      "unit": "count",
+      "period": "night of 11–12 Dec",
+      "source_ids": [
+        "s2"
+      ],
+      "note": "86 jet-powered Shaheds; Ukraine's General Staff count."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 134,
+      "unit": "count",
+      "period": "night of 11–12 Dec",
+      "source_ids": [
+        "s2"
+      ],
+      "note": "Downed or suppressed, per Ukraine's General Staff."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 1,
+      "unit": "count",
+      "period": "night of 11–12 Dec",
+      "source_ids": [
+        "s1"
+      ],
+      "note": "OKB-Planeta, Veliky Novgorod; claimed only."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Сили оборони уразили виробництво компонентів ракет: уражено «ОКБ-Планета» (Defence Forces hit missile-component production: OKB-Planeta struck, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43154",
+      "language": "uk",
+      "published_at": "2026-12-12T20:43:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Збито/подавлено 134 цілі противника (134 enemy targets downed or suppressed, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43152",
+      "language": "uk",
+      "published_at": "2026-12-12T15:37:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Нанесены удары по объектам энергетики Украины; поражена электроподстанция «Киевская» 750 кВ (Strikes on Ukrainian energy facilities; Kyivska 750 kV substation hit, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69830",
+      "language": "ru",
+      "published_at": "2026-12-12T22:41:00+08:00",
+      "accessed_at": "2026-12-13T06:08:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Russian air defenses shoot down 892 Ukrainian drones overnight",
+      "outlet": "TASS",
+      "category": "ru_state_media",
+      "url": "https://tass.com/defense/2234023",
+      "language": "en",
+      "published_at": "2026-12-12T17:01:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Глава МИД Польши назвал российское ядерное оружие в Калининградской области угрозой для Европы (Polish foreign minister calls Russian nuclear weapons in Kaliningrad a threat to Europe, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/133795",
+      "language": "ru",
+      "published_at": "2026-12-13T04:05:00+08:00",
+      "accessed_at": "2026-12-13T06:02:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Avertismentul unui expert în geopolitică după ce Putin a trimis mai mulți soldați în Kaliningrad (A geopolitics expert's warning after Putin sends more troops to Kaliningrad, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ue/avertismentul-unui-expert-in-geopolitica-dupa-ce-putin-a-trimis-mai-multi-soldati-in-kaliningrad-este-o-rana-deschisa-a-nato-4075875",
+      "language": "ro",
+      "published_at": "2026-12-12T14:05:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Serbia nu exclude un sabotaj în cazul exploziilor de la fabrica de lângă Belgrad (Serbia does not rule out sabotage in the explosions at the plant near Belgrade, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/serbia-nu-exclude-un-sabotaj-in-cazul-exploziilor-de-la-fabrica-de-langa-belgrad-ce-spune-ministrul-apararii-4076575",
+      "language": "ro",
+      "published_at": "2026-12-12T18:45:00+08:00",
+      "accessed_at": "2026-12-13T06:10:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-13T05:08:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Ipoteza unui sabotaj în cazul exploziei din Serbia (The sabotage hypothesis in the Serbia explosion, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/ipoteza-unui-sabotaj-in-cazul-exploziei-din-serbia-sandu-mateiu-rusia-a-trimis-un-avertisment-in-iunie-catre-belgrad-4076655",
+      "language": "ro",
+      "published_at": "2026-12-13T04:19:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Mediat: Trump kimmastui Zelenskyille myrskyisässä puhelussa (Media: Trump lost his temper with Zelensky in a stormy call, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20262099?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-13T02:37:00+08:00",
+      "accessed_at": "2026-12-13T06:10:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Я переконаний, що Україна й Америка – стратегічні партнери (I am convinced Ukraine and America are strategic partners, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22206",
+      "language": "uk",
+      "published_at": "2026-12-12T21:40:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+      "language": "en",
+      "published_at": "2026-12-13T02:09:00+08:00",
+      "accessed_at": "2026-12-13T06:05:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Виробник ракет-дронів «Барс» у Німеччині зазнав кібератаки та стеження (Bars missile-drone maker in Germany hit by cyberattack and surveillance, translated)",
+      "outlet": "Suspilne News (Telegram)",
+      "category": "ua_independent",
+      "url": "https://t.me/suspilnenews/80914",
+      "language": "uk",
+      "published_at": "2026-12-13T04:09:00+08:00",
+      "accessed_at": "2026-12-13T06:04:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Unidentified drone enters Latvian airspace: military launches interceptor UAV",
+      "outlet": "European Pravda",
+      "category": "ua_independent",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/11/27/7250921/",
+      "language": "en",
+      "published_at": "2026-11-27",
+      "accessed_at": "2026-12-13T06:07:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Media Advisory: HR/VP Kallas travels to Warsaw",
+      "outlet": "EEAS",
+      "category": "nato_eu",
+      "url": "https://www.eeas.europa.eu/eeas/media-advisory-hrvp-kallas-travels-warsaw_en",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-13T06:12:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-13T05:42:24+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 11
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.3
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1779,
+    "source_count": 15,
+    "source_category_count": 8
+  }
+}

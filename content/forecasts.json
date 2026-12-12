@@ -773,12 +773,18 @@
           "note": "LSM reports Latvia's armed forces said a drone was briefly in Latvian territory on 27 November. We resolve once we open the military's own text."
         }
       ],
-      "status": "open",
-      "resolved_on": null,
-      "resolution_note": null,
-      "resolution_source": null,
-      "brier": null,
-      "brier_base": null
+      "status": "resolved_yes",
+      "resolved_on": "2026-12-13",
+      "resolution_note": "Latvia's armed forces said an unidentified drone entered Latvian airspace near the eastern border on 27 November. That falls inside the 14 November–13 December window.",
+      "resolution_source": {
+        "title": "Unidentified drone enters Latvian airspace: military launches interceptor UAV",
+        "outlet": "European Pravda",
+        "category": "ua_independent",
+        "url": "https://www.eurointegration.com.ua/eng/news/2026/11/27/7250921/",
+        "published_at": "2026-11-27"
+      },
+      "brier": 0.0009,
+      "brier_base": 0.04
     },
     {
       "id": "F-2026-024",
@@ -1270,6 +1276,25 @@
           "note": "Ushakov says Russia will take 'all necessary steps' to protect Kaliningrad but named no counter-terrorism regime. Unchanged."
         }
       ],
+      "status": "open",
+      "resolved_on": null,
+      "resolution_note": null,
+      "resolution_source": null,
+      "brier": null,
+      "brier_base": null
+    },
+    {
+      "id": "F-2026-042",
+      "question": "Will Ukraine's Air Force report Russian long-range drones or missiles launched at Ukraine during the 31 December–2 January holiday truce?",
+      "resolution_criteria": "Yes if Ukraine's Air Force reports at least one Russian strike drone or missile launched at Ukrainian territory between 00:01 Kyiv time on 31 December 2026 and 00:01 on 2 January 2027.",
+      "resolves_by": "2027-01-03",
+      "horizon": "30d",
+      "pathway": null,
+      "probability": 70,
+      "base_rate": 75,
+      "base_rate_note": "Russia kept fighting through past partial truces; Ukraine's General Staff counted 10,721 violations of the April Easter truce. Lowered slightly because Putin proposed these windows himself.",
+      "opened": "2026-12-13",
+      "updates": [],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,

@@ -3905,6 +3905,43 @@
       "seed": false,
       "added": "2026-12-12",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0112",
+      "date": "2026-12-11",
+      "target_name": "OKB-Planeta (missile electronics), Veliky Novgorod",
+      "target_type": "defence_industry",
+      "region": "Novgorod Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 690,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on OKB-Planeta overnight into 12 December, with explosions and a fire on site. It says the plant makes electronic boards for Iskander-M and Kinzhal missiles. TASS reported drones downed over Novgorod region but named no site.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили виробництво компонентів ракет: уражено «ОКБ-Планета» (Defence Forces hit missile-component production: OKB-Planeta struck, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43154",
+          "published_at": "2026-12-12T20:43:00+08:00"
+        },
+        {
+          "title": "Russian air defenses shoot down 892 Ukrainian drones overnight",
+          "outlet": "TASS",
+          "category": "ru_state_media",
+          "url": "https://tass.com/defense/2234023",
+          "published_at": "2026-12-12T17:01:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-13",
+      "updated": null
     }
   ]
 }
