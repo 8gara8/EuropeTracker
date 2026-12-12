@@ -5,6 +5,7 @@ import { shortDate } from "@/lib/format";
 import { SITE_NAME } from "@/lib/site";
 import { RUNGS } from "@/lib/vocab";
 import { MastheadNav } from "./MastheadNav";
+import { TrackerRow } from "./TrackerRow";
 
 // The page frame in ME Tracker's "paper" design: masthead with wordmark and stamp, tab bar, section
 // rules with mono labels, and a mono footer.
@@ -27,6 +28,7 @@ export function Masthead() {
   const meta = latest ? `${shortDate(latest.date)} · Brief ${String(briefs.length).padStart(3, "0")} · Rung ${latest.board.ladder.current_rung} of ${RUNGS.length - 1}` : null;
   return (
     <header className="mb-2">
+      <TrackerRow />
       <div className="mb-[10px] flex flex-wrap items-center gap-x-5 gap-y-2 border-b-[3px] border-double border-rule pb-[10px] md:items-baseline">
         <Link href="/" className="flex-1 whitespace-nowrap font-display text-[23px] font-semibold leading-none tracking-[-0.02em] text-fg no-underline hover:text-fg md:flex-none md:text-[28px]">
           <span className="italic">Europe</span> Tracker

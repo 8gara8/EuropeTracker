@@ -5,6 +5,8 @@ import { briefPropsFor } from "@/components/brief/props";
 import { HeatGrid, LineChart, MonthlyBars } from "@/components/charts";
 import { NextRungOddsChart, PeriodBars, RangeSwitch, RungChart, ScoreStrip, Sparkline } from "@/components/charts/trends";
 import TrendsPage from "@/app/trends/page";
+import { TrackerRow } from "@/components/layout/TrackerRow";
+import { Masthead } from "@/components/layout/chrome";
 import nextConfig from "@/next.config";
 import { nextRungOdds, rungHistory, scoreHistory } from "@/lib/trends";
 import { loadContent } from "@/lib/content";
@@ -172,5 +174,31 @@ describe("trends page", () => {
 
   it("is where the old Board page now goes", async () => {
     expect(await nextConfig.redirects!()).toContainEqual({ source: "/board", destination: "/trends", permanent: true });
+  });
+});
+
+describe("trackers bar", () => {
+  it("links the four trackers in the same order as the other sites, this one filled and the others plain links", () => {
+    const html = renderToStaticMarkup(<TrackerRow />);
+    expect(html).toContain('<nav aria-label="Trackers"');
+    const links = [...html.matchAll(/<a ([^>]*)>([^<]*)<\/a>/g)].map((m) => ({ attrs: m[1]!, label: m[2]! }));
+    expect(links.map((l) => l.label)).toEqual(["ME", "Europe", "Cyber", "Unveiling"]);
+    expect(links.map((l) => l.attrs.match(/href="([^"]*)"/)![1])).toEqual([
+      "https://metracker.vercel.app", "/", "https://cybertracker-alpha.vercel.app", "https://unveilingtracker.vercel.app",
+    ]);
+    expect(links.filter((l) => l.attrs.includes('aria-current="true"')).map((l) => l.label)).toEqual(["Europe"]);
+    expect(links.some((l) => l.attrs.includes("target="))).toBe(false);
+  });
+
+  it("is the first thing in the masthead", () => {
+    const before = process.env.ET_CONTENT_DIR;
+    process.env.ET_CONTENT_DIR = "fixtures/site-content";
+    try {
+      const html = renderToStaticMarkup(<Masthead />);
+      expect(html.indexOf('aria-label="Trackers"')).toBeGreaterThan(-1);
+      expect(html.indexOf('aria-label="Trackers"')).toBeLessThan(html.indexOf('aria-label="Main"'));
+    } finally {
+      if (before === undefined) delete process.env.ET_CONTENT_DIR; else process.env.ET_CONTENT_DIR = before;
+    }
   });
 });
