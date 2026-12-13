@@ -1,0 +1,950 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13T05:30:00+08:00",
+    "end": "2026-12-14T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-14T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": true,
+  "title": "Sikorski urges allied intercepts over Ukraine 'before someone dies'; Putin puts Sarmat on duty; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Searches in all seven frontline states found no new incursion, though search indexing of the past day was thin. Polish Foreign Minister Sikorski urged allies to back shooting down Russian missiles and drones over Ukraine 'before someone dies'. Finland's prime minister said Helsinki has no such proposal. Putin said the Sarmat ICBM is on combat duty, which changes no posture facing Europe. Zelensky counted about 1,740 Russian strike drones and more than 80 missiles in the past week. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s3",
+    "s8",
+    "s15",
+    "s12"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "No new incident is logged, so the computed rung stays at 3, resting on the 20 November Kh-101 incursion into Poland. It falls to 2 after 20 December unless a new rung-3 incident is logged. Odds of a rung-4 event are unchanged: one deadly case on NATO soil since 2022, against a high incursion tempo."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 0 serious incidents in 12 months against a 90-day baseline of 10.7 incursions a month. No new incursion was found. Sikorski's appeal changes no rules of engagement. Unchanged.",
+        "source_ids": [
+          "s8"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 1 serious incident in 12 months and a baseline of 1.7 a month. The Barič blast (out of scope) and the German rail tampering carry no official Russian link. Unchanged.",
+        "source_ids": [
+          "s19",
+          "s16"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 10 serious incidents in 12 months, mostly Black Sea ship strikes. TASS relays claims of three Turkish ships bound for Russia hit in a week. Unchanged.",
+        "source_ids": [
+          "s7"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base rate: 0 serious incidents in 12 months and a baseline of 0.3 a month. No disruptive or attributed attack in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base rate: no deliberate Russian border crossing since 2022. The Kaliningrad build-up stays rhetorical and unverified in size. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base rate: 0 serious incidents in 12 months. Sarmat entering service is a strategic ICBM step, not raised readiness or a Belarus or Kaliningrad deployment. Unchanged.",
+        "source_ids": [
+          "s12"
+        ]
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 0 serious incidents in 12 months. Bulgaria's reservations slowed but did not block the 22nd package. The Transnistria vote is not a blocked EU decision. Unchanged.",
+        "source_ids": [
+          "s23",
+          "s17"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 2 because the active Kaliningrad redeployment and pretext indicators name Lithuania. No new incident. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because the active redeployment and pretext indicators name Latvia. The November drone entry has dropped out of the logged 30-day window. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Held at 4 because the active pretext indicator names Estonia after Moscow's 'open war' warning to Tallinn, and the redeployment indicator is active. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext",
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "Above the floor of 1 because the active redeployment indicator names Finland. Orpo urged caution in the Gulf of Finland, but there was no incident. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2 because Russian strike routes near the Danube keep producing drone crossings and ship strikes near Romanian waters. Unchanged from yesterday.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2 because of repeated unlogged drone crossings and wreckage, such as Tîrnova on 9 December, and a Transnistria leadership vote Chișinău rejects. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Sikorski asks allies to back shooting down Russian missiles over Ukraine; Finland says it has no such proposal",
+      "summary": "Polish Foreign Minister Radosław Sikorski urged allies to support intercepting Russian missiles and drones over Ukraine. He called it self-defence and appealed for solidarity 'before someone dies'. Finnish Prime Minister Petteri Orpo called the idea a major change of principle needing NATO discussion and said 'we have no such proposal' (translated). Rutte has reported no consensus in NATO.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Kremlin spokesman Peskov said on 3 December that Russia would respond in kind if Poland shot down Russian missiles, according to the Kyiv Independent.",
+      "source_ids": [
+        "s8",
+        "s9",
+        "s15"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Putin says the Sarmat ICBM is on combat duty",
+      "summary": "Putin said Russia has put the RS-28 Sarmat intercontinental ballistic missile into operational service, placing it on combat duty 'a couple of months ago', TASS reported, as relayed by The Moscow Times. The programme has a record of delays and a failed 2024 test, and the claim is unverified. No deployment location was given.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Putin said the armed forces and industry had 'accomplished the task they had been assigned' and called Sarmat the world's most powerful missile system.",
+      "source_ids": [
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Transnistria votes for a new leader; Chișinău will not recognise the result",
+      "summary": "Moldova's Russian-backed separatist region held a leadership vote on 13 December. Deputy Prime Minister Vitalie Neagu was the clear favourite after term limits barred Vadim Krasnoselski. Parliament Speaker Igor Grosu said the vote 'cannot be considered an electoral vote' (translated). About 1,500 Russian troops remain in the region. We found no result yet.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Orpo asks for 'extreme caution' in the Gulf of Finland",
+      "summary": "Finnish Prime Minister Orpo said, 'We hope for extreme caution in the Gulf of Finland' (translated), noting that its international waters are narrow and close to the coast. Earlier in the week he said Finland does not want Ukraine to hit Russian ships there. He also called Russia's activity in Europe hybrid warfare and aggression.",
+      "category": "maritime",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s15"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Drones reportedly set fire to the Voronezhsintezkauchuk chemical plant",
+      "summary": "The Kyiv Independent, citing monitoring channels, reports a large fire at Sibur's Voronezhsintezkauchuk plant on the evening of 13 December after a drone attack. It says the plant supplies materials for military aircraft and missile propellant. Governor Gusev, as reported, confirmed a fire at an unnamed enterprise's workshop. ASTRA's footage analysis says the plant was damaged.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0113"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry reported 17 Ukrainian drones downed in daytime over Belgorod, Kursk, Rostov and the Black Sea. Sobyanin reported 13 drones downed approaching Moscow.",
+      "source_ids": [
+        "s10",
+        "s11",
+        "s4",
+        "s6"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Barič blast toll rises to 14 with cause unclear; a former Romanian minister warns of risk at Romanian arms plants",
+      "summary": "The BBC reports the death toll from the explosions at the Barič explosives plant near Belgrade rose to 14, with more than 1,700 injured. Officials warn against speculation, and the cause is unclear. Romania's former defence minister Radu Miruță warned that similar blasts could happen at Romanian arms plants and urged military rather than private guards there. No official has named Russia.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s19",
+        "s25"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Drones reportedly set fire to the Voronezhsintezkauchuk plant, about 200 km from Ukrainian-held territory. It stays at claimed (level 1) until we open a Russian official text. Ukraine's General Staff summarised the week's hits in the Rostov, Oryol, Leningrad and Novgorod regions.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s10",
+        "s11",
+        "s1"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia launched 105 drones on the night of 12–13 December, 98 of them jet-powered. 80 were intercepted and 18 hit, including in Ivano-Frankivsk and Rivne in the west. Zelensky counted about 1,740 strike drones, nearly 1,500 bombs and more than 80 missiles this week.",
+      "development_ids": [],
+      "source_ids": [
+        "s14",
+        "s3"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Lavrov arrived in Miami to lead Russia's G20 delegation. Peskov says Putin joins by video on 14 December. Zelensky was not invited. UK Prime Minister Burnham says he will stay in the room and press Putin on a ceasefire.",
+      "development_ids": [],
+      "source_ids": [
+        "s5",
+        "s20",
+        "s13"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Searches in all seven frontline states found no confirmed incursion in the window. Greece's military is examining a wing-like object with a Cyrillic 'do not touch' marking found on Mykonos. Its origin is unknown, so we do not log it.",
+      "development_ids": [],
+      "source_ids": [
+        "s21"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "The Barič toll rose to 14, and the cause is still unclear. German police are investigating suspected sabotage of radio equipment on the new Coevorden–Bad Bentheim rail link but allege no Russian link. Neither meets the counting rule.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s19",
+        "s16",
+        "s25"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Orpo asked for 'extreme caution' in the Gulf of Finland (translated). TASS, citing a Turkish union, says drones hit three Turkish ships bound for Russia in the Black Sea in a week. That claim is outside European waters and unverified.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s15",
+        "s7"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Putin says Sarmat is on combat duty. It is a strategic ICBM with no stated link to Belarus or Kaliningrad, so ind-nuclear-posture does not change.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Transnistria held a leadership vote that Chișinău calls illegitimate. Bulgaria's reservations have slowed the EU's 22nd sanctions package, which awaits formal approval by foreign ministers.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s17",
+        "s18",
+        "s23"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Sikorski renewed Poland's call for allied intercepts over Ukraine. Finland's Orpo was noncommittal, and Rutte still reports no consensus.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s8",
+        "s9",
+        "s15"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0113",
+      "date": "2026-12-13",
+      "target_name": "Voronezhsintezkauchuk chemical plant (Sibur)",
+      "target_type": "other",
+      "region": "Voronezh Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 200,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Eyewitness video shows a large fire at Sibur's synthetic-rubber plant in Voronezh on the evening of 13 December after a drone attack. ASTRA's footage analysis says the plant was damaged. Governor Gusev, per the Kyiv Independent, confirmed a workshop fire at an unnamed enterprise. We opened no Russian official text.",
+      "sources": [
+        {
+          "title": "Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/",
+          "published_at": "2026-12-14T04:48:00+08:00"
+        },
+        {
+          "title": "Дроны ударили по Воронежу — под атакой завод «Воронежсинтезкаучук» (Drones hit Voronezh; Voronezhsintezkauchuk plant attacked, translated)",
+          "outlet": "ASTRA (Telegram)",
+          "category": "ru_by_independent",
+          "url": "https://t.me/astrapress/133852",
+          "published_at": "2026-12-14T03:56:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-14",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion confirmed in the window, though search indexing of the past day was again thin. Airspace stays at one logged incident in 30 days against a baseline of 10.7 a month, an acknowledged undercount. The computed rung rests on the 20 November Kh-101 incursion into Poland and falls to 2 after 20 December unless a new rung-3 incident is logged. That would reflect the counting window, not lower risk.\n\nThe main signal is the interception debate. Sikorski appealed for allied solidarity 'before someone dies' and called intercepting Russian missiles over Ukraine self-defence. Finland's Orpo called it a major change of principle and said 'we have no such proposal' (translated). With Rutte reporting no consensus and Peskov promising a response in kind, we keep F-2026-040 at 15%. Orpo also asked for 'extreme caution' in the Gulf of Finland (translated). That signals Helsinki's discomfort with Ukrainian strikes on Russian vessels near its coast, and with no strike found since 22 November we lower F-2026-036 to 35%.\n\nPutin says Sarmat is on combat duty. It is a strategic ICBM aimed mainly at the United States, not a Belarus or Kaliningrad deployment, so ind-nuclear-posture holds and the nuclear pathway stays remote (3%).\n\nTransnistria voted for a new leader on 13 December. Chișinău rejects the vote, and about 1,500 Russian troops remain there. We log nothing, but a new leader in Tiraspol could test Moldova's gradual reintegration line.\n\nOutside our scope, the Barič toll rose to 14. Sabotage is not ruled out, but no official names Russia. Germany is investigating rail tampering near the Dutch border without alleging a Russian link. Both fit the pattern A4 describes, but neither meets a counting rule. Strikes continue on both sides, including a reported hit on a Voronezh chemical plant, ahead of the holiday truce windows.",
+    "change_my_mind": "A government-confirmed Russian incursion into Poland, Romania or Moldova; an official Serbian or allied finding of Russian-directed sabotage at Barič; verified combat units moving into Kaliningrad; or an ally adopting rules to intercept over Ukraine.",
+    "competing_explanations": [
+      {
+        "subject": "Barič (Serbia) explosives plant blasts, 14 killed",
+        "hypotheses": [
+          {
+            "label": "Industrial accident",
+            "assessment": "Serbian plants have a long record of accidental blasts, and officials warn against speculation. No official evidence of an attack has been published.",
+            "estimate": {
+              "probability": 65,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Russian-directed sabotage",
+            "assessment": "The plant reportedly supplied explosives used by Ukraine, and Russia has targeted European arms makers. Only commentators and former officials have made the link so far.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Sabotage by another actor",
+            "assessment": "No actor other than Russia has been publicly suggested.",
+            "estimate": {
+              "probability": 5,
+              "term": "remote",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-036",
+      "probability": 35,
+      "note": "We found no strike on a vessel in the Gulf of Finland since 22 November. Orpo urged 'extreme caution' there, and eight days remain."
+    },
+    {
+      "id": "F-2026-040",
+      "probability": 15,
+      "note": "Sikorski renewed the appeal, but Orpo says Finland has no such proposal and Rutte reports no consensus. Unchanged."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct link is interceptor demand. Sikorski's push for allies to shoot down Russian missiles and drones over Ukraine would, if adopted, draw on the same Patriot and NASAMS interceptor stocks Taiwan has on order and lengthen delivery queues. No ally has agreed, so the effect today is small. Second, Russia's raids now rely heavily on jet-powered drones: 98 of 105 overnight. That reinforces a lesson for Taiwan: cheap fast drones strain point air defence and favour layered, low-cost counter-drone systems. Sarmat entering service is a strategic signal aimed mainly at Washington and has no direct bearing on the Taiwan Strait.",
+  "next_72h": [
+    {
+      "date": "2026-12-15",
+      "event": "F-2026-025 and F-2026-028 close: Romanian attribution of the Larissa 1 drone, and ship hits inside Romanian waters.",
+      "why": "Tests our read of Russian strikes on Danube-bound shipping."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "EU foreign ministers expected to formally adopt the 22nd sanctions package, including shadow-fleet listings.",
+      "why": "Bulgaria's reservations test sanctions unity; more shadow-fleet listings raise Baltic boarding risk."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Large Russia–Ukraine prisoner exchange agreed in the Putin–Trump call is due around 15–16 December.",
+      "why": "Delivery would signal the holiday truces may partly hold."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "F-2026-031 window on Moldovan drone-entry days closes.",
+      "why": "Confirms Moldovan incursion tempo, which our logged count undercounts."
+    }
+  ],
+  "weekly_outlook": {
+    "medium_term": {
+      "question": "Will a Russian drone, missile or debris kill anyone on the land territory of a NATO or EU member state between 2 November 2026 and 2 November 2027?",
+      "estimate": {
+        "probability": 40,
+        "term": "realistic_possibility",
+        "confidence": "low"
+      },
+      "text": "We hold the estimate at a realistic possibility (40%). The observable drivers have not changed this week. Russia fires about 1,740 strike drones and more than 80 missiles a week at Ukraine, with routes running close to Poland, Romania and Moldova. Kh-101s fell in eastern Poland on 20 November, one several hundred metres from buildings, and drone wreckage keeps landing near Moldovan villages. Against that, only one person has been killed on NATO soil since 2022, at Przewodów, by a Ukrainian interceptor. Poland's planned eastern no-fly zone may cut exposure in 2027. Allied intercepts over Ukraine would cut it further but lack consensus. What would raise the estimate: winter mass raids routed over Volhynia. What would lower it: a durable general ceasefire."
+    },
+    "long_term": {
+      "question": "Will Russia carry out a deliberate, attributable armed attack on the territory of a NATO member by 2 November 2030?",
+      "estimate": {
+        "probability": 20,
+        "term": "highly_unlikely",
+        "confidence": "low"
+      },
+      "text": "We hold the estimate at highly unlikely (20%). European services have publicly warned that Russia could be ready to test NATO within a few years of the war ending. Russia is building forces in the Leningrad Military District, and Putin pledged on 10 December to strengthen Kaliningrad. HUR claims a 40,000-plus army is planned there, which is unverified. Sarmat's entry into service is part of a strategic modernisation that underwrites coercion. Against that, European defence spending and production are rising, and Russia's main force remains tied down in Ukraine. US posture is the key amplifier: the June 2026 force review and threats to move troops add uncertainty, but A2 holds. A ceasefire followed by rapid reconstitution near the Baltics (A5), or a visible US drawdown, would raise the estimate."
+    },
+    "assumptions_check": [
+      {
+        "id": "A1",
+        "status": "holds",
+        "note": "No deliberate, attributable Russian attack on NATO territory this week; Kaliningrad threats remain rhetorical.",
+        "text": "Russia avoids deliberate, attributable armed attacks on NATO territory while its main force is committed in Ukraine."
+      },
+      {
+        "id": "A2",
+        "status": "holds",
+        "note": "Shutdown-linked threats to move troops from Europe were conditional; no Article 5 retreat announced.",
+        "text": "The United States remains committed to defending NATO allies under Article 5."
+      },
+      {
+        "id": "A3",
+        "status": "holds",
+        "note": "No new incursion confirmed this week; the November Kh-101 and drone cases fit spillover from strikes on Ukraine.",
+        "text": "Most airspace incidents are spillover from strikes on Ukraine or deliberate probes below the threshold of attack, not preparation for an invasion."
+      },
+      {
+        "id": "A4",
+        "status": "holds",
+        "note": "Proxy Break detentions, the second Threod attack and the Bars factory surveillance show the covert campaign continuing alongside truce diplomacy.",
+        "text": "Russia's covert campaign in Europe (sabotage, cables, jamming) continues regardless of battlefield or diplomatic developments."
+      },
+      {
+        "id": "A5",
+        "status": "holds",
+        "note": "Holiday truces are too short to free Russian forces; the Kaliningrad build-up pledge fits the medium-term reconstitution risk.",
+        "text": "A ceasefire in Ukraine would lower near-term incident risk but raise medium-term risk as Russian forces reconstitute near NATO borders."
+      }
+    ],
+    "calibration_note": "One forecast resolved this week (F-2026-020, yes, on Poland's Proxy Break detention), above its base rate. Several past-due questions (F-2026-002, F-2026-017, F-2026-022) still await the official texts we need to resolve them; F-2026-002 and F-2026-022 look set to resolve no. The backlog delays scoring, and we will clear it once the ministry summaries are opened."
+  },
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 105,
+      "unit": "count",
+      "period": "night of 12–13 Dec",
+      "source_ids": [
+        "s14"
+      ],
+      "note": "98 jet-powered, per Ukraine's Air Force."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 80,
+      "unit": "count",
+      "period": "night of 12–13 Dec",
+      "source_ids": [
+        "s14"
+      ],
+      "note": "18 struck targets."
+    },
+    {
+      "id": "ru_missiles_launched",
+      "value": null,
+      "unit": "count",
+      "period": "night of 12–13 Dec",
+      "source_ids": [],
+      "note": "No missiles reported in the source we opened."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 1,
+      "unit": "count",
+      "period": "13 Dec",
+      "source_ids": [
+        "s10"
+      ],
+      "note": "Voronezhsintezkauchuk plant."
+    },
+    {
+      "id": "ua_max_strike_depth_km",
+      "value": 200,
+      "unit": "km",
+      "period": "13 Dec",
+      "source_ids": [
+        "s10"
+      ],
+      "note": "Voronezh, about 200 km from Ukrainian-held territory."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Дрони, ракети, пальне: за тиждень Сили оборони вдарили по трьох опорах російської війни (Drones, missiles, fuel: this week the Defence Forces hit three pillars of Russia's war, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43170",
+      "language": "uk",
+      "published_at": "2026-12-14T00:01:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Оперативна інформація станом на 22:00 13.12.2026 (Operational update as of 22:00 on 13 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43171",
+      "language": "uk",
+      "published_at": "2026-12-14T04:02:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "За цей тиждень Росія випустила по Україні близько 1740 ударних дронів (This week Russia launched about 1,740 strike drones at Ukraine, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22209",
+      "language": "uk",
+      "published_at": "2026-12-13T17:33:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Дежурными силами ПВО перехвачены и уничтожены 17 украинских БПЛА (Air defences intercepted and destroyed 17 Ukrainian drones, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69868",
+      "language": "ru",
+      "published_at": "2026-12-14T01:11:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Министр иностранных дел России Сергей Лавров прибыл в Майами (Foreign Minister Sergey Lavrov arrives in Miami, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98126",
+      "language": "ru",
+      "published_at": "2026-12-14T04:17:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Силы ПВО Минобороны уничтожили 13 БПЛА, которые летели на Москву (Air defences destroyed 13 drones flying toward Moscow, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/410691",
+      "language": "ru",
+      "published_at": "2026-12-14T03:56:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "В Черном море БПЛА за неделю атаковали три следовавших в РФ турецких судна (Drones attacked three Russia-bound Turkish ships in the Black Sea in a week, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/410689",
+      "language": "ru",
+      "published_at": "2026-12-14T03:39:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "'Before someone dies' — Poland presses NATO to intercept Russian missiles, drones over Ukraine",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
+      "language": "en",
+      "published_at": "2026-12-13T19:52:00+08:00",
+      "accessed_at": "2026-12-14T05:50:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Polish foreign minister calls for support for shooting down missiles over Ukraine \"before anyone is killed\"",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067534/",
+      "language": "en",
+      "published_at": "2026-12-13T17:49:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/",
+      "language": "en",
+      "published_at": "2026-12-14T04:48:00+08:00",
+      "accessed_at": "2026-12-14T05:50:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Дроны ударили по Воронежу — под атакой завод «Воронежсинтезкаучук», — OSINT-анализ ASTRA (Drones hit Voronezh; Voronezhsintezkauchuk plant attacked, ASTRA OSINT analysis, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/133852",
+      "language": "ru",
+      "published_at": "2026-12-14T03:56:00+08:00",
+      "accessed_at": "2026-12-14T06:05:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
+      "language": "en",
+      "published_at": "2026-12-13T17:19:00+08:00",
+      "accessed_at": "2026-12-14T05:50:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/",
+      "language": "en",
+      "published_at": "2026-12-14T00:37:00+08:00",
+      "accessed_at": "2026-12-14T05:55:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Russian attacks kill 2, injure 23 across Ukraine over past day as Moscow launches 105 drones overnight",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/",
+      "language": "en",
+      "published_at": "2026-12-13T16:08:00+08:00",
+      "accessed_at": "2026-12-14T05:55:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Orpo haastattelutunnilla: ”Toivomme äärimmäistä varovaisuutta Suomenlahdella” (Orpo on the interview hour: 'We hope for extreme caution in the Gulf of Finland', translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20262144?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-13T19:39:00+08:00",
+      "accessed_at": "2026-12-14T05:50:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Saksan poliisi tutkii sabotaasiepäilyä uudella Hollannin ja Saksan välisellä junayhteydellä (German police investigate suspected sabotage on the new Dutch–German rail link, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20262151?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-13T20:18:00+08:00",
+      "accessed_at": "2026-12-14T05:50:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Alegeri în Transnistria: Cine este favorit să preia conducerea regiunii separatiste proruse (Elections in Transnistria: who is the favourite to lead the pro-Russian separatist region, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/alegeri-in-transnistria-cine-este-favorit-sa-preia-conducerea-regiunii-separatiste-proruse-4077333",
+      "language": "ro",
+      "published_at": "2026-12-13T19:25:00+08:00",
+      "accessed_at": "2026-12-14T05:55:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Transnistria approaches first presidential succession in a decade",
+      "outlet": "Jamestown Foundation",
+      "category": "think_tank",
+      "url": "https://jamestown.org/transnistria-approaches-first-presidential-succession-in-a-decade/",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-14T06:05:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-14T04:59:00+08:00",
+      "accessed_at": "2026-12-14T05:50:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Burnham says he will try to confront Putin over video call at G20",
+      "outlet": "Politico Europe",
+      "category": "intl_press",
+      "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "language": "en",
+      "published_at": "2026-12-14T04:01:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "\"Drone wreckage\" with Cyrillic marking found on Greek beach",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067564/",
+      "language": "en",
+      "published_at": "2026-12-13T23:18:00+08:00",
+      "accessed_at": "2026-12-14T05:55:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Cyberattack hits Ukrainian defence company's factory in Germany during first week of operation",
+      "outlet": "Ukrinform",
+      "category": "ua_independent",
+      "url": "https://www.ukrinform.net/rubric-ato/4194863-cyberattack-hits-ukrainian-defence-companys-factory-in-germany-during-first-week-of-operation.html",
+      "language": "en",
+      "published_at": "2026-12-14T02:33:00+08:00",
+      "accessed_at": "2026-12-14T06:08:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/bulgaria-holding-eus-22nd-russia-sanctions-package-hostage-in-bid-to-extract-concessions/",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-14T06:05:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Seventeen Ukrainian drones taken down over Russian regions during day",
+      "outlet": "TASS",
+      "category": "ru_state_media",
+      "url": "https://tass.com/defense/2234309",
+      "language": "en",
+      "published_at": "2026-12-14T02:11:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "Radu Miruță avertizează asupra riscurilor la fabricile de armament din România (Radu Miruță warns of risks at Romania's arms plants, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/radu-miruta-dupa-tragedia-din-serbia-exista-riscul-de-explozii-similare-si-in-romania-ce-spune-despre-paza-fabricilor-de-armament-4077479",
+      "language": "ro",
+      "published_at": "2026-12-14T05:24:00+08:00",
+      "accessed_at": "2026-12-14T06:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-14T05:43:30+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 10.7
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1899,
+    "source_count": 25,
+    "source_category_count": 8
+  }
+}

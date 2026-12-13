@@ -3942,6 +3942,43 @@
       "seed": false,
       "added": "2026-12-13",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0113",
+      "date": "2026-12-13",
+      "target_name": "Voronezhsintezkauchuk chemical plant (Sibur)",
+      "target_type": "other",
+      "region": "Voronezh Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 200,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Eyewitness video shows a large fire at Sibur's synthetic-rubber plant in Voronezh on the evening of 13 December after a drone attack. ASTRA's footage analysis says the plant was damaged. Governor Gusev, per the Kyiv Independent, confirmed a workshop fire at an unnamed enterprise. We opened no Russian official text.",
+      "sources": [
+        {
+          "title": "Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/",
+          "published_at": "2026-12-14T04:48:00+08:00"
+        },
+        {
+          "title": "Дроны ударили по Воронежу — под атакой завод «Воронежсинтезкаучук» (Drones hit Voronezh; Voronezhsintezkauchuk plant attacked, translated)",
+          "outlet": "ASTRA (Telegram)",
+          "category": "ru_by_independent",
+          "url": "https://t.me/astrapress/133852",
+          "published_at": "2026-12-14T03:56:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-14",
+      "updated": null
     }
   ]
 }

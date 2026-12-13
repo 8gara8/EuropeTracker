@@ -1141,6 +1141,11 @@
           "date": "2026-11-29",
           "probability": 60,
           "note": "Ukraine's ambassador to Finland told Yle he expects more strikes on Russian vessels in the Baltic, despite allied calls for restraint."
+        },
+        {
+          "date": "2026-12-14",
+          "probability": 35,
+          "note": "We found no strike on a vessel in the Gulf of Finland since 22 November. Orpo urged 'extreme caution' there, and eight days remain."
         }
       ],
       "status": "open",
@@ -1249,6 +1254,11 @@
           "date": "2026-12-08",
           "probability": 15,
           "note": "Poland's National Security Bureau head says intercepts over Ukraine are 'a decision for the alliance, not Poland'. NATO still lacks consensus."
+        },
+        {
+          "date": "2026-12-14",
+          "probability": 15,
+          "note": "Sikorski renewed the appeal, but Orpo says Finland has no such proposal and Rutte reports no consensus. Unchanged."
         }
       ],
       "status": "open",
