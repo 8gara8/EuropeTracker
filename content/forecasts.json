@@ -802,6 +802,11 @@
           "date": "2026-11-19",
           "probability": 35,
           "note": "Bloomberg reports a Russian demand for a NATO rollback to its 1997 footprint. That raises the chance an allied government confirms a Baltic-bases demand on the record."
+        },
+        {
+          "date": "2026-12-15",
+          "probability": 35,
+          "note": "Kagan in The Atlantic reports a Russian document demanding Finland leave NATO, but no allied government has confirmed it on the record. Unchanged."
         }
       ],
       "status": "open",
@@ -822,7 +827,13 @@
       "base_rate": 60,
       "base_rate_note": "Romania attributed the October Khoryv strike to Russia and usually identifies Russian drone debris within days. Lowered slightly because a strike on a ship at sea may leave little debris to identify.",
       "opened": "2026-11-15",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-15",
+          "probability": 3,
+          "note": "Due today. Our searches found no Romanian official statement naming the Larissa 1 drone as Russian or Geran-type."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,
@@ -928,6 +939,11 @@
           "date": "2026-11-20",
           "probability": 75,
           "note": "Putin rejected a Black Sea truce and vowed a \"more painful\" response to the Kerch strikes; Odesa-bound shipping is the likeliest target."
+        },
+        {
+          "date": "2026-12-15",
+          "probability": 3,
+          "note": "Due today. Our searches found no ship hit inside Romanian waters since 16 November; the latest reported hits date from mid-November."
         }
       ],
       "status": "open",
@@ -1304,7 +1320,13 @@
       "base_rate": 75,
       "base_rate_note": "Russia kept fighting through past partial truces; Ukraine's General Staff counted 10,721 violations of the April Easter truce. Lowered slightly because Putin proposed these windows himself.",
       "opened": "2026-12-13",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-15",
+          "probability": 65,
+          "note": "Russia's Defence Ministry formally ordered all strikes halted for 31 December–2 January, which is more specific than past truces. Breakdown is still likely."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,

@@ -1,0 +1,798 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "window": {
+    "start": "2026-12-14T05:30:00+08:00",
+    "end": "2026-12-15T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-15T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Russia orders three holiday truce windows; UK blames FSB for June energy-sector cyberattack; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Searches in all seven frontline states found no new incursion, though search indexing of the past day was thin. Russia's Defence Ministry ordered a halt to all strikes across Ukraine in three windows, adding 24–26 December to the dates Trump announced. The UK government said Russia's FSB 'almost certainly' carried out a June cyberattack on its energy sector and sanctioned FSB Centre 16. Russia calls the charge groundless. Ukraine's General Staff counted 123 Russian strike drones overnight. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s3",
+    "s5",
+    "s10"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The rung rests on the 20 November Kh-101 incursion into Poland. No new incident was logged. Deaths on NATO soil remain the main route to rung 4. The holiday truce windows are too short to change 30-day odds, so we hold at unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One logged incident in 30 days against a 10.3 monthly baseline, an undercount. No serious case in 12 months. The truce windows pause strike routes near borders for about six days at most. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a 1.7 monthly baseline; one serious case in 12 months. Nothing new in scope today. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious cases in 12 months, mostly ships hit off Romania and Bulgaria; none logged in 30 days. The truce may briefly pause Black Sea strikes. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Baseline 0.3 a month, no serious case in 12 months. The UK's FSB attribution concerns a June attack with limited impact, so it confirms intent rather than raising odds. Unchanged.",
+        "source_ids": [
+          "s5"
+        ]
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No deliberate crossing of a NATO border since 2022. An unconfirmed report of Russian demands on Finland and Baltic bases is rhetoric, not a posture change. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "No raised readiness or radiological release in 12 months. No new IAEA plant-safety report found in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Baseline 0.3 a month, no serious case in 12 months. New EU listings over Russian information manipulation show detection, not a blocked decision. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: the Kaliningrad build-up and Moscow's Kaliningrad rhetoric name Lithuania directly.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because active strategic indicators on redeployment and pretext narratives name Latvia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1 because active strategic indicators name Estonia, including Moscow's November warning that Tallinn is 'on the verge of triggering open war'.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: the redeployment indicator names Finland, and Ukrainian strikes near the Gulf of Finland continue.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: Russian strike routes near the Danube and ships hit in Romanian waters in mid-November keep risk elevated.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: drone entries on 9 December remain unlogged pending a primary text, and drone tracks near Moldova continue.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "GB",
+        "score": 2,
+        "previous_score": null,
+        "reason": "The UK government attributes a June cyberattack on its energy sector to Russia's FSB; impact was limited.",
+        "source_ids": [
+          "s5",
+          "s6"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Russia's Defence Ministry orders halts to all strikes on Ukraine in three holiday windows",
+      "summary": "Russia's Defence Ministry said Putin ordered a halt to artillery, missile, air, long-range and drone strikes across Ukraine from 24 to 26 December, 31 December to 2 January, and 6 to 8 January. It added the December window that Trump's announcement omitted. Zelensky said Ukraine wants to avoid 'returning to war after this ceasefire'.",
+      "category": "diplomacy",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry presents the truces as the Supreme Commander's decision and warns its forces will deliver an 'adequate response' to any Ukrainian violation (translated).",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s2"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "UK says Russia's FSB 'almost certainly' attacked its energy sector in June and sanctions FSB Centre 16",
+      "summary": "The UK government attributed a June cyberattack on the British energy sector to Russia's FSB and sanctioned FSB Centre 16, the unit it also blames for the December 2025 attack on Poland's grid. CNBC reports the impact was limited and that officials did not name the target or date.",
+      "category": "cyber_ew",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's embassy in London, relayed by the Foreign Ministry, calls the charges groundless and unproven, and says UK energy suffers more from London's pursuit of tankers than from 'Russian hackers' (translated).",
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "EU lists eight people and three entities over Russian information manipulation",
+      "summary": "The EU Council imposed restrictive measures on eight individuals and three entities it holds responsible for Russian hybrid activities, including foreign information manipulation and interference. It also created a new sanctions regime for trafficking and smuggling that threaten EU security.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s7",
+        "s16"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Ukraine claims hits on Voronezh synthetic-rubber plant and Taganrog drone factory",
+      "summary": "Ukraine's General Staff claimed the Voronezhsintezkauchuk plant, which it calls a source of Iskander raw materials, and said a large fire broke out. Ukraine also claims a renewed attack on Atlant-Aero in Taganrog overnight into 14 December. Rostov's governor reported fires at a grain depot, warehouses and an equipment plant.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0113",
+        "STR-2026-0114"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Rostov Governor Slyusar says air defences downed more than 20 drones and attributes the Taganrog fires to falling 'debris'.",
+      "source_ids": [
+        "s9",
+        "s8",
+        "s4"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Report says Russia handed US a document demanding Finland leave NATO; no government confirms",
+      "summary": "Yle reports Robert Kagan's claim in The Atlantic that Russia gave US negotiators an unofficial document. It reportedly demanded that Finland leave NATO, that allied troops leave Poland and the Baltic states, and that Moldova be divided. Kagan does not say he saw it, and no official confirmed it.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia denied a similar Bild report in November; we found no Russian comment on the new report.",
+      "source_ids": [
+        "s11"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims hits on the Voronezh synthetic-rubber plant and, again, Taganrog. Rostov's governor reported fires from 'debris'. Russia's Defence Ministry claimed 248 Ukrainian drones downed overnight across many regions. Both claims stay at verification 1.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s9",
+        "s8",
+        "s14"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Ukraine's General Staff says Russia launched 123 strike and decoy drones overnight into 14 December, 99 of them jet-powered, and 93 were downed or suppressed. We found no strike reported close to the Polish, Romanian or Moldovan borders.",
+      "development_ids": [],
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Russia formalised three truce windows covering all strikes. At the G20 in Miami, Putin spoke by video and Lavrov attended. Zelensky thanked leaders who 'pushed back on Putin'. EU leaders meet on Ukraine on 16 December.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s3",
+        "s13",
+        "s12"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "material",
+      "text": "The UK attributed a June energy-sector cyberattack to the FSB and sanctioned FSB Centre 16. It is the first public UK attribution of a state attack on its energy sector. We do not log it, because neither the date nor the target is public.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "An unverified report says Russia demanded Finland's exit from NATO and allied withdrawal from Poland and the Baltic states. No government has confirmed it. If confirmed, it would add to ind-pretext.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "The EU listed eight individuals and three entities over Russian information manipulation and interference. Listings expose networks but do not change pathway odds.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s7"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Costa's invitation puts Ukraine on the 16 December European Council agenda. ICDS director Kristi Raik told ERR that Trump has adopted Russia's interpretation of the war and will seek a deal before the new Congress, which keeps A2 under watch.",
+      "development_ids": [],
+      "source_ids": [
+        "s12",
+        "s15"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0114",
+      "date": "2026-12-13",
+      "target_name": "Atlant-Aero drone plant and industrial sites, Taganrog",
+      "target_type": "defence_industry",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims an overnight attack on Atlant-Aero, which makes Molniya drones, five days after the deadly 9 December strike. Meduza cites Governor Slyusar: fires at a grain depot, warehouses and an equipment plant after drone 'debris' fell. We opened no Russian official text.",
+      "sources": [
+        {
+          "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+          "published_at": "2026-12-15T02:54:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones strike Russia's Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh",
+          "published_at": "2026-12-14T16:15:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-15",
+      "updated": null
+    }
+  ],
+  "strike_updates": [
+    {
+      "id": "STR-2026-0113",
+      "changes": {
+        "verification": null,
+        "damage": null,
+        "effect": null,
+        "summary": "Ukraine's General Staff says forces, working with the 'Chernaya Iskra' movement, hit Voronezhsintezkauchuk, one of Russia's largest synthetic-rubber plants, which it calls a source of Iskander raw materials. A large fire followed. Governor Gusev, per Meduza, confirmed a workshop fire at an unnamed plant.",
+        "weapon_detail": null,
+        "western_weapon": null
+      },
+      "add_sources": [
+        {
+          "title": "Уражено один із найбільших заводів синтетичного каучуку в рф, сировини для «Іскандерів» (One of Russia's largest synthetic-rubber plants, a source of raw materials for Iskanders, hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43177",
+          "published_at": "2026-12-14T21:01:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones strike Russia's Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh",
+          "published_at": "2026-12-14T16:15:00+08:00"
+        }
+      ],
+      "reason": "Ukraine's General Staff now formally claims the strike. Verification stays at 1 because we opened no Russian official or state source naming the plant."
+    }
+  ],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion in the window, though search indexing of the past day was again thin. Airspace stays at one logged incident in 30 days against a baseline of 10.3 a month, an acknowledged undercount. The computed rung rests on the 20 November Kh-101 incursion into Poland and falls to 2 after 20 December unless a new rung-3 incident is logged. That would reflect the counting window, not lower risk.\n\nThe main signal is the truce. Russia's Defence Ministry ordered a halt to artillery, missile, air and drone strikes across Ukraine for 24–26 December, 31 December–2 January and 6–8 January. It warned of an 'adequate response' to violations (translated). That settles the mismatch we flagged on 12 December, since Moscow now includes the December window Zelensky listed. A formal order covering long-range strikes is more specific than past Russian truces, so we lower F-2026-042 to 65%. Ukraine's General Staff counted 10,721 violations of the April Easter truce, however, so a breakdown stays likely. If long-range strikes do pause, stray drones near Poland, Romania and Moldova stop for about six days in total. That is too short to move the 30-day airspace odds. Short truces free no Russian forces, so A5 holds.\n\nThe UK attribution bears on the cyber pathway. London says the FSB 'almost certainly' attacked its energy sector in June, and it sanctioned FSB Centre 16, the unit the UK and EU blamed for the December 2025 attempt on Poland's grid. CNBC reports the impact was limited. We do not log it, because the date and target are not public. It is consistent with A4. Cyber serious odds stay highly unlikely (10%).\n\nYle relays Robert Kagan's claim in The Atlantic that Russia gave US negotiators a document demanding that Finland leave NATO, that allied troops leave Poland and the Baltic states, and that Moldova be divided. No government has confirmed it, so F-2026-024 stays at 35%.",
+    "change_my_mind": "A confirmed Russian drone or missile entering Poland, Romania or Moldova; an allied government confirming the reported demands on Finland and the Baltic states; or Russian long-range strikes continuing through the 24–26 December window.",
+    "competing_explanations": [
+      {
+        "subject": "Russia's three holiday truce windows",
+        "hypotheses": [
+          {
+            "label": "Long-range strikes largely pause in the windows",
+            "assessment": "Moscow proposed the windows itself and issued a specific military order. It wants credit with Trump before talks on a wider settlement. Front-line fire may continue at a lower level.",
+            "estimate": {
+              "probability": 35,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Strikes continue, with each side blaming the other",
+            "assessment": "Past Easter and energy truces did not hold, and the order already pre-justifies an 'adequate response' to claimed Ukrainian violations. Ukraine's deep strikes give Moscow a ready pretext.",
+            "estimate": {
+              "probability": 65,
+              "term": "likely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-042",
+      "probability": 65,
+      "note": "Russia's Defence Ministry formally ordered all strikes halted for 31 December–2 January, which is more specific than past truces. Breakdown is still likely."
+    },
+    {
+      "id": "F-2026-025",
+      "probability": 3,
+      "note": "Due today. Our searches found no Romanian official statement naming the Larissa 1 drone as Russian or Geran-type."
+    },
+    {
+      "id": "F-2026-028",
+      "probability": 3,
+      "note": "Due today. Our searches found no ship hit inside Romanian waters since 16 November; the latest reported hits date from mid-November."
+    },
+    {
+      "id": "F-2026-024",
+      "probability": 35,
+      "note": "Kagan in The Atlantic reports a Russian document demanding Finland leave NATO, but no allied government has confirmed it on the record. Unchanged."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A4",
+      "text": null,
+      "reason": "The UK attributes a June energy-sector cyberattack to the FSB unit blamed for the 2025 Polish grid attack, showing the covert campaign continues alongside truce diplomacy."
+    }
+  ],
+  "taiwan": "The most direct lesson is grid resilience. The UK says the FSB attacked its energy sector in June. The unit it blames, Centre 16, is also accused of the 2025 attempt on Poland's grid. Russia's state cyber units are probing NATO energy networks in peacetime, and Taiwan's grid, already a known target of Chinese intrusion, faces the same model of pre-positioning before a crisis. The holiday truces, if they hold, could briefly ease pressure on Ukraine's demand for interceptors such as Patriot and NASAMS. Six days will not change the US delivery backlog that also affects Taiwan's orders. Beijing will read Moscow's use of US-brokered truces, alongside continued attacks, as a sign that strikes and negotiation can run in parallel without losing Washington's engagement.",
+  "next_72h": [
+    {
+      "date": "2026-12-16",
+      "event": "European Council meets in Brussels with Ukraine on the agenda.",
+      "why": "Decisions on sanctions, frozen assets and support signal EU resolve ahead of the truce windows."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "F-2026-029 on ship strikes off Bulgaria resolves.",
+      "why": "It tests the Black Sea maritime base rate."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "F-2026-031 on Moldovan drone-entry days resolves.",
+      "why": "We still need Moldova's ministry text to resolve it."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 123,
+      "unit": "count",
+      "period": "night of 13–14 Dec",
+      "source_ids": [
+        "s10"
+      ],
+      "note": "99 jet-powered Shahed types, plus Gerbera and Parodiya decoys, per the General Staff."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 93,
+      "unit": "count",
+      "period": "night of 13–14 Dec",
+      "source_ids": [
+        "s10"
+      ],
+      "note": "Downed or suppressed as of 08:30 Kyiv time."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 2,
+      "unit": "count",
+      "period": "13–14 Dec",
+      "source_ids": [
+        "s9",
+        "s8"
+      ],
+      "note": "Voronezh plant (13 Dec evening) and Taganrog (overnight into 14 Dec)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "В соответствии с решением Верховного Главнокомандующего… вводится режим прекращения огня (By decision of the Supreme Commander, a ceasefire regime is introduced, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69881",
+      "language": "ru",
+      "published_at": "2026-12-14T21:00:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Russia's Defence Ministry confirms three ceasefires for Christmas and New Year",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067689/",
+      "language": "en",
+      "published_at": "2026-12-14T21:14:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
+      "language": "en",
+      "published_at": "2026-12-14T21:52:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+      "language": "en",
+      "published_at": "2026-12-15T02:54:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "UK says Russia 'almost certainly' behind energy cyberattack",
+      "outlet": "CNBC",
+      "category": "intl_press",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "language": "en",
+      "published_at": "2026-12-14",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Накануне саммита «Группы двадцати» Лондон отметился очередным недружественным шагом (On the eve of the G20 summit, London took another unfriendly step, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98194",
+      "language": "ru",
+      "published_at": "2026-12-15T04:40:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Russian hybrid threats: EU lists eight individuals and three entities over foreign information manipulation and interference (FIMI)",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+      "language": "en",
+      "published_at": "2026-12-14T18:39:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Ukrainian drones strike Russia's Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh",
+      "language": "en",
+      "published_at": "2026-12-14T16:15:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Уражено один із найбільших заводів синтетичного каучуку в рф, сировини для «Іскандерів» (One of Russia's largest synthetic-rubber plants, a source of raw materials for Iskanders, hit, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43177",
+      "language": "uk",
+      "published_at": "2026-12-14T21:01:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Збито/подавлено 93 БпЛА ворога (93 enemy drones downed or suppressed, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43175",
+      "language": "uk",
+      "published_at": "2026-12-14T15:41:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Atlantic: Venäjä luovutti yhdysvaltalaisille asiakirjan, jossa vaaditaan Suomen eroa Natosta (Atlantic: Russia handed the Americans a document demanding Finland leave NATO, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20262363?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-15T00:49:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
+      "language": "en",
+      "published_at": "2026-12-15T04:00:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "I want to thank all the leaders at the G20 who were honest, pushed back on Putin, and supported Ukraine",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22226",
+      "language": "en",
+      "published_at": "2026-12-15T05:04:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 248 украинских БПЛА (Air defences intercepted and destroyed 248 Ukrainian drones overnight, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69875",
+      "language": "ru",
+      "published_at": "2026-12-14T13:36:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Expert: Donald Trump will try to reach a deal on Ukraine before the new Congress",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610223757/expert-donald-trump-will-try-to-reach-a-deal-on-ukraine-before-the-new-congress",
+      "language": "en",
+      "published_at": "2026-12-14T16:01:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
+      "language": "en",
+      "published_at": "2026-12-14T18:24:00+08:00",
+      "accessed_at": "2026-12-15T06:05:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-15T05:42:21+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 10.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1734,
+    "source_count": 16,
+    "source_category_count": 7
+  }
+}

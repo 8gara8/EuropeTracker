@@ -3959,7 +3959,7 @@
       "verification": 1,
       "damage": null,
       "effect": null,
-      "summary": "Eyewitness video shows a large fire at Sibur's synthetic-rubber plant in Voronezh on the evening of 13 December after a drone attack. ASTRA's footage analysis says the plant was damaged. Governor Gusev, per the Kyiv Independent, confirmed a workshop fire at an unnamed enterprise. We opened no Russian official text.",
+      "summary": "Ukraine's General Staff says forces, working with the 'Chernaya Iskra' movement, hit Voronezhsintezkauchuk, one of Russia's largest synthetic-rubber plants, which it calls a source of Iskander raw materials. A large fire followed. Governor Gusev, per Meduza, confirmed a workshop fire at an unnamed plant.",
       "sources": [
         {
           "title": "Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports",
@@ -3974,10 +3974,61 @@
           "category": "ru_by_independent",
           "url": "https://t.me/astrapress/133852",
           "published_at": "2026-12-14T03:56:00+08:00"
+        },
+        {
+          "title": "Уражено один із найбільших заводів синтетичного каучуку в рф, сировини для «Іскандерів» (One of Russia's largest synthetic-rubber plants, a source of raw materials for Iskanders, hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43177",
+          "published_at": "2026-12-14T21:01:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones strike Russia's Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh",
+          "published_at": "2026-12-14T16:15:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-14",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "STR-2026-0114",
+      "date": "2026-12-13",
+      "target_name": "Atlant-Aero drone plant and industrial sites, Taganrog",
+      "target_type": "defence_industry",
+      "region": "Rostov Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims an overnight attack on Atlant-Aero, which makes Molniya drones, five days after the deadly 9 December strike. Meduza cites Governor Slyusar: fires at a grain depot, warehouses and an equipment plant after drone 'debris' fell. We opened no Russian official text.",
+      "sources": [
+        {
+          "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+          "published_at": "2026-12-15T02:54:00+08:00"
+        },
+        {
+          "title": "Ukrainian drones strike Russia's Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh",
+          "published_at": "2026-12-14T16:15:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-15",
       "updated": null
     }
   ]
