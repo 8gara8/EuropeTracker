@@ -971,12 +971,18 @@
           "note": "Gas Husky sank about 80 km off Biala on 17 November after four hits reported by the Varna governor, apparently in Bulgaria's EEZ. We resolve at the due date."
         }
       ],
-      "status": "open",
-      "resolved_on": null,
-      "resolution_note": null,
-      "resolution_source": null,
-      "brier": null,
-      "brier_base": null
+      "status": "resolved_yes",
+      "resolved_on": "2026-12-16",
+      "resolution_note": "Reuters, via The Star, reports Bulgaria's Defence Ministry placed Gas Husky's 17 November sinking in Bulgaria's EEZ, and Varna's governor said the ship was hit by projectiles. That meets the criteria.",
+      "resolution_source": {
+        "title": "LPG tanker that sank off Bulgaria on Tuesday was hit by projectiles, official says",
+        "outlet": "The Star (Reuters)",
+        "category": "intl_press",
+        "url": "https://www.thestar.com.my/news/world/2026/11/18/lpg-tanker-that-sank-off-bulgaria-on-tuesday-was-hit-by-projectiles-official-says",
+        "published_at": "2026-11-18"
+      },
+      "brier": 0.0025,
+      "brier_base": 0.04
     },
     {
       "id": "F-2026-030",
@@ -1039,6 +1045,11 @@
           "date": "2026-11-29",
           "probability": 98,
           "note": "Another ministry-reported drone entry on 28 November, per NewsMaker, adds a further qualifying day."
+        },
+        {
+          "date": "2026-12-16",
+          "probability": 98,
+          "note": "NewsMaker cites Moldova's ministry on a 15 December drone entry over Transnistria, another qualifying day. We resolve once we open the ministry's own text."
         }
       ],
       "status": "open",
@@ -1327,6 +1338,25 @@
           "note": "Russia's Defence Ministry formally ordered all strikes halted for 31 December–2 January, which is more specific than past truces. Breakdown is still likely."
         }
       ],
+      "status": "open",
+      "resolved_on": null,
+      "resolution_note": null,
+      "resolution_source": null,
+      "brier": null,
+      "brier_base": null
+    },
+    {
+      "id": "F-2026-043",
+      "question": "Will Romania's Ministry of National Defence report a drone entering Romanian airspace on a date between 16 December 2026 and 15 January 2027?",
+      "resolution_criteria": "Yes if Romania's Ministry of National Defence states that a drone entered Romanian national airspace on a date between 16 December 2026 and 15 January 2027.",
+      "resolves_by": "2027-01-16",
+      "horizon": "30d",
+      "pathway": "airspace",
+      "probability": 60,
+      "base_rate": 80,
+      "base_rate_note": "Romania reported 24 drone incursions in the first eight months of 2026, about three a month. Lowered because none is logged in the past 30 days and the holiday truce windows may pause long-range strikes.",
+      "opened": "2026-12-16",
+      "updates": [],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,

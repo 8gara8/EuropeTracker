@@ -1,0 +1,837 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "window": {
+    "start": "2026-12-15T05:30:00+08:00",
+    "end": "2026-12-16T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-16T06:15:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Ballistic strike kills seven in Kyiv during 500-for-500 swap; drone crosses Moldova; Vilnius doubts Kaliningrad build-up; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Moldova's Defence Ministry, as reported by NewsMaker, said a drone entering from Odesa region flew over Transnistria for 12 minutes on 15 December. We hold it unlogged until we open the ministry's own text. A Russian ballistic missile strike on Kyiv killed at least seven people while Russia and Ukraine swapped 500 prisoners each. Lithuania's military said there is no 40,000-strong Russian build-up in Kaliningrad. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s3",
+    "s6",
+    "s9",
+    "s10"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "No new incident logged; the rung rests on the 20 November Kh-101 incursion into Poland and falls to 2 after 20 December unless a new rung-3 incident is logged. Odds of a deadly or deliberate incident stay unlikely (35%), driven by stray drones near Moldova, Romania and Poland."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One logged incident in 30 days against a baseline of 10.3 a month, an undercount; zero serious in 12 months. A reported drone crossing over Transnistria fits the pattern but changes nothing. Unchanged.",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a baseline of 1.7 a month; one serious in 12 months. The Serbian plant blast remains out of scope and unattributed. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 2 a month, but 10 serious in 12 months, mostly Black Sea ship strikes. Russia's claimed hit on a cargo ship in Odesa port keeps that campaign live. Unchanged.",
+        "source_ids": [
+          "s7"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 0.3 a month and none serious in 12 months. Reports of European covert cyber operations against Russia may invite retaliation, but nothing new hit Europe. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "One incident in 30 days, baseline near zero, no serious case since 2022. Lithuania's military says no large Kaliningrad build-up is under way, which supports remote odds. Unchanged.",
+        "source_ids": [
+          "s10"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a baseline of 0.7 a month; no raised readiness or release in 12 months. Nothing new in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 0.3 a month. Moldova's move against Transnistrian security personnel is a sovereignty step, not a Russian operation. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2 for the Kaliningrad build-up indicator. Lithuania's military now says no 40,000-strong deployment is under way, but Putin's stated intent stands. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because two active strategic indicators name Latvia: Kaliningrad and western redeployment, and Russian pretext narratives about the Baltics. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1 because active strategic indicators name Estonia, including Russia's November warning of 'open war' over Tallinn's actions. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1 for the active redeployment indicator naming Finland and the reported Russian demand that Finland leave NATO. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: Russian strike routes and shipping attacks near the Danube and Romanian waters continue. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: drones keep crossing Moldova, including a reported 12-minute flight over Transnistria on 15 December. That crossing is not yet logged. Unchanged.",
+        "source_ids": [
+          "s9"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Russian ballistic missile strike on Kyiv kills at least seven during prisoner exchange",
+      "summary": "The Kyiv Independent reports that ballistic missiles hit central Kyiv at about 21:21 local time on 15 December, killing at least seven people and injuring 12, including four children, and damaging a heating pipeline. Zelensky said the Russians 'are trying to do everything they can to ensure that peace does not come any closer' as US envoys headed to the border.",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry said in its daily summary that it struck transport and energy infrastructure 'used in the interests' of Ukraine's armed forces (translated). It did not mention casualties in Kyiv.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s12"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Russia and Ukraine swap 500 prisoners each in first stage of a large exchange",
+      "summary": "Russia's Defence Ministry said 500 Russian servicemen came home in exchange for 500 Ukrainian prisoners, crediting UAE and US mediation. HUR called it the first stage of the 78th exchange and tied it to agreements reached at the trilateral Abu Dhabi talks. The Kyiv Independent reports a second day is set for 16 December.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry framed the return as humanitarian mediation by the UAE and the United States, and said the returnees were taken first to Belarus (translated).",
+      "source_ids": [
+        "s6",
+        "s8",
+        "s1"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Moldova reports drone flying 12 minutes over Transnistria during Russian attacks",
+      "summary": "NewsMaker, citing Moldova's Defence Ministry, reports that a drone entered from Stanislavka in Ukraine's Odesa region at 18:16 on 15 December, flew toward Rîbnița and Tarasova, and left near Frunzovca at 18:28. The ministry gave no type or origin. We hold it unlogged until we open the ministry's own statement.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s9"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Lithuania's military and Nausėda dispute claims of a 40,000-strong Kaliningrad build-up",
+      "summary": "LRT reports that Lithuania's armed forces see 'a normal Russian military presence' in Kaliningrad and judge a 40,000-strong deployment unlikely soon, though they do not rule out a longer-term rebuild. Digi24, citing dpa, reports President Nausėda called Ukraine's warnings 'quite strong and even exaggerated' (translated).",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0120"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 2,
+      "russian_framing": "Putin has said Moscow will strengthen its Kaliningrad presence to deter what he calls 'annexation plans', as reported by Digi24 (translated).",
+      "source_ids": [
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Ukraine claims hits on Tambov oil pumping station and a Crimean radar",
+      "summary": "Ukraine's General Staff claims that on 14 December its forces hit the Nikolskoye linear production-dispatch station on Russia's trunk oil pipeline network in Tambov region, causing a fire, and a P-18 early-warning radar near Mysove in occupied Crimea. We opened no Russian official source naming either site.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0115",
+        "STR-2026-0116"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry said air defences destroyed nine Ukrainian drones over Belgorod, Bryansk, Rostov, Crimea and the Black Sea during the day, naming no damage (translated).",
+      "source_ids": [
+        "s5",
+        "s14"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine's General Staff claims hits on the Nikolskoye oil pumping station in Tambov region and a P-18 radar in Crimea on 14 December. Both stay at verification 1. Russia's Defence Ministry reported nine Ukrainian drones downed during the day, naming no sites.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s5",
+        "s14"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Ballistic missiles killed at least seven in Kyiv on the evening of 15 December. Overnight into 15 December Russia launched 131 strike drones, 102 of them jet-powered, and Ukraine downed or suppressed 113. Russia's Defence Ministry claims it hit a dry-cargo ship carrying military cargo in Odesa port.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s4",
+        "s7"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "A 500-for-500 prisoner swap, credited by Moscow to UAE and US mediation, ran alongside the Kyiv strike. At the G20 in Miami, Merz and Lavrov clashed over Ukraine, according to Yle. EU leaders meet in Brussels on 16 December.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s6",
+        "s8",
+        "s22",
+        "s21",
+        "s20"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Moldova's Defence Ministry, as reported by NewsMaker, recorded a drone over Transnistria for 12 minutes on the evening of 15 December. Searches found no new incursion in Poland, Lithuania, Latvia, Estonia, Finland or Romania in the window, though indexing of the past day was thin.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s9"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Outside our scope, Meduza reports the director of Serbia's Prva Iskra plant said lightning or sabotage may have caused the deadly blasts, though there were no thunderstorms that day. No official names Russia, so we log nothing.",
+      "development_ids": [],
+      "source_ids": [
+        "s15"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "material",
+      "text": "The Moscow Times, citing de Volkskrant, reports that European intelligence services run a covert network codenamed Legoland that carries out cyberattacks on infrastructure Russia uses in its war. No government has confirmed it. If true, Moscow may cite it to justify retaliation.",
+      "development_ids": [],
+      "source_ids": [
+        "s16"
+      ]
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Lithuania's military and president played down the claim of a 40,000-strong Kaliningrad build-up. Estonia plans to station 80 troops at a new Narva base, and Poland opened its first new blast-resistant shelter near Kaliningrad.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s10",
+        "s11",
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Moldova's President Sandu revoked the citizenship of 41 people serving in security and military structures that Chișinău says were deployed or formed illegally in Transnistria. Tiraspol has a newly elected leader, and Russian troops remain there.",
+      "development_ids": [],
+      "source_ids": [
+        "s19"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0115",
+      "date": "2026-12-14",
+      "target_name": "Nikolskoye oil pumping station, Novonikolskoye",
+      "target_type": "pipeline",
+      "region": "Tambov Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 400,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a 14 December hit on the Nikolskoye linear production-dispatch station near Novonikolskoye, part of Russia's trunk oil pipeline network, with a fire on site. We opened no Russian official or independent confirmation.",
+      "sources": [
+        {
+          "title": "Уражено нафтовий вузол «Никольское» і РЛС П-18 у Криму (Nikolskoye oil hub and P-18 radar in Crimea hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43186",
+          "published_at": "2026-12-15T19:03:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-16",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0116",
+      "date": "2026-12-14",
+      "target_name": "P-18 early-warning radar near Mysove",
+      "target_type": "radar",
+      "region": "Crimea",
+      "occupied_territory": true,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a confirmed hit on a P-18 early-warning radar near Mysove in occupied Crimea, which it says feeds air-defence missile systems. We found no independent confirmation.",
+      "sources": [
+        {
+          "title": "Уражено нафтовий вузол «Никольское» і РЛС П-18 у Криму (Nikolskoye oil hub and P-18 radar in Crimea hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43186",
+          "published_at": "2026-12-15T19:03:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-16",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new European incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found one reported incursion. NewsMaker reports that Moldova's Defence Ministry said a drone entered from Stanislavka in Odesa region at 18:16 on 15 December, crossed toward Rîbnița and left near Frunzovca 12 minutes later. The ministry gave no type or origin. As with the 9 December crossings, we hold it unlogged until we open the ministry's text; if confirmed, it would be a rung-3 airspace incident affecting Moldova. Airspace stays at one logged incident in 30 days against a baseline of 10.3 a month, an acknowledged undercount. The computed rung rests on the 20 November Kh-101 incursion into Poland and falls to 2 after 20 December unless a new rung-3 incident is logged.\n\nThe main signal is the split between humanitarian diplomacy and the strike campaign. Russia's Defence Ministry confirmed a 500-for-500 exchange and credited UAE and US mediation; HUR tied it to the Abu Dhabi talks. Hours later, ballistic missiles hit central Kyiv and killed at least seven people, according to the Kyiv Independent. We assess Moscow is keeping prisoner swaps separate from its strike campaign ahead of the holiday truce windows. Near-term risk from stray drones near Moldova, Romania and Poland is therefore unchanged. A5 holds.\n\nOn Kaliningrad, Lithuania's armed forces called the Russian presence 'normal' and judged a 40,000-strong deployment unlikely soon. Nausėda called Ukraine's warnings 'even exaggerated' (translated). That weakens the near-term reading of ind-redeployment, but Putin's stated intent stands, so the indicator stays active. The military-pressure pathway stays remote (3%). Vilnius does not rule out a longer-term rebuild, which fits A5's medium-term warning.\n\nRussia's Defence Ministry claims it hit a dry-cargo ship carrying military cargo in Odesa port. We cannot verify the claim, but it shows the campaign against Odesa-bound shipping continues, and maritime serious odds stay likely (70%).",
+    "change_my_mind": "A Moldovan, Romanian or Polish report of a drone injuring someone, confirmed Russian unit moves into Kaliningrad, or a ship struck in Romanian or Bulgarian waters would raise our odds. Long-range strikes actually pausing during the truce windows would lower near-term airspace odds.",
+    "competing_explanations": [
+      {
+        "subject": "INC-2026-0120: reported 40,000-strong Russian army planned for Kaliningrad",
+        "hypotheses": [
+          {
+            "label": "Long-term formation planned, not a near-term deployment",
+            "assessment": "Lithuania's military sees a normal presence now but does not rule out a later rebuild. That fits a paper formation staffed only after the war in Ukraine ends.",
+            "estimate": {
+              "probability": 60,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Near-term build-up already under way",
+            "assessment": "This matches Zelensky's claim that the build-up has begun, but Lithuania's armed forces and Nausėda contradict it, and Russia's losses in Ukraine limit spare manpower.",
+            "estimate": {
+              "probability": 15,
+              "term": "highly_unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [
+    {
+      "id": "F-2026-043",
+      "question": "Will Romania's Ministry of National Defence report a drone entering Romanian airspace on a date between 16 December 2026 and 15 January 2027?",
+      "resolution_criteria": "Yes if Romania's Ministry of National Defence states that a drone entered Romanian national airspace on a date between 16 December 2026 and 15 January 2027.",
+      "resolves_by": "2027-01-16",
+      "horizon": "30d",
+      "pathway": "airspace",
+      "probability": 60,
+      "base_rate": 80,
+      "base_rate_note": "Romania reported 24 drone incursions in the first eight months of 2026, about three a month. Lowered because none is logged in the past 30 days and the holiday truce windows may pause long-range strikes."
+    }
+  ],
+  "forecast_updates": [
+    {
+      "id": "F-2026-031",
+      "probability": 98,
+      "note": "NewsMaker cites Moldova's ministry on a 15 December drone entry over Transnistria, another qualifying day. We resolve once we open the ministry's own text."
+    }
+  ],
+  "forecast_resolutions": [
+    {
+      "id": "F-2026-029",
+      "outcome": "yes",
+      "note": "Reuters, via The Star, reports Bulgaria's Defence Ministry placed Gas Husky's 17 November sinking in Bulgaria's EEZ, and Varna's governor said the ship was hit by projectiles. That meets the criteria.",
+      "source_id": "s13"
+    }
+  ],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "Lithuania's military sees no near-term Kaliningrad build-up but does not rule out a longer-term rebuild, which is the medium-term risk A5 describes."
+    }
+  ],
+  "taiwan": "The most direct effect is on air-defence supply. Russia's ballistic missile strike on Kyiv, which killed at least seven, is the kind of raid only Patriot PAC-3 interceptors reliably counter. Each such raid adds Ukrainian and European demand for the same limited PAC-3 MSE output that Taiwan's Patriot batteries draw on. The effect is small for one night, but it adds up and can push back delivery priority. Second, US envoys are spending time on Russia–Ukraine prisoner swaps and truces, which Beijing may read as continued US distraction, though nothing today changes US posture in Asia. Lithuania's public pushback on an unverified Kaliningrad figure also shows that allies discount threat claims they cannot check.",
+  "next_72h": [
+    {
+      "date": "2026-12-17",
+      "event": "Window closes for F-2026-031 on Moldovan drone-entry days.",
+      "why": "Resolution depends on opening Moldova's defence ministry statements."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 131,
+      "unit": "count",
+      "period": "night of 14–15 Dec",
+      "source_ids": [
+        "s4"
+      ],
+      "note": "102 of them jet-powered, per Ukraine's General Staff."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 113,
+      "unit": "count",
+      "period": "night of 14–15 Dec",
+      "source_ids": [
+        "s4"
+      ],
+      "note": "Shot down or suppressed by 07:30 Kyiv time."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+      "language": "en",
+      "published_at": "2026-12-16T03:32:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Russians attack Kyiv with ballistic missiles: several people killed and injured",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067939/",
+      "language": "en",
+      "published_at": "2026-12-16T04:46:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Zelensky on ballistic strike as US envoys head to the border for prisoner exchange (translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22259",
+      "language": "uk",
+      "published_at": "2026-12-16T04:49:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Збито/подавлено 113 БпЛА противника (113 enemy drones shot down or suppressed, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43184",
+      "language": "uk",
+      "published_at": "2026-12-15T16:03:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Уражено нафтовий вузол «Никольское» і РЛС П-18 у Криму (Nikolskoye oil hub and P-18 radar in Crimea hit, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43186",
+      "language": "uk",
+      "published_at": "2026-12-15T19:03:00+08:00",
+      "accessed_at": "2026-12-16T06:05:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "С подконтрольной киевскому режиму территории возвращены 500 российских военнослужащих (500 Russian servicemen returned, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69919",
+      "language": "ru",
+      "published_at": "2026-12-15T22:15:00+08:00",
+      "accessed_at": "2026-12-16T06:10:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Нанесены удары по морским судам, задействованным в интересах ВСУ (Strikes on vessels used in the interests of Ukraine's forces, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69921",
+      "language": "ru",
+      "published_at": "2026-12-15T22:31:00+08:00",
+      "accessed_at": "2026-12-16T06:10:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Перший етап наймасштабнішого обміну: 500 Оборонців повертаються додому (First stage of the largest exchange: 500 defenders come home, translated)",
+      "outlet": "Ukrainian military intelligence HUR (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/DIUkraine/10189",
+      "language": "uk",
+      "published_at": "2026-12-15T23:01:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Воздушное пространство Молдовы вновь нарушили. Дрон 12 минут летел над Приднестровьем (Moldova's airspace violated again: drone flew 12 minutes over Transnistria, translated)",
+      "outlet": "NewsMaker (Moldova)",
+      "category": "eu_regional_press",
+      "url": "https://newsmaker.md/ru/vozdushnoe-prostranstvo-moldovy-vnov-narushili-dron-12-minut-letel-nad-pridnestrovem",
+      "language": "ru",
+      "published_at": "2026-12-16T01:16:00+08:00",
+      "accessed_at": "2026-12-16T05:55:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
+      "outlet": "LRT English",
+      "category": "eu_regional_press",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
+      "language": "en",
+      "published_at": "2026-12-15T19:07:00+08:00",
+      "accessed_at": "2026-12-16T05:55:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Lituania crede că Zelenski „exagerează” desfăşurarea trupelor ruse în Kaliningrad (Lithuania thinks Zelensky 'exaggerates' Russian troop deployment in Kaliningrad, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/lituania-crede-ca-zelenski-exagereaza-desfasurarea-trupelor-ruse-in-kaliningrad-face-alarma-sa-sune-mai-tare-4081231",
+      "language": "ro",
+      "published_at": "2026-12-16T03:31:00+08:00",
+      "accessed_at": "2026-12-16T06:05:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Нанесено поражение объектам транспортной и энергетической инфраструктуры (Transport and energy infrastructure hit, daily summary, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69912",
+      "language": "ru",
+      "published_at": "2026-12-15T17:12:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "LPG tanker that sank off Bulgaria on Tuesday was hit by projectiles, official says",
+      "outlet": "The Star (Reuters)",
+      "category": "intl_press",
+      "url": "https://www.thestar.com.my/news/world/2026/11/18/lpg-tanker-that-sank-off-bulgaria-on-tuesday-was-hit-by-projectiles-official-says",
+      "language": "en",
+      "published_at": "2026-11-18",
+      "accessed_at": "2026-12-16T06:12:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Дежурными силами ПВО уничтожены 9 украинских БПЛА (Air defences destroyed 9 Ukrainian drones, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69925",
+      "language": "ru",
+      "published_at": "2026-12-16T01:37:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Director of Serbian explosives plant says lightning or sabotage may have caused a series of deadly blasts, but there were no thunderstorms that day",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/15/director-of-serbian-explosives-plant-says-lightning-or-sabotage-may-have-caused-a-series-of-deadly-blasts-but-there-were-no-thunderstorms-that-day",
+      "language": "en",
+      "published_at": "2026-12-16T03:16:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "European Spy Agencies Carry Out Covert Cyberattacks Against Russia – De Volkskrant",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/15/european-spy-agencies-carry-out-covert-cyberattacks-against-russia-de-volkskrant-a812535",
+      "language": "en",
+      "published_at": "2026-12-16T01:31:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "1st Infantry Brigade to station 80 personnel at new Narva base",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base",
+      "language": "en",
+      "published_at": "2026-12-15T15:38:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Polonia a inaugurat un adăpost subteran rezistent la explozii aproape de Kaliningrad (Poland opens a blast-resistant underground shelter near Kaliningrad, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/polonia-a-inaugurat-un-adapost-subteran-rezistent-la-explozii-aproape-de-kaliningrad-pericolul-ar-putea-sa-ne-bata-la-usa-4081029",
+      "language": "ro",
+      "published_at": "2026-12-16T00:49:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Decizia radicală a Maiei Sandu: 41 de moldoveni au rămas fără cetățenie (Sandu strips 41 Moldovans serving in Transnistrian structures of citizenship, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/moldova/decizia-radicala-a-maiei-sandu-41-de-moldoveni-care-lucreaza-pentru-fortele-lui-putin-din-transnistria-au-ramas-fara-cetatenie-4080105",
+      "language": "ro",
+      "published_at": "2026-12-15T16:43:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Media advisory - EU-India Leaders' meeting and European Council meeting of 16 December 2026",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/media-advisory-eu-india-leaders-meeting-and-european-council-meeting-of-16-december-2026/",
+      "language": "en",
+      "published_at": "2026-12-16T01:40:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Пресс-конференция Министра иностранных дел России С.В.Лаврова по итогам саммита «Группы двадцати» (Lavrov press conference after the G20 summit, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98238",
+      "language": "ru",
+      "published_at": "2026-12-16T02:06:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Friedrich Merz läksytti Venäjää G20-kokouksessa – nyt tuli ulkoministeri Lavrovin vastaus (Merz scolded Russia at the G20; now Lavrov responds, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20262587?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-16T03:26:00+08:00",
+      "accessed_at": "2026-12-16T06:00:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-16T05:42:27+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 10.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1813,
+    "source_count": 22,
+    "source_category_count": 7
+  }
+}

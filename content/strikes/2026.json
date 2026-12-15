@@ -4030,6 +4030,66 @@
       "seed": false,
       "added": "2026-12-15",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0115",
+      "date": "2026-12-14",
+      "target_name": "Nikolskoye oil pumping station, Novonikolskoye",
+      "target_type": "pipeline",
+      "region": "Tambov Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 400,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a 14 December hit on the Nikolskoye linear production-dispatch station near Novonikolskoye, part of Russia's trunk oil pipeline network, with a fire on site. We opened no Russian official or independent confirmation.",
+      "sources": [
+        {
+          "title": "Уражено нафтовий вузол «Никольское» і РЛС П-18 у Криму (Nikolskoye oil hub and P-18 radar in Crimea hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43186",
+          "published_at": "2026-12-15T19:03:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-16",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0116",
+      "date": "2026-12-14",
+      "target_name": "P-18 early-warning radar near Mysove",
+      "target_type": "radar",
+      "region": "Crimea",
+      "occupied_territory": true,
+      "lat": null,
+      "lon": null,
+      "distance_km": null,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a confirmed hit on a P-18 early-warning radar near Mysove in occupied Crimea, which it says feeds air-defence missile systems. We found no independent confirmation.",
+      "sources": [
+        {
+          "title": "Уражено нафтовий вузол «Никольское» і РЛС П-18 у Криму (Nikolskoye oil hub and P-18 radar in Crimea hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43186",
+          "published_at": "2026-12-15T19:03:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-16",
+      "updated": null
     }
   ]
 }
