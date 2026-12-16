@@ -4680,6 +4680,56 @@
       "seed": false,
       "added": "2026-12-11",
       "updated": null
+    },
+    {
+      "id": "INC-2026-0121",
+      "date": "2026-12-15",
+      "date_precision": "day",
+      "location_country": "RO",
+      "affected": [
+        "RO"
+      ],
+      "location": "Cujmir, Mehedinți County (entry near Sighetu Marmației)",
+      "sea": null,
+      "pathway": "airspace",
+      "type": "shootdown",
+      "rung": 3,
+      "serious": false,
+      "summary": "A high-altitude balloon first detected in Ukrainian airspace crossed Romania from Maramureș toward Dolj on the evening of 15 December. A Romanian F-16 downed it with a missile near Cujmir at 22:10. A second similar object crossed five counties and left radar at 01:52. There was no damage or debris.",
+      "attribution": 1,
+      "attribution_note": "Romania's Defence Ministry did not say who launched either object. Xinhua and Bloomberg also report no origin.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Press Release No. 248 (balloon-like objects in national airspace, 15–16 December)",
+          "outlet": "Romanian Ministry of National Defence",
+          "category": "eu_gov_security",
+          "url": "https://english.mapn.ro/cpresa/6928_Press-Release",
+          "published_at": "2026-12-16"
+        },
+        {
+          "title": "Romanian Fighter Jet Shoots Down Suspicious Weather Balloon",
+          "outlet": "Bloomberg",
+          "category": "intl_press",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/romanian-fighter-jet-shoots-down-suspicious-weather-balloon",
+          "published_at": "2026-12-16"
+        },
+        {
+          "title": "Romanian fighter jet shoots down unidentified aerial objects",
+          "outlet": "Xinhua",
+          "category": "third_party",
+          "url": "https://english.news.cn/20261216/e60f9a11f1f142e8b2351414b25b1c44/c.html",
+          "published_at": "2026-12-16"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-17",
+      "updated": null
     }
   ]
 }

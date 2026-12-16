@@ -4090,6 +4090,43 @@
       "seed": false,
       "added": "2026-12-16",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0117",
+      "date": "2026-12-15",
+      "target_name": "Perm gunpowder plant",
+      "target_type": "defence_industry",
+      "region": "Perm Krai",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 1500,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on the Perm gunpowder plant overnight into 16 December, about 1,500 km from the border, with smoke and fire on site. It says the plant supplies Iskander, Kinzhal and Zircon components. We opened no Russian official confirmation.",
+      "sources": [
+        {
+          "title": "Уражено один із найбільших порохових заводів рф (One of Russia's largest gunpowder plants hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43201",
+          "published_at": "2026-12-16T20:28:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
+          "published_at": "2026-12-17T02:53:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-17",
+      "updated": null
     }
   ]
 }

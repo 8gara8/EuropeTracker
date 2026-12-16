@@ -1,0 +1,861 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "window": {
+    "start": "2026-12-16T05:30:00+08:00",
+    "end": "2026-12-17T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-17T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Romanian F-16 downs balloon that entered from Ukraine; Danish intelligence names Baltic as top risk; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log one new incident. Romania's Defence Ministry said an F-16 shot down a high-altitude balloon near Cujmir, Mehedinți, at 22:10 on 15 December after it drifted in from Ukrainian airspace. A second similar object crossed five counties and vanished from radar at 01:52. The ministry named no origin. Denmark's military intelligence service judged the Baltic Sea the likeliest theatre for a Russian operation against NATO. Ukraine claims a strike on a Perm gunpowder plant about 1,500 km away. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s2",
+    "s4",
+    "s12"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The Romanian shoot-down (INC-2026-0121) is a rung-3 incident under our counting rules and keeps the computed rung at 3 into mid-January. It is unattributed and caused no harm. Nothing today points to deaths or a deliberate strike, so rung-4 odds stay unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two logged incidents in 30 days against a 10.3 monthly baseline, an undercount. The Romanian balloon caused no damage and has no named origin, so the odds are unchanged.",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a 1.7 baseline. The Serbian blast is outside our scope and has no official Russian link; Russia's warning to the Netherlands is rhetoric. Unchanged.",
+        "source_ids": [
+          "s10",
+          "s15"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 70,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Ten serious incidents in 12 months, mostly Black Sea ship strikes. Russia again claims hits on vessels off Odesa. Unchanged.",
+        "source_ids": [
+          "s7"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against a 0.3 baseline. Danish intelligence expects more GPS jamming in the Baltic, but there is no new disruption. Unchanged.",
+        "source_ids": [
+          "s12"
+        ]
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No border crossing since 2022. Denmark rates a limited attack 'low but increasing', and an official says he has seen no evidence of active planning. Unchanged.",
+        "source_ids": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "No serious incident in 12 months. The claimed drone hit on the Zaporizhzhia plant's training centre injured no one and did not touch reactor safety systems. Unchanged.",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against a 0.3 baseline, and no new exposed operation found today. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor: the Kaliningrad build-up pledge (INC-2026-0120) and active redeployment and pretext indicators name Lithuania.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor because active redeployment and pretext indicators name Latvia. Danish intelligence names the Baltic Sea as the highest-risk theatre.",
+        "source_ids": [
+          "s12"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Russia's 24 November 'open war' warning to Tallinn (ind-pretext) and the Kaliningrad redeployment indicator name Estonia. Nothing today lowers that.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor: the redeployment indicator names Finland. The Border Guard is buying a €76 million counter-drone layer after drone activity in the Gulf of Finland.",
+        "source_ids": [
+          "s14"
+        ],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "The floor rises to 3 with the 15 December balloon shoot-down (INC-2026-0121). The score is unchanged.",
+        "source_ids": [
+          "s1"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor: drone crossings the ministry reported on 9 and 15 December, not yet logged, and continued Russian strikes on Odesa region.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Romanian F-16 shoots down a high-altitude balloon that drifted in from Ukraine; a second object escapes",
+      "summary": "Romania's Defence Ministry said radar detected a balloon-like object 36 km north of Sighetu Marmației in Ukrainian airspace on the evening of 15 December. An F-16 downed it with a missile near Cujmir, Mehedinți, at 22:10. A second object crossed five counties and left radar at 01:52 despite Turkish and Romanian scrambles. There was no damage, and no origin was named.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0121"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 1,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Danish intelligence says the Baltic Sea carries the highest risk of a Russian military operation against NATO",
+      "summary": "Denmark's Defence Intelligence Service published its annual assessment on 16 December. It says no region carries as high a risk of a Russian operation against NATO as the Baltic Sea, expects more Russian fighters there by 2027 and more GPS jamming, and rates a limited attack 'low but increasing'. An official said he had seen no evidence of active planning.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Ukraine claims a strike on the Perm gunpowder plant about 1,500 km from the border",
+      "summary": "Ukraine's General Staff says its forces hit the Perm gunpowder plant overnight into 16 December, recording a hit, smoke and fire. It says the plant supplies components for Iskander, Kinzhal and Zircon missiles. We opened no Russian official confirmation, so the strike stays at 'claimed'.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0117"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Second 502-for-502 swap completes the war's largest exchange as Zelensky accuses Trump of taking Putin's side",
+      "summary": "Russia's Defence Ministry and HUR confirmed a second exchange of 502 prisoners each, for 1,002 Ukrainians returned over two days, with US envoys at the Belarus border. Zelensky called Trump's claim that Putin wants the war to end and Kyiv does not 'nonsense' and said it signals Trump is taking Russia's side (translated).",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry presented the swap as the return of 502 servicemen 'from territory controlled by the Kyiv regime' (translated).",
+      "source_ids": [
+        "s8",
+        "s16",
+        "s11",
+        "s5"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Russia launches 140 drones overnight and strikes Kharkiv by day; energy hit in Khmelnytskyi Oblast",
+      "summary": "Ukraine's Air Force said Russia launched 140 drones, 75 of them jet-powered, overnight into 16 December, and that 116 were downed or suppressed. Ballistic missiles were not intercepted. Daytime missile and drone attacks on Kharkiv killed at least three people. A drone hit an energy facility in Khmelnytskyi Oblast.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims a 'massive strike' on defence-industry and energy sites and on vessels serving Ukraine's armed forces (translated).",
+      "source_ids": [
+        "s6",
+        "s5",
+        "s17",
+        "s7"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Russia says Dutch support for covert operations is 'taken into account in military planning'",
+      "summary": "Responding to European reports of a northern European intelligence network sabotaging Russia's war effort, Russia's embassy in the Netherlands said Dutch government actions are taken into account in Russia's military planning. It said Moscow reserves the right to any countermeasures (translated). We read it as signalling, not a change in posture.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The embassy claims Northern European services wage sabotage and cyberattacks on Russia and warns that Russian restraint should not be mistaken for weakness (translated).",
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "Russian-installed Zaporizhzhia plant management says a Ukrainian drone hit its training centre",
+      "summary": "TASS reports that the Russian-installed management of the Zaporizhzhia plant says a Ukrainian drone hit its training centre, which houses a reactor simulator. No one was hurt, and the IAEA was notified. We found no IAEA statement or Ukrainian comment, so this remains a Russian claim.",
+      "category": "nuclear",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS blames the Ukrainian armed forces for striking a facility it calls unique in the world (translated).",
+      "source_ids": [
+        "s9"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine's General Staff claims a hit on the Perm gunpowder plant about 1,500 km from the border, part of a December campaign against missile supply chains. It is claimed only; we found no Russian acknowledgement.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia launched 140 drones overnight, with 116 downed, and fired ballistic missiles, none intercepted. It struck Kharkiv by day and hit energy in Khmelnytskyi Oblast. Russia's Defence Ministry again claims hits on vessels off Odesa.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s6",
+        "s5",
+        "s17",
+        "s7"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "A second 502-for-502 exchange completed the war's largest swap, with US envoys present. Zelensky publicly accused Trump of siding with Putin after Trump said Kyiv does not want peace.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s8",
+        "s16",
+        "s11"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "A Romanian F-16 shot down a high-altitude balloon near Cujmir after it entered from Ukrainian airspace; a second object escaped radar. The ministry named no origin. Our searches found no new incursion in Poland, the Baltic states, Finland or Moldova.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Russia's embassy in The Hague warned that Dutch actions feed Russian military planning. The Times, via Meduza, reports the deadly Serbian blast came two days before a shipment for a Czech supplier to Ukraine. Serbia is outside our scope, and no official names Russia.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s10",
+        "s15"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Danish intelligence calls the Baltic Sea the highest-risk theatre for a Russian operation against NATO and rates a limited attack low but rising. Finland's Border Guard is buying counter-drone systems for its coast and eastern border.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s12",
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "The Russian-installed management of the Zaporizhzhia plant says a Ukrainian drone hit its training centre. No one was hurt, and the IAEA was notified. We have not seen IAEA confirmation.",
+      "development_ids": [
+        "d7"
+      ],
+      "source_ids": [
+        "s9"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Zelensky says the Ukrainian-European Freyja anti-ballistic initiative launches in 2027 to offset delayed Patriot and NASAMS deliveries. Finland committed €76 million to a counter-drone layer by 2028.",
+      "development_ids": [],
+      "source_ids": [
+        "s5",
+        "s14"
+      ]
+    }
+  ],
+  "incidents_new": [
+    {
+      "id": "INC-2026-0121",
+      "date": "2026-12-15",
+      "date_precision": "day",
+      "location_country": "RO",
+      "affected": [
+        "RO"
+      ],
+      "location": "Cujmir, Mehedinți County (entry near Sighetu Marmației)",
+      "sea": null,
+      "pathway": "airspace",
+      "type": "shootdown",
+      "rung": 3,
+      "serious": false,
+      "summary": "A high-altitude balloon first detected in Ukrainian airspace crossed Romania from Maramureș toward Dolj on the evening of 15 December. A Romanian F-16 downed it with a missile near Cujmir at 22:10. A second similar object crossed five counties and left radar at 01:52. There was no damage or debris.",
+      "attribution": 1,
+      "attribution_note": "Romania's Defence Ministry did not say who launched either object. Xinhua and Bloomberg also report no origin.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Press Release No. 248 (balloon-like objects in national airspace, 15–16 December)",
+          "outlet": "Romanian Ministry of National Defence",
+          "category": "eu_gov_security",
+          "url": "https://english.mapn.ro/cpresa/6928_Press-Release",
+          "published_at": "2026-12-16"
+        },
+        {
+          "title": "Romanian Fighter Jet Shoots Down Suspicious Weather Balloon",
+          "outlet": "Bloomberg",
+          "category": "intl_press",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/romanian-fighter-jet-shoots-down-suspicious-weather-balloon",
+          "published_at": "2026-12-16"
+        },
+        {
+          "title": "Romanian fighter jet shoots down unidentified aerial objects",
+          "outlet": "Xinhua",
+          "category": "third_party",
+          "url": "https://english.news.cn/20261216/e60f9a11f1f142e8b2351414b25b1c44/c.html",
+          "published_at": "2026-12-16"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-17",
+      "updated": null
+    }
+  ],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0117",
+      "date": "2026-12-15",
+      "target_name": "Perm gunpowder plant",
+      "target_type": "defence_industry",
+      "region": "Perm Krai",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 1500,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff claims a hit on the Perm gunpowder plant overnight into 16 December, about 1,500 km from the border, with smoke and fire on site. It says the plant supplies Iskander, Kinzhal and Zircon components. We opened no Russian official confirmation.",
+      "sources": [
+        {
+          "title": "Уражено один із найбільших порохових заводів рф (One of Russia's largest gunpowder plants hit, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43201",
+          "published_at": "2026-12-16T20:28:00+08:00"
+        },
+        {
+          "title": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
+          "published_at": "2026-12-17T02:53:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-17",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log one new incident, INC-2026-0121. Romania's Defence Ministry said radar detected an object resembling a weather balloon 36 km north of Sighetu Marmației, in Ukrainian airspace, on the evening of 15 December. It drifted with the wind across Romania toward Dolj, and an F-16 downed it with a missile near Cujmir at 22:10. A second, similar object was tracked from Suceava to east of Caracal and disappeared at 01:52, despite scrambles by Turkish and Romanian F-16s. No damage was reported. Our rules log every allied shoot-down, so the incident sits at rung 3 with attribution 1. The ministry, Xinhua and Bloomberg all say the origin is undisclosed. The incident keeps the computed rung at 3 into mid-January. That reflects the counting rule rather than higher Russian risk. Airspace has two logged incidents in 30 days against a baseline of 10.3 a month, an acknowledged undercount.\n\nWe cannot yet say who launched the balloons. The leading hypotheses are Russian decoy or reconnaissance balloons drifting west, or an unrelated civilian or smuggling balloon. A deliberate probe is less likely. Either way, the episode shows the cost asymmetry: four fighter pairs and an air-to-air missile were used against a drifting balloon, and one object still escaped.\n\nDenmark's annual assessment says no region carries as high a risk of a Russian military operation against NATO as the Baltic Sea. It expects more Russian fighters there by 2027 and more GPS jamming, and it rates a limited attack 'low but increasing'. An official said he had seen no evidence of active planning. That supports the existing Baltic scores and A1 rather than changing them, and military pressure stays remote (3%).\n\nRussia's embassy in The Hague, responding to reports of a European intelligence network sabotaging Russia, said Dutch actions are 'taken into account in Russia's military planning' (translated). We read that as deterrent signalling consistent with A4, not a change in posture. Ukraine's claimed hit on the Perm gunpowder plant extends its campaign against missile supply chains about 1,500 km deep.",
+    "change_my_mind": "Romanian debris recovery that shows a Russian payload, or more balloon crossings on Russian strike nights, would raise Romanian and airspace risk. A meteorological identification would remove the war link from INC-2026-0121.",
+    "competing_explanations": [
+      {
+        "subject": "INC-2026-0121: balloons over Romania, 15–16 December",
+        "hypotheses": [
+          {
+            "label": "Russian decoy or reconnaissance balloon drifting west",
+            "assessment": "Russia has used balloons as decoys and radar reflectors over Ukraine. Entry from Ukrainian airspace fits wind drift, but no payload or debris has been described.",
+            "estimate": {
+              "probability": 45,
+              "term": "realistic_possibility",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Civilian, meteorological or smuggling balloon unrelated to the war",
+            "assessment": "Pilots likened both to weather balloons. Smuggling balloons usually come from Belarus to Lithuania, not from Ukraine to Romania.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Deliberate Russian probe of Romanian air defence",
+            "assessment": "A probe would explain two objects in sequence that drew several scrambles, but no Russian strike was under way nearby and Russia has made no claim.",
+            "estimate": {
+              "probability": 20,
+              "term": "highly_unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct effect is on air-defence supply. Zelensky says the Ukrainian-European Freyja anti-ballistic system launches in 2027 because Patriot and NASAMS interceptor deliveries are delayed. Every European order that falls back on US production lengthens the same queues Taiwan's Patriot and NASAMS deliveries depend on. A European alternative could ease that competition after 2027, but not before. Romania's response is a direct lesson for Taiwan, which has faced repeated Chinese balloon overflights: four fighter pairs and an air-to-air missile were used against a drifting balloon, and a second object escaped radar. That points to cheaper interceptors and clear engagement rules for slow, high-altitude objects. Denmark's warning of more Russian GPS jamming in the Baltic adds to evidence that Taiwan's shipping and aviation need jam-resistant navigation.",
+  "next_72h": [
+    {
+      "date": "2026-12-18",
+      "event": "F-2026-031 resolves on Moldovan drone entries since 18 November.",
+      "why": "It tests whether we can open the ministry's own reports before resolving."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Romanian ground reconnaissance in the areas the balloons crossed may report debris or a payload.",
+      "why": "Debris would decide whether INC-2026-0121 has a war link and could raise its attribution."
+    },
+    {
+      "date": "2026-12-20",
+      "event": "The window for F-2026-034 on Russian missiles or drones in Polish airspace closes.",
+      "why": "It tests our airspace forecasts for Poland after the 23 November report."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 140,
+      "unit": "count",
+      "period": "night of 15–16 Dec",
+      "source_ids": [
+        "s6"
+      ],
+      "note": "Includes 75 jet-powered drones, per Ukraine's Air Force."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 116,
+      "unit": "count",
+      "period": "night of 15–16 Dec",
+      "source_ids": [
+        "s6"
+      ],
+      "note": "Includes 53 jet-powered drones."
+    },
+    {
+      "id": "ua_max_strike_depth_km",
+      "value": 1500,
+      "unit": "km",
+      "period": "night of 15–16 Dec",
+      "source_ids": [
+        "s4"
+      ],
+      "note": "Perm gunpowder plant; claimed by the General Staff."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Press Release No. 248 (balloon-like objects in national airspace, 15–16 December)",
+      "outlet": "Romanian Ministry of National Defence",
+      "category": "eu_gov_security",
+      "url": "https://english.mapn.ro/cpresa/6928_Press-Release",
+      "language": "en",
+      "published_at": "2026-12-16",
+      "accessed_at": "2026-12-17T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Romanian Fighter Jet Shoots Down Suspicious Weather Balloon",
+      "outlet": "Bloomberg",
+      "category": "intl_press",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/romanian-fighter-jet-shoots-down-suspicious-weather-balloon",
+      "language": "en",
+      "published_at": "2026-12-16",
+      "accessed_at": "2026-12-17T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Romanian fighter jet shoots down unidentified aerial objects",
+      "outlet": "Xinhua",
+      "category": "third_party",
+      "url": "https://english.news.cn/20261216/e60f9a11f1f142e8b2351414b25b1c44/c.html",
+      "language": "en",
+      "published_at": "2026-12-16",
+      "accessed_at": "2026-12-17T06:01:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Уражено один із найбільших порохових заводів рф (One of Russia's largest gunpowder plants hit, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43201",
+      "language": "uk",
+      "published_at": "2026-12-16T20:28:00+08:00",
+      "accessed_at": "2026-12-17T06:02:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
+      "language": "en",
+      "published_at": "2026-12-17T02:53:00+08:00",
+      "accessed_at": "2026-12-17T06:03:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Russian attacks kill 15, injure 58 across Ukraine over past day as entire family killed in Kirovohrad Oblast strike",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/",
+      "language": "en",
+      "published_at": "2026-12-16T19:29:00+08:00",
+      "accessed_at": "2026-12-17T06:03:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Главное за день (Main events of the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69950",
+      "language": "ru",
+      "published_at": "2026-12-17T02:34:00+08:00",
+      "accessed_at": "2026-12-17T06:05:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "С подконтрольной киевскому режиму территории возвращены 502 российских военнослужащих (502 Russian servicemen returned, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/69942",
+      "language": "ru",
+      "published_at": "2026-12-16T20:48:00+08:00",
+      "accessed_at": "2026-12-17T06:05:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "ВСУ ударили беспилотником по учебно-тренировочному центру ЗАЭС (Ukrainian forces hit the Zaporizhzhia plant's training centre with a drone, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/411258",
+      "language": "ru",
+      "published_at": "2026-12-17T01:50:00+08:00",
+      "accessed_at": "2026-12-17T06:04:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Комментарий Посольства России в Нидерландах ТАСС о вовлеченности европейских спецслужб в конфликт (Russian embassy in the Netherlands on European intelligence services' involvement, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98284",
+      "language": "ru",
+      "published_at": "2026-12-16T22:29:00+08:00",
+      "accessed_at": "2026-12-17T06:05:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Зеленський про заяви Трампа щодо бажання завершити війну (Zelensky on Trump's remarks about who wants the war to end, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22296",
+      "language": "uk",
+      "published_at": "2026-12-17T05:21:00+08:00",
+      "accessed_at": "2026-12-17T06:06:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Danish Intelligence Warns the Baltic Sea Faces the Highest Risk of a Russian Clash With NATO",
+      "outlet": "UNITED24 Media",
+      "category": "ua_gov",
+      "url": "https://united24media.com/world/danish-intelligence-warns-the-baltic-sea-faces-the-highest-risk-of-a-russian-clash-with-nato-25304",
+      "language": "en",
+      "published_at": "2026-12-17T05:18:00+08:00",
+      "accessed_at": "2026-12-17T06:08:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Denmark sees a growing threat from Russia in the Baltic Sea",
+      "outlet": "Yahoo News (wire)",
+      "category": "intl_press",
+      "url": "https://www.yahoo.com/news/world/articles/denmark-sees-growing-threat-russia-160335149.html",
+      "language": "en",
+      "published_at": "2026-12-17T00:03:00+08:00",
+      "accessed_at": "2026-12-17T06:08:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Finlanda cumpără un sistem anti-drone pe care îl va instala la graniţa cu Rusia (Finland buys an anti-drone system for its border with Russia, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/finlanda-cumpara-un-sistem-anti-drone-pe-care-il-va-instala-la-granita-cu-rusia-4082579",
+      "language": "ro",
+      "published_at": "2026-12-16T22:39:00+08:00",
+      "accessed_at": "2026-12-17T06:07:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Deadly blast at Serbian plant came two days before planned shipment of 16 metric tons of explosives to Czech supplier of ammunition to Ukraine, The Times reports",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/16/deadly-blast-at-serbian-plant-came-two-days-before-planned-shipment-of-16-metric-tons-of-explosives-to-czech-supplier-of-ammunition-to-ukraine-the-times-reports-officials-suspect-sabotage",
+      "language": "en",
+      "published_at": "2026-12-17T02:00:00+08:00",
+      "accessed_at": "2026-12-17T06:04:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Другий день великого обміну: ще 502 українських Захисники визволено з російської неволі (Second day of the big exchange: 502 more defenders freed, translated)",
+      "outlet": "Ukrainian military intelligence HUR (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/DIUkraine/10202",
+      "language": "uk",
+      "published_at": "2026-12-16T21:37:00+08:00",
+      "accessed_at": "2026-12-17T06:06:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Russians strike energy infrastructure in Khmelnytskyi Oblast",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068090/",
+      "language": "en",
+      "published_at": "2026-12-17T02:17:00+08:00",
+      "accessed_at": "2026-12-17T06:07:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-17T05:43:15+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 10.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 2
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1946,
+    "source_count": 17,
+    "source_category_count": 9
+  }
+}
