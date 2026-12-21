@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-22",
   "ladder": {
     "current_rung": 3,
     "next_rung_odds": {
@@ -33,12 +33,12 @@
     {
       "pathway": "maritime",
       "serious_odds": {
-        "probability": 70,
+        "probability": 75,
         "term": "likely",
         "confidence": "moderate"
       },
       "impact": 3,
-      "trend": "flat"
+      "trend": "up"
     },
     {
       "pathway": "cyber_ew",

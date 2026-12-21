@@ -1173,6 +1173,11 @@
           "date": "2026-12-14",
           "probability": 35,
           "note": "We found no strike on a vessel in the Gulf of Finland since 22 November. Orpo urged 'extreme caution' there, and eight days remain."
+        },
+        {
+          "date": "2026-12-22",
+          "probability": 2,
+          "note": "Due today. We found no vessel strike in the Gulf of Finland since 22 November. We resolve no once we open an official statement."
         }
       ],
       "status": "open",
@@ -1236,6 +1241,11 @@
           "date": "2026-12-03",
           "probability": 75,
           "note": "A second attempt on Threod on 30 November adds a fresh case that could produce arrests before the end of January."
+        },
+        {
+          "date": "2026-12-22",
+          "probability": 90,
+          "note": "Poland announced charges on 21 December against four men in a GRU arson plot on a Gdańsk store of Ukrainian army equipment. The target may not be a company."
         }
       ],
       "status": "open",
@@ -1356,7 +1366,13 @@
       "base_rate": 80,
       "base_rate_note": "Romania reported 24 drone incursions in the first eight months of 2026, about three a month. Lowered because none is logged in the past 30 days and the holiday truce windows may pause long-range strikes.",
       "opened": "2026-12-16",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "probability": 97,
+          "note": "CBS reports Romania's Defence Ministry said an F-16 downed a drone that entered Romanian airspace on 19 December. We resolve once we open the ministry's text."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,

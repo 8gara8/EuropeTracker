@@ -4494,6 +4494,57 @@
       "updated": null
     },
     {
+      "id": "INC-2026-0122",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "location_country": "PL",
+      "affected": [
+        "PL",
+        "LV"
+      ],
+      "location": "Gdańsk (foiled plot); Riga (19 July arson)",
+      "sea": null,
+      "pathway": "sabotage",
+      "type": "sabotage_arrest",
+      "rung": 2,
+      "serious": false,
+      "summary": "Poland's ABW foiled a planned arson on a Gdańsk facility storing equipment for Ukraine's army. Four Polish men are charged with terrorist-type sabotage for foreign intelligence. Latvia's VDD says two of them, held on 19 November, burned the Tavi draugi aid building in Riga on 19 July. An Italian intermediary was held on 10 November. Announced 21 December.",
+      "attribution": 4,
+      "attribution_note": "Poland's ABW says the orders came from Russia's GRU, and four men are charged. Latvia's VDD assesses that the Riga fire was GRU-ordered.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "VDD sadarbībā ar Polijas partnerdienestu aizturējis biedrības \"Tavi draugi\" ēkas dedzinātājus (VDD, with Polish partner service, detains Tavi draugi arsonists, translated)",
+          "outlet": "State Security Service of Latvia (VDD)",
+          "category": "eu_gov_security",
+          "url": "https://vdd.gov.lv/aktualitates/jaunumi/vdd-sadarbiba-ar-polijas-partnerdienestu-aizturejis-biedribas-tavi-draugi-ekas-dedzinatajus",
+          "published_at": "2026-12-21"
+        },
+        {
+          "title": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+          "outlet": "Notes from Poland",
+          "category": "eu_regional_press",
+          "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/",
+          "published_at": "2026-12-21T18:17:00+08:00"
+        },
+        {
+          "title": "Poland Foils Russian-Ordered Arson Plot in Gdansk",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/12/21/poland-foils-russian-ordered-arson-plot-in-gdansk-a812583",
+          "published_at": "2026-12-21T18:53:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-22",
+      "updated": null
+    },
+    {
       "id": "INC-2026-0116",
       "date": "2026-11-20",
       "date_precision": "day",

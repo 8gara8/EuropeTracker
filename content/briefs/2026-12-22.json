@@ -1,0 +1,886 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "window": {
+    "start": "2026-12-21T05:30:00+08:00",
+    "end": "2026-12-22T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-22T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Poland and Latvia charge GRU arson network; allies rush counter-drone kit to Romania after Sulina ship strikes; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log one new incident. Poland's ABW said it foiled a GRU-ordered arson in Gdańsk. Four Polish men are charged with terrorist-type sabotage, and Latvia's VDD says two of them burned a Ukrainian aid warehouse in Riga in July. Allies have delivered counter-drone systems to Romania after drones hit three ships near Sulina on 18 December. Russia's Defence Ministry claims new strikes on Odesa-bound ships. Maritime serious-incident odds rise to likely (75%). A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s2",
+    "s6",
+    "s11"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The computed rung stays 3 on the 15 December balloon shoot-down over Romania. The new GRU arson case is rung 2. Ship strikes in Romanian waters and record drone traffic keep a deadly incident unlikely (35%) rather than remote."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One logged incident in 30 days against a 90-day baseline of 8.7 a month, an undercount; no serious incident in 12 months. The 19 December F-16 shoot-down over the Black Sea confirms tempo but not a change. Unchanged.",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate 1.7 a month, one serious incident in 12 months. The Polish-Latvian GRU network fits the existing pattern of proxy arson rather than a step change. Unchanged.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "up",
+        "rationale": "Nine serious incidents in 12 months. Raised 5 points: drones hit three ships near Sulina on 18 December, and Russia's Defence Ministry claims further strikes on Odesa-bound ships on 21 December.",
+        "source_ids": [
+          "s6",
+          "s11"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days and none serious in 12 months. No attributed disruptive attack in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No Russian border crossing since 2022. The December Kaliningrad airlift fits Putin's stated reinforcement, and Estonia sees no immediate threat. Unchanged.",
+        "source_ids": [
+          "s16",
+          "s17"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base rate 0.3 a month, nothing serious in 12 months. No readiness change or IAEA safety event found in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate 0.3 a month, nothing serious in 12 months. No blocked NATO or EU decision in the window. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2 for the Kaliningrad reinforcement Putin announced; AFP counts a sharp rise in December military flights to the exclave.",
+        "source_ids": [
+          "s17"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 on active strategic indicators naming Latvia. The VDD now ties a July Riga arson to a GRU network.",
+        "source_ids": [
+          "s1"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1 on active indicators: Moscow's 24 November 'open war' warning to Tallinn and the Kaliningrad build-up. Herem sees no immediate border threat.",
+        "source_ids": [
+          "s16"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1 because the active redeployment indicator names Finland.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: drone entries reported on 9 and 15 December await logging, and strike routes near Odesa still cross Moldova.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Poland and Latvia tie GRU-ordered arson in Riga and a foiled Gdańsk plot to one network; four Poles charged",
+      "summary": "Poland's ABW said it ambushed two men before they could set fire to a Gdańsk facility storing equipment for Ukraine's army. Four Polish men aged 30–42 are charged with terrorist-type sabotage for a foreign intelligence service. Latvia's VDD says two of them burned the Tavi draugi aid building in Riga on 19 July on GRU orders, recruited through an Italian held on 10 November.",
+      "category": "sabotage",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0122"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 4,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Allies deliver counter-drone systems to Romania after Sulina ship strikes; Moscow claims new hits on Odesa-bound ships",
+      "summary": "Romania's Defence Ministry says allied counter-drone systems that can jam or shoot down drones are in the country and should be operational in January. They follow drone hits on three merchant ships near Sulina on 18 December and an F-16 shoot-down on 19 December. US NATO ambassador Whitaker said the attacks 'must stop'. Russia's Defence Ministry claims it struck two dry-cargo ships and a tug on 21 December.",
+      "category": "maritime",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says the ships carried 'military-purpose cargo' to Odesa (translated). TASS relays Reuters on the allied deployment. Moscow denies hitting ships near Romania.",
+      "source_ids": [
+        "s9",
+        "s8",
+        "s6",
+        "s11",
+        "s10"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "AFP counts a December surge in Russian military flights to Kaliningrad; Estonia sees no immediate threat",
+      "summary": "An AFP flight-data analysis counts at least 24 military arrivals and departures at Kaliningrad in December, including ten An-124 runs. Before, the average was six to nine a month. Estonia's defence minister Herem said nothing looks different at the border from a year ago, but warned that long-term risk is growing.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Putin calls European warnings of a Russian attack on NATO 'nonsense' and casts reinforcement as a response to NATO expansion, Meduza reports.",
+      "source_ids": [
+        "s17",
+        "s16",
+        "s18"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Eurojust joins Serbian blast inquiry after US intelligence links Russia; Moscow calls it an 'information attack'",
+      "summary": "A Eurojust team will help Serbian prosecutors compare the deadly Prva Iskra explosion with suspected sabotage elsewhere in Europe, the BBC reports. The Commission said it is 'deeply concerned' by the intelligence reports. Serbia is outside our scope, so we do not log it.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Economy minister Reshetnikov called the US claims an 'information attack on Russia-Serbia relations' and asked for an objective investigation, Meduza reports.",
+      "source_ids": [
+        "s19",
+        "s20",
+        "s21"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Crimean Bridge rail link out of service after second strike in a week; Zelensky approves new deep strikes",
+      "summary": "Meduza reports that Aksyonov said more than 200 drones and missiles targeted the Crimean Bridge overnight on 20 December, halting rail traffic; the road span has been out since November. Ukraine's General Staff says Flamingo missiles hit the rail arch. On 21 December, Zelensky approved new long-range operations.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Transport Ministry said traffic was closed for safety reasons, and Nikitin's office said full rail service awaits repairs, per Meduza.",
+      "source_ids": [
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Zelensky sends more air defence to Zaporizhzhia as Shahed and glide-bomb strikes multiply",
+      "summary": "Zelensky said the number of Shahed and glide-bomb strikes on Zaporizhzhia has risen several-fold and that the city will get more air defence and interceptor teams. The BBC describes a sharp rise in deadly attacks on the city.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s22",
+        "s23"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims the capture of Kurhanne in Kharkiv region. Ukraine's General Staff counted 209 clashes on 21 December. We see no sign of a breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s24",
+        "s25"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Rail traffic over the Crimean Bridge halted after the 20 December strike. The General Staff's weekly summary claims hits on three refineries and the Perm gunpowder plant. Zelensky approved new long-range operations. Strikes from 18–20 December are not yet logged.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Zaporizhzhia faces several times more Shahed and glide-bomb strikes, according to Zelensky, who is sending more air defence. Russia claims drone strikes on Odesa-bound cargo ships.",
+      "development_ids": [
+        "d6",
+        "d2"
+      ],
+      "source_ids": [
+        "s22",
+        "s23",
+        "s11"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "We found no incursion dated inside the window. A Romanian F-16 downed a drone over the Black Sea on 19 December, CBS reports. It predates the window and awaits logging from Romania's own statement.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s6",
+        "s26"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Poland and Latvia expose a GRU arson network that used Polish recruits and an Italian intermediary; four men are charged. Eurojust is assisting Serbia's inquiry into the Prva Iskra blast.",
+      "development_ids": [
+        "d1",
+        "d4"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s20"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Drones hit three ships near Sulina on 18 December, two within Romanian waters by reported distances. Russia's Defence Ministry claims two more cargo ships hit on 21 December. Allied counter-drone systems arrive in Romania.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s6",
+        "s7",
+        "s11",
+        "s9"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "AFP counts at least 24 Russian military flights to Kaliningrad in December, including ten An-124s. Estonia's Herem sees no immediate border threat but rising long-term risk.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s17",
+        "s16",
+        "s18"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Allies sent counter-drone systems to Romania within two weeks, and US NATO ambassador Whitaker pledged to defend 'every centimetre' of allied territory (translated). That supports A2.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s9",
+        "s8"
+      ]
+    }
+  ],
+  "incidents_new": [
+    {
+      "id": "INC-2026-0122",
+      "date": "2026-11-19",
+      "date_precision": "day",
+      "location_country": "PL",
+      "affected": [
+        "PL",
+        "LV"
+      ],
+      "location": "Gdańsk (foiled plot); Riga (19 July arson)",
+      "sea": null,
+      "pathway": "sabotage",
+      "type": "sabotage_arrest",
+      "rung": 2,
+      "serious": false,
+      "summary": "Poland's ABW foiled a planned arson on a Gdańsk facility storing equipment for Ukraine's army. Four Polish men are charged with terrorist-type sabotage for foreign intelligence. Latvia's VDD says two of them, held on 19 November, burned the Tavi draugi aid building in Riga on 19 July. An Italian intermediary was held on 10 November. Announced 21 December.",
+      "attribution": 4,
+      "attribution_note": "Poland's ABW says the orders came from Russia's GRU, and four men are charged. Latvia's VDD assesses that the Riga fire was GRU-ordered.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "VDD sadarbībā ar Polijas partnerdienestu aizturējis biedrības \"Tavi draugi\" ēkas dedzinātājus (VDD, with Polish partner service, detains Tavi draugi arsonists, translated)",
+          "outlet": "State Security Service of Latvia (VDD)",
+          "category": "eu_gov_security",
+          "url": "https://vdd.gov.lv/aktualitates/jaunumi/vdd-sadarbiba-ar-polijas-partnerdienestu-aizturejis-biedribas-tavi-draugi-ekas-dedzinatajus",
+          "published_at": "2026-12-21"
+        },
+        {
+          "title": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+          "outlet": "Notes from Poland",
+          "category": "eu_regional_press",
+          "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/",
+          "published_at": "2026-12-21T18:17:00+08:00"
+        },
+        {
+          "title": "Poland Foils Russian-Ordered Arson Plot in Gdansk",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/12/21/poland-foils-russian-ordered-arson-plot-in-gdansk-a812583",
+          "published_at": "2026-12-21T18:53:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-22",
+      "updated": null
+    }
+  ],
+  "incident_updates": [],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3. Maritime serious odds rise to likely (75%); no other pathway moves. We log one new incident, INC-2026-0122. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no new incursion dated inside the window, though search indexing of the past day was thin again.\n\nThe main signal is the Black Sea. CBS reports that drones hit three merchant ships near Sulina on 18 December, two of them within about 13 km of the coast and so inside Romanian territorial waters. It also reports that a Romanian F-16 downed a drone over the sea on 19 December. President Dan blamed Russian drones launched from Crimea; Moscow denies involvement. These events predate the window, no brief covered 18–21 December, and we could not open Romania's own statements, so we leave them for editors to log. Inside the window, allies delivered counter-drone systems that Romania expects to be operational in January. Russia's Defence Ministry claimed drone strikes on two dry-cargo ships bound for Odesa. We assess that Russia is pressing its campaign against Danube and Odesa shipping and accepting hits in Romanian waters. That supports a 5-point rise in maritime odds. The holiday truce windows from 24 December may pause the campaign only briefly.\n\nThe sabotage case is consistent with A4. Poland and Latvia jointly tie one GRU network, run through an Italian recruiter and paid in cryptocurrency, to a July arson in Riga and a planned attack in Gdańsk. The charges lift attribution to 4. The arrests fall outside the 30-day count, so no floor moves, and sabotage stays unlikely (35%). The Serbian blast inquiry matters as a pattern but sits outside our scope.\n\nOn Kaliningrad, AFP counts at least 24 military flights in December, including ten An-124 runs, against six to nine a month before. Estonia's Herem sees no immediate threat. We read the airlift as delivery on Putin's 10 December pledge. It is consistent with ind-redeployment and A5's medium-term warning, not with attack preparation, so military pressure stays remote (3%).",
+    "change_my_mind": "A Romanian or Bulgarian death from a ship strike in territorial waters, or a drone hitting Romanian soil, would raise airspace and maritime odds. A ground build-up in Kaliningrad confirmed by Lithuania or Poland, rather than airlift alone, would raise military pressure.",
+    "competing_explanations": [
+      {
+        "subject": "Drone strikes on merchant ships near Sulina, 18 December",
+        "hypotheses": [
+          {
+            "label": "Campaign on Ukraine-bound shipping, spillover accepted",
+            "assessment": "Russia targets ships serving Izmail and Odesa and tolerates hits inside Romanian waters. This fits Moscow's claims of 'military cargo' and the Danube targeting pattern since October.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Deliberate pressure on Romania",
+            "assessment": "Strikes are timed to test Romanian and NATO responses. Possible, but the ships were bound for Ukrainian ports, and Moscow avoids striking Romanian targets directly.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Targeting error or lost guidance",
+            "assessment": "Three ships hit in one evening makes random error implausible.",
+            "estimate": {
+              "probability": 5,
+              "term": "remote",
+              "confidence": "moderate"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-043",
+      "probability": 97,
+      "note": "CBS reports Romania's Defence Ministry said an F-16 downed a drone that entered Romanian airspace on 19 December. We resolve once we open the ministry's text."
+    },
+    {
+      "id": "F-2026-039",
+      "probability": 90,
+      "note": "Poland announced charges on 21 December against four men in a GRU arson plot on a Gdańsk store of Ukrainian army equipment. The target may not be a company."
+    },
+    {
+      "id": "F-2026-036",
+      "probability": 2,
+      "note": "Due today. We found no vessel strike in the Gulf of Finland since 22 November. We resolve no once we open an official statement."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A4",
+      "text": null,
+      "reason": "Poland and Latvia expose a GRU arson network active from July to November, despite truce diplomacy and prisoner swaps."
+    }
+  ],
+  "taiwan": "The most direct effect is on counter-drone demand. Romania is getting allied jamming and gun-based systems because its F-16s are overstretched against cheap jet-powered drones. That adds European orders for the same short-range air-defence and counter-UAS capacity Taiwan is buying, though at a modest scale. The Sulina strikes also show how one-way drones can make a coastal sea lane dangerous for merchant ships and drive up insurance. That lesson bears on Taiwan's import-dependent energy supply in a blockade or quarantine. Europe's faster exposure of GRU proxy networks offers a model for countering sabotage by recruited locals, which Taiwan also faces.",
+  "next_72h": [
+    {
+      "date": "2026-12-24",
+      "event": "Russia's ordered halt to strikes across Ukraine begins for 24–26 December.",
+      "why": "This tests whether long-range drone traffic near Romania, Moldova and Poland, and the attacks on Black Sea shipping, actually pause."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "VDD sadarbībā ar Polijas partnerdienestu aizturējis biedrības \"Tavi draugi\" ēkas dedzinātājus (VDD, with Polish partner service, detains Tavi draugi arsonists, translated)",
+      "outlet": "State Security Service of Latvia (VDD)",
+      "category": "eu_gov_security",
+      "url": "https://vdd.gov.lv/aktualitates/jaunumi/vdd-sadarbiba-ar-polijas-partnerdienestu-aizturejis-biedribas-tavi-draugi-ekas-dedzinatajus",
+      "language": "lv",
+      "published_at": "2026-12-21",
+      "accessed_at": "2026-12-22T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/",
+      "language": "en",
+      "published_at": "2026-12-21T18:17:00+08:00",
+      "accessed_at": "2026-12-22T05:45:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Suspected Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+      "outlet": "LSM (English)",
+      "category": "eu_regional_press",
+      "url": "https://eng.lsm.lv/article/society/crime/21.12.2026-suspected-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/",
+      "language": "en",
+      "published_at": "2026-12-21T16:26:00+08:00",
+      "accessed_at": "2026-12-22T05:45:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Poland Foils Russian-Ordered Arson Plot in Gdansk",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/21/poland-foils-russian-ordered-arson-plot-in-gdansk-a812583",
+      "language": "en",
+      "published_at": "2026-12-21T18:53:00+08:00",
+      "accessed_at": "2026-12-22T05:45:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Poland foils Russian plot to set fire to tires destined for Ukrainian military vehicles",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/poland-foils-russian-plot-to-set-fire-to-tires-destined-for-ukrainian-military-vehicles/",
+      "language": "en",
+      "published_at": "2026-12-21T21:27:00+08:00",
+      "accessed_at": "2026-12-22T05:45:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+      "outlet": "CBS News",
+      "category": "intl_press",
+      "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+      "language": "en",
+      "published_at": "2026-12-20",
+      "accessed_at": "2026-12-22T05:50:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Romania Convenes Security Meeting After Drones Hit 3 Ships Near Sulina, Sybiha Blames Russia",
+      "outlet": "Kyiv Post",
+      "category": "ua_independent",
+      "url": "https://www.kyivpost.com/post/93445",
+      "language": "en",
+      "published_at": "2026-12-19",
+      "accessed_at": "2026-12-22T05:55:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "SUA reacționează după atacurile asupra navelor în zona canalului Sulina. „Trebuie să înceteze” (US reacts to attacks on ships near the Sulina canal: 'They must stop', translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/sua-reactioneaza-dupa-atacurile-asupra-navelor-in-zona-canalului-sulina-trebuie-sa-inceteze-4090071",
+      "language": "ro",
+      "published_at": "2026-12-22T00:15:00+08:00",
+      "accessed_at": "2026-12-22T05:45:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Atacurile cu drone rusești forțează reacția NATO: România a primit sisteme antidronă (Russian drone attacks force NATO response: Romania receives counter-drone systems, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/atacurile-cu-drone-rusesti-forteaza-reactia-nato-romania-a-primit-sisteme-antidrona-care-vor-fi-gata-de-actiune-in-ianuarie-4089903",
+      "language": "ro",
+      "published_at": "2026-12-21T22:56:00+08:00",
+      "accessed_at": "2026-12-22T05:45:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Страны НАТО развернули в Румынии комплексы противодействия БПЛА (NATO countries deploy counter-drone systems in Romania, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/412075",
+      "language": "ru",
+      "published_at": "2026-12-22T05:26:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Нанесены удары беспилотными летательными аппаратами по морским судам, задействованным в интересах ВСУ (Drone strikes on sea vessels serving the Ukrainian armed forces, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70161",
+      "language": "ru",
+      "published_at": "2026-12-21T23:58:00+08:00",
+      "accessed_at": "2026-12-22T06:00:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Ukrainian strikes bring traffic across the Crimean Bridge to a complete halt, with both road and rail links now out of service",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
+      "language": "en",
+      "published_at": "2026-12-21T22:23:00+08:00",
+      "accessed_at": "2026-12-22T06:00:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Сили оборони вивели з ладу залізничну частину Керченського мосту (Defence Forces disabled the Kerch Bridge rail section, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43250",
+      "language": "uk",
+      "published_at": "2026-12-22T02:00:00+08:00",
+      "accessed_at": "2026-12-22T06:00:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Zelensky approves new long-range strikes against Russia",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
+      "language": "en",
+      "published_at": "2026-12-22T03:43:00+08:00",
+      "accessed_at": "2026-12-22T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Нарада щодо наших далекобійних санкцій (Meeting on our long-range sanctions, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22324",
+      "language": "uk",
+      "published_at": "2026-12-22T02:05:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Defense minister: No immediate threat at border, but long-term risk grows",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610230474/defense-minister-no-immediate-threat-at-border-but-long-term-risk-grows",
+      "language": "en",
+      "published_at": "2026-12-21T15:16:00+08:00",
+      "accessed_at": "2026-12-22T05:55:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Moscova şi-a intensificat legăturile aeriene către Kaliningrad în decembrie (Moscow stepped up air links to Kaliningrad in December, translated)",
+      "outlet": "Digi24 (citing AFP)",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/moscova-si-a-intensificat-legaturile-aeriene-catre-kaliningrad-in-decembrie-cel-putin-10-curse-au-fost-facute-de-un-gigant-antonov-124-4090375",
+      "language": "ro",
+      "published_at": "2026-12-22T04:35:00+08:00",
+      "accessed_at": "2026-12-22T05:55:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "European officials fear Russia could attack NATO within weeks. Putin calls the warnings 'nonsense,' while NATO says it sees no signs of an impending attack",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/21/european-officials-fear-russia-could-attack-nato-within-weeks-putin-calls-the-warnings-nonsense-while-nato-says-it-sees-no-signs-of-an-impending-attack",
+      "language": "en",
+      "published_at": "2026-12-22T00:27:00+08:00",
+      "accessed_at": "2026-12-22T05:55:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Moscow calls U.S. intelligence claims of Russian involvement in Serbian explosives plant blasts an 'information attack on Russia-Serbia relations'",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-russia-serbia-relations",
+      "language": "en",
+      "published_at": "2026-12-22T00:58:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-21T21:08:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "EU says it's perturbed by reports linking Russia to Serbian explosion",
+      "outlet": "Politico Europe",
+      "category": "intl_press",
+      "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "language": "en",
+      "published_at": "2026-12-21T22:36:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Провів селектор. Передусім – Запоріжжя (Held a conference call. First of all, Zaporizhzhia, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22322",
+      "language": "uk",
+      "published_at": "2026-12-21T19:54:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-22T02:35:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Подразделения группировки войск «Север» установили контроль над населенным пунктом Курганное Харьковской области (North group of forces takes control of Kurgannoye, Kharkiv region, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70152",
+      "language": "ru",
+      "published_at": "2026-12-21T17:11:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "Оперативна інформація станом на 22:00 21.12.2026 (Operational update as of 22:00 on 21 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43251",
+      "language": "uk",
+      "published_at": "2026-12-22T04:06:00+08:00",
+      "accessed_at": "2026-12-22T05:40:00+08:00"
+    },
+    {
+      "id": "s26",
+      "title": "Romanian F-16s shoot down drone over Black Sea, three ships hit by drones off country's coast",
+      "outlet": "Romania Insider",
+      "category": "eu_regional_press",
+      "url": "https://www.romania-insider.com/society/romanian-f-16s-shoot-down-drone-black-sea-three",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2026-12-22T05:50:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-22T05:44:34+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 8.7
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 2
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.7
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1740,
+    "source_count": 26,
+    "source_category_count": 8
+  }
+}
