@@ -1,0 +1,875 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "window": {
+    "start": "2026-12-22T05:30:00+08:00",
+    "end": "2026-12-23T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-23T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Germany holds two Latvians over arson plot on drone-parts maker; Polish president vetoes sanctions bill; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new European incident. Police in Baden-Württemberg arrested two Latvian men over a planned arson attack on a firm that makes drone parts used in Ukraine. Officials have not named Russia, so we hold the case unlogged. Poland's president vetoed a bill to tighten enforcement of Russia sanctions. Russia's Defence Ministry claims another drone strike on a cargo ship at Chornomorsk. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s8"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The computed rung rests on the 15 December balloon shoot-down over Romania (INC-2026-0121). We log no new incident. Russia's strikes on Danube and Odesa shipping and its proxy sabotage keep a deadly incident unlikely (35%) but not remote."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident logged in 30 days against a baseline of 8.7 a month, and none serious in 12 months. We found no incursion in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a baseline of 1.7 a month, and one serious in 12 months. The German plot fits the pattern of foiled proxy arson attacks and does not change the odds.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Nine serious incidents in 12 months, all on the Black Sea. Russia claims a new ship strike at Chornomorsk, and Romania's new counter-drone kit is not operational until January. Unchanged.",
+        "source_ids": [
+          "s8",
+          "s5"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incident logged in 30 days, against a baseline of zero, and none serious in 12 months. Nothing new in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "One incident in 30 days (the Kaliningrad build-up) and no border crossing since 2022. Moscow's rhetoric about Russian speakers in the Baltics is routine. Unchanged.",
+        "source_ids": [
+          "s10"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "One plant-safety event in 30 days against a baseline of 0.3 a month. The only nuclear item is a Russian claim that a Zaporizhzhia plant worker was injured. Unchanged.",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a baseline of 0.3 a month. Poland's sanctions veto comes from domestic politics, not a Russian operation. Unchanged.",
+        "source_ids": [
+          "s3"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. Two active strategic indicators name Lithuania: the Kaliningrad build-up and Russian pretext narratives.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because the active indicators ind-redeployment and ind-pretext name Latvia. Russia's Foreign Ministry again cited Russian speakers in the Baltics.",
+        "source_ids": [
+          "s10"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Held at 4 because active strategic indicators name Estonia, including Moscow's November warning of 'open war' and the Kaliningrad build-up.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1. The active indicator ind-redeployment names Finland, and no incident has been logged in 30 days.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2. Russian strike routes near Odesa keep drones crossing Moldova, as on 15 December, and those crossings are not yet logged.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "DE",
+        "score": 2,
+        "previous_score": null,
+        "reason": "Police foiled an arson plot on a drone-parts maker supplying Ukraine. It is not logged because no official has yet named a Russian link.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Germany holds two Latvians over planned arson on drone-parts maker supplying Ukraine",
+      "summary": "Two Latvian nationals, aged 26 and 34, are held in Baden-Württemberg on suspicion of preparing a terrorist offence. Police say they stashed Molotov-cocktail materials near a firm making drone components used in Ukraine. The state criminal police reportedly have not ruled out commissioners in Russia.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Polish president vetoes bill to tighten Russia sanctions enforcement",
+      "summary": "President Karol Nawrocki vetoed a bill that set penalties of up to 12 years for sanctions evasion and allowed sanctions on those who aid foreign information manipulation. He cited risks to free speech and media. Interior Minister Kierwiński said Nawrocki had 'sided with those who illegally support Russia'. Tusk said he could not understand the veto.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Estonia rejects Kushner security-architecture push: 'NATO, not Putin' decides basing",
+      "summary": "Politico reports that US envoy Jared Kushner tied US guarantees for Ukraine to a new European security arrangement with Russia. Estonia's foreign minister Margus Tsahkna said he had seen no ultimatum, and that NATO alone decides where its forces are based. He said Russia is pushing Putin's 2021 demands. Kaja Kallas called a debate over Europe's security architecture Estonia's biggest risk in 2027.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s4",
+        "s17"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Russia claims drone strike on cargo ship at Chornomorsk; Romania's new counter-drone kit is not yet operational",
+      "summary": "Russia's Defence Ministry claims its drones hit a dry-cargo ship in Chornomorsk port, along with a Kremenchuk bridge and a Kharkiv substation. Reuters, via Meduza, reports that allies have sent Romania drone-interception and jamming equipment, due to be operational in January. Reuters counts 18 ships attacked off Romania and Bulgaria since October.",
+      "category": "maritime",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims the ship 'delivered military cargo' for Ukraine's armed forces (translated).",
+      "source_ids": [
+        "s8",
+        "s5"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Jet-powered drones hit Kyiv; Zelensky says Russia aims to split Zaporizhzhia by cutting its bridges",
+      "summary": "Kyiv city authorities said jet-powered Russian drones injured three people on the evening of 22 December. Zelensky said Russia wants to 'make two Zaporizhzhias' by destroying the city's bridges (translated). As the window closed, Ukraine's Air Force was tracking ballistic missiles and jet drones toward Kyiv, and Tu-22M3 bombers at launch lines.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says its strikes hit energy, transport and port infrastructure used by Ukraine's armed forces.",
+      "source_ids": [
+        "s7",
+        "s13",
+        "s18"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Ukraine fires domestic FP-7 ballistic missile; hits bridges linking Crimea to the mainland",
+      "summary": "Ukraine's General Staff posted that the domestic FP-7 ballistic missile was used successfully against a Russian military target for the first time. Fire Point says it struck a command post in occupied Kherson region. HUR says drones disabled the Henichesk road bridge to the Arabat Spit, and the General Staff says the Syvash bridge was also hit.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0118",
+        "STR-2026-0119"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Russia-installed Kherson official Vladimir Saldo, as reported by Meduza, confirmed a drone attack on the Henichesk bridge.",
+      "source_ids": [
+        "s11",
+        "s6",
+        "s16"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "Russian Foreign Ministry names Russian speakers in the Baltics and Moldova a priority",
+      "summary": "Deputy Foreign Minister Dmitry Lyubinsky told Russian NGOs and religious groups that violations of the rights of 'Russian and Russian-speaking citizens' in Ukraine, the Baltic states and Moldova are a priority topic (translated). The language is routine, but it is the kind of official narrative ind-pretext tracks.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Moscow says Western states use human rights as 'a tool' for 'sweeping accusations' against Russia (translated).",
+      "source_ids": [
+        "s10"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims it captured Malakhove (Kharkiv region) and Starokasianivske (Dnipropetrovsk region). Ukraine's General Staff counted 88 clashes on 22 December. Neither side reports a breakthrough.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s14",
+        "s15",
+        "s13"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine says it used the domestic FP-7 ballistic missile successfully for the first time, and hit the Henichesk and Syvash bridges into Crimea. Russia's Defence Ministry claims 94 Ukrainian drones were downed during the day.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s11",
+        "s16",
+        "s19"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Jet-powered drones injured three people in Kyiv on the evening of 22 December. Russia claims strikes on a Kremenchuk bridge, a Kharkiv substation and a ship at Chornomorsk. A ballistic and drone raid on Kyiv was under way as the window closed.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s7",
+        "s8",
+        "s18"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Zelensky spoke with Trump, thanked him for an air-defence decision, and said about 700 more Ukrainians could return in coming exchanges. Estonia pushed back on reports that Kushner tied US guarantees for Ukraine to a European security deal with Russia.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s12",
+        "s6",
+        "s4"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "German police foiled a planned arson attack on a Baden-Württemberg drone-parts maker supplying Ukraine and hold two Latvian men. Officials have not attributed the plot.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Russia claims a drone hit a dry-cargo ship at Chornomorsk. The captain of the tanker Oris Sofi, struck near Sulina on 18 December, is still missing. Allied counter-drone kit sent to Romania is expected to be operational in January.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s8",
+        "s5",
+        "s20"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Russia's deputy foreign minister named the rights of Russian speakers in the Baltic states and Moldova a priority topic. We found no new exercise, build-up or border probe near NATO in the window.",
+      "development_ids": [
+        "d7"
+      ],
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Russia's Foreign Ministry, reposting the Zaporizhzhia plant's channel, claims a Ukrainian quadcopter injured a plant contractor's driver on the road from the station. We found no IAEA comment, and the claim is unverified.",
+      "development_ids": [],
+      "source_ids": [
+        "s9"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Polish President Nawrocki vetoed the government's sanctions-enforcement bill, citing free speech. Tusk's ministers say the veto helps Russia. It slows new Polish tools against influence networks before the autumn election.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Allies are sending Romania counter-drone and jamming equipment, and a Romanian source says allies asked 'tell us what else you need'. Zelensky said Gripens arrive early next year and that US interceptors are expected soon.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s5",
+        "s12",
+        "s6"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0118",
+      "date": "2026-12-21",
+      "target_name": "Henichesk road bridge to the Arabat Spit",
+      "target_type": "logistics_rail",
+      "region": "Kherson Oblast (occupied)",
+      "occupied_territory": true,
+      "lat": 46.17,
+      "lon": 34.82,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "HUR says its drones disabled a road bridge near occupied Henichesk that Russian forces use to move weapons, equipment and fuel to Crimea. Meduza reports that Russia-installed official Vladimir Saldo confirmed the overnight attack. We opened no Russian official text.",
+      "sources": [
+        {
+          "title": "Ukrainian intelligence drones hit bridge used by Russian forces near occupied Henichesk – video",
+          "outlet": "Ukrainska Pravda",
+          "category": "ua_independent",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068963/",
+          "published_at": "2026-12-23T00:33:00+08:00"
+        },
+        {
+          "title": "Ukraine's military attacks bridge connecting Crimea to occupied part of Kherson region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/22/ukraine-s-military-attacks-bridge-connecting-crimea-to-occupied-part-of-kherson-region",
+          "published_at": "2026-12-22T16:33:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-23",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0119",
+      "date": "2026-12-22",
+      "target_name": "Russian command post and drone-unit site, occupied Kherson region",
+      "target_type": "military_hq",
+      "region": "Kherson Oblast (occupied)",
+      "occupied_territory": true,
+      "lat": null,
+      "lon": null,
+      "distance_km": 50,
+      "weapon": "missile",
+      "weapon_detail": "FP-7 ballistic missile (Fire Point)",
+      "western_weapon": false,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff posted that the domestic FP-7 ballistic missile scored its first fully successful hit on a Russian military target. Fire Point says it struck a command post and a drone unit's site in occupied Kherson region, about 50 km from the front, according to the Kyiv Independent.",
+      "sources": [
+        {
+          "title": "Українська FP-7 – наша балістична ракета – сьогодні була застосована проти російської військової цілі (Ukraine's FP-7 ballistic missile used today against a Russian military target, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43255",
+          "published_at": "2026-12-22T17:01:00+08:00"
+        },
+        {
+          "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+          "published_at": "2026-12-22T17:04:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-23",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion dated inside the window. A pack item about NATO jets downing a drone over eastern Latvia turned out to be LSM's article from 8 June. The computed rung rests on the 15 December balloon shoot-down over Romania (INC-2026-0121).\n\nThe main European signal is covert. Ukrainska Pravda and the Kyiv Independent report that two Latvian nationals, aged 26 and 34, are held in Baden-Württemberg on suspicion of preparing a terrorist offence. Police had found Molotov-cocktail materials near a firm that makes drone components used in Ukraine. Interior Minister Hagel said the organisers would be pursued 'regardless of which country they are in'. The state criminal police have reportedly not ruled out commissioners in Russia. We hold the case unlogged until an official raises a Russian link in a text we can open. The pattern matches the Threod, Riga and Gdańsk cases: foreign nationals recruited, short-notice entry, a target that supplies Ukraine. We assess it is likely (60%) a Russian proxy operation. It fits A4, and sabotage stays unlikely (35%).\n\nIn Poland, President Nawrocki vetoed the government's sanctions-enforcement bill. Tusk and Interior Minister Kierwiński said the veto helps Russia. We read it as a clash between president and government, not a Russian operation, so political pressure stays highly unlikely (10%). It does delay Polish tools against influence networks before next autumn's election.\n\nEstonia's foreign minister said NATO, not Putin, decides where allied forces are based. He was responding to a Politico report that Kushner tied US guarantees for Ukraine to a European security deal with Russia. The same day, Russia's Foreign Ministry named the rights of Russian speakers in the Baltic states and Moldova a priority. This keeps ind-pretext active but adds no new threat language. A2 holds, though the debate tests it.\n\nAt sea, Russia's Defence Ministry claims a drone hit a cargo ship at Chornomorsk. Romania's new counter-drone kit will not be operational until January, so maritime odds stay likely (75%). The holiday truce windows may pause the campaign only briefly.",
+    "change_my_mind": "German officials naming Russian intelligence in the Baden-Württemberg plot would confirm the proxy campaign is reaching German defence suppliers. A deadly drone hit in Romanian waters, or a confirmed Kushner demand on Baltic basing, would raise our odds.",
+    "competing_explanations": [
+      {
+        "subject": "Baden-Württemberg arson plot on a drone-parts maker",
+        "hypotheses": [
+          {
+            "label": "Russian intelligence used hired proxies",
+            "assessment": "This matches GRU-linked plots on Threod, Skyeton and Gdańsk: Latvian recruits, short-notice travel, and a firm supplying Ukraine. Officials have not yet confirmed it.",
+            "estimate": {
+              "probability": 60,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Ideological or other non-state actors",
+            "assessment": "Activists have attacked arms firms in Baden-Württemberg, as at Elbit in Ulm. But foreign recruits entering just before the attack fits that pattern less well.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Unrelated criminal motive",
+            "assessment": "A commercial or personal dispute is possible, but police treat it as preparation of a terrorist offence.",
+            "estimate": {
+              "probability": 10,
+              "term": "highly_unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-039",
+      "probability": 95,
+      "note": "Germany arrested two Latvians over an arson plot on a drone-parts maker supplying Ukraine. Police have not ruled out commissioners in Russia, but no official link yet."
+    },
+    {
+      "id": "F-2026-024",
+      "probability": 25,
+      "note": "Tsahkna says Russia is pushing Putin's 2021 demands, but no allied official has confirmed a Finland or Baltic-bases demand. Nine days remain."
+    },
+    {
+      "id": "F-2026-036",
+      "probability": 1,
+      "note": "Past due. We found no Gulf of Finland vessel strike since 22 November. We resolve no once we open an official statement."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A4",
+      "text": null,
+      "reason": "A new foiled arson plot against a Ukraine-supplying drone-parts maker in Germany fits the continuing covert campaign, whatever happens in diplomacy."
+    }
+  ],
+  "taiwan": "The most direct link is air-defence supply. Zelensky thanked Trump for an air-defence decision and said US interceptors are expected soon. Every Patriot-class interceptor sent to Ukraine competes with Taiwan's own delivery backlog, a small but cumulative drag. Allies are also rushing counter-drone and jamming kit to Romania to protect merchant shipping from cheap drones. That is a direct lesson for Taiwan's ports and sea lanes in a blockade. Ukraine's first successful use of the domestic FP-7 ballistic missile shows a mid-sized state can build its own long-range strike capacity under fire. That bears on Taiwan's own missile programmes. Russia's Defence Minister opened a monument to Russian–North Korean 'combat brotherhood' in Kursk. Paired with Kim Jong Un's call to expand nuclear forces in 2027, it underlines deepening Pyongyang–Moscow military ties in Taiwan's region.",
+  "next_72h": [
+    {
+      "date": "2026-12-24",
+      "event": "The first of Russia's ordered holiday truce windows is due to begin.",
+      "why": "This tests whether Russia pauses its long-range strikes and its campaign against Odesa and Danube shipping."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Possible statement from German prosecutors on who commissioned the Baden-Württemberg arson plot.",
+      "why": "An official Russian link would let us log the incident."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Germany arrests 2 Latvian nationals on suspicion of planning arson attack on defense company",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/",
+      "language": "en",
+      "published_at": "2026-12-23T01:22:00+08:00",
+      "accessed_at": "2026-12-23T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "German defence company targeted in arson plot makes drone parts for Ukraine",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068952/",
+      "language": "en",
+      "published_at": "2026-12-22T23:39:00+08:00",
+      "accessed_at": "2026-12-23T06:05:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Polish president vetoes bill on Russia sanctions citing threat to free speech",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/",
+      "language": "en",
+      "published_at": "2026-12-22T20:46:00+08:00",
+      "accessed_at": "2026-12-23T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Foreign minister: NATO, not Putin, says where NATO forces get stationed",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610231686/foreign-minister-nato-not-putin-says-where-nato-forces-get-stationed",
+      "language": "en",
+      "published_at": "2026-12-22T20:47:00+08:00",
+      "accessed_at": "2026-12-23T06:03:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "NATO sends drone-interception equipment to Romania as Black Sea attacks mount",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
+      "language": "en",
+      "published_at": "2026-12-22T23:20:00+08:00",
+      "accessed_at": "2026-12-23T06:03:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
+      "language": "en",
+      "published_at": "2026-12-23T03:08:00+08:00",
+      "accessed_at": "2026-12-23T06:03:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Russian evening drone attack on Kyiv injures 3, residents rescued from building",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-evening-drone-attack-on-kyiv-injures-3-residents-rescued-from-building/",
+      "language": "en",
+      "published_at": "2026-12-23T02:23:00+08:00",
+      "accessed_at": "2026-12-23T06:05:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Нанесены удары по объектам энергетики, портовой инфраструктуры и морским судам (Strikes on energy and port infrastructure and vessels, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70194",
+      "language": "ru",
+      "published_at": "2026-12-22T23:07:00+08:00",
+      "accessed_at": "2026-12-23T06:05:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "В Энергодаре при атаке беспилотника ВСУ ранен работник Запорожской АЭС (Zaporizhzhia NPP worker injured in Ukrainian drone attack in Enerhodar, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98712",
+      "language": "ru",
+      "published_at": "2026-12-23T00:02:00+08:00",
+      "accessed_at": "2026-12-23T06:03:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Выступление заместителя Министра иностранных дел России Д.Е.Любинского (Speech by Deputy Foreign Minister Lyubinsky, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98717",
+      "language": "ru",
+      "published_at": "2026-12-23T03:03:00+08:00",
+      "accessed_at": "2026-12-23T06:05:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Українська FP-7 – наша балістична ракета – сьогодні була застосована проти російської військової цілі (Ukraine's FP-7 ballistic missile used today against a Russian military target, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43255",
+      "language": "uk",
+      "published_at": "2026-12-22T17:01:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Говорив із Президентом Трампом (I spoke with President Trump, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22339",
+      "language": "uk",
+      "published_at": "2026-12-22T22:53:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Ворог хоче зробити два Запоріжжя (The enemy wants to make two Zaporizhzhias, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22343",
+      "language": "uk",
+      "published_at": "2026-12-23T02:00:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Подразделения группировки войск «Север» установили контроль над населенным пунктом Малахово Харьковской области (Sever group takes control of Malakhove, Kharkiv region, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70187",
+      "language": "ru",
+      "published_at": "2026-12-22T17:26:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Оперативна інформація станом на 22:00 22.12.2026 щодо відбиття російського вторгнення (Operational update as of 22:00 on 22 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43258",
+      "language": "uk",
+      "published_at": "2026-12-23T04:01:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Ukraine's military attacks bridge connecting Crimea to occupied part of Kherson region",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/22/ukraine-s-military-attacks-bridge-connecting-crimea-to-occupied-part-of-kherson-region",
+      "language": "en",
+      "published_at": "2026-12-22T16:33:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Kaja Kallas: Debate over European security architecture poses biggest risk",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610231359/kaja-kallas-debate-over-european-security-architecture-poses-biggest-risk",
+      "language": "en",
+      "published_at": "2026-12-22T15:29:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Балістична ракета на Київ (Ballistic missile toward Kyiv, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/107139",
+      "language": "uk",
+      "published_at": "2026-12-23T04:53:00+08:00",
+      "accessed_at": "2026-12-23T06:06:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "За день над регионами РФ уничтожены 94 украинских БПЛА, сообщает Минобороны (94 Ukrainian drones destroyed over Russian regions during the day, Defence Ministry says, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/412247",
+      "language": "ru",
+      "published_at": "2026-12-23T01:21:00+08:00",
+      "accessed_at": "2026-12-23T06:08:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Captain missing after drones strike three merchant ships in Black Sea",
+      "outlet": "Euronews",
+      "category": "intl_press",
+      "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+      "language": "en",
+      "published_at": "2026-12-19",
+      "accessed_at": "2026-12-23T06:07:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-23T05:43:16+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 1,
+        "baseline_monthly": 8.7
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.7
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1972,
+    "source_count": 20,
+    "source_category_count": 7
+  }
+}

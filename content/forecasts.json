@@ -807,6 +807,11 @@
           "date": "2026-12-15",
           "probability": 35,
           "note": "Kagan in The Atlantic reports a Russian document demanding Finland leave NATO, but no allied government has confirmed it on the record. Unchanged."
+        },
+        {
+          "date": "2026-12-23",
+          "probability": 25,
+          "note": "Tsahkna says Russia is pushing Putin's 2021 demands, but no allied official has confirmed a Finland or Baltic-bases demand. Nine days remain."
         }
       ],
       "status": "open",
@@ -1178,6 +1183,11 @@
           "date": "2026-12-22",
           "probability": 2,
           "note": "Due today. We found no vessel strike in the Gulf of Finland since 22 November. We resolve no once we open an official statement."
+        },
+        {
+          "date": "2026-12-23",
+          "probability": 1,
+          "note": "Past due. We found no Gulf of Finland vessel strike since 22 November. We resolve no once we open an official statement."
         }
       ],
       "status": "open",
@@ -1246,6 +1256,11 @@
           "date": "2026-12-22",
           "probability": 90,
           "note": "Poland announced charges on 21 December against four men in a GRU arson plot on a Gdańsk store of Ukrainian army equipment. The target may not be a company."
+        },
+        {
+          "date": "2026-12-23",
+          "probability": 95,
+          "note": "Germany arrested two Latvians over an arson plot on a drone-parts maker supplying Ukraine. Police have not ruled out commissioners in Russia, but no official link yet."
         }
       ],
       "status": "open",

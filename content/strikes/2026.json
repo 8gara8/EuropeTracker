@@ -4127,6 +4127,80 @@
       "seed": false,
       "added": "2026-12-17",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0118",
+      "date": "2026-12-21",
+      "target_name": "Henichesk road bridge to the Arabat Spit",
+      "target_type": "logistics_rail",
+      "region": "Kherson Oblast (occupied)",
+      "occupied_territory": true,
+      "lat": 46.17,
+      "lon": 34.82,
+      "distance_km": null,
+      "weapon": "drone",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "HUR says its drones disabled a road bridge near occupied Henichesk that Russian forces use to move weapons, equipment and fuel to Crimea. Meduza reports that Russia-installed official Vladimir Saldo confirmed the overnight attack. We opened no Russian official text.",
+      "sources": [
+        {
+          "title": "Ukrainian intelligence drones hit bridge used by Russian forces near occupied Henichesk – video",
+          "outlet": "Ukrainska Pravda",
+          "category": "ua_independent",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068963/",
+          "published_at": "2026-12-23T00:33:00+08:00"
+        },
+        {
+          "title": "Ukraine's military attacks bridge connecting Crimea to occupied part of Kherson region",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/22/ukraine-s-military-attacks-bridge-connecting-crimea-to-occupied-part-of-kherson-region",
+          "published_at": "2026-12-22T16:33:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-23",
+      "updated": null
+    },
+    {
+      "id": "STR-2026-0119",
+      "date": "2026-12-22",
+      "target_name": "Russian command post and drone-unit site, occupied Kherson region",
+      "target_type": "military_hq",
+      "region": "Kherson Oblast (occupied)",
+      "occupied_territory": true,
+      "lat": null,
+      "lon": null,
+      "distance_km": 50,
+      "weapon": "missile",
+      "weapon_detail": "FP-7 ballistic missile (Fire Point)",
+      "western_weapon": false,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff posted that the domestic FP-7 ballistic missile scored its first fully successful hit on a Russian military target. Fire Point says it struck a command post and a drone unit's site in occupied Kherson region, about 50 km from the front, according to the Kyiv Independent.",
+      "sources": [
+        {
+          "title": "Українська FP-7 – наша балістична ракета – сьогодні була застосована проти російської військової цілі (Ukraine's FP-7 ballistic missile used today against a Russian military target, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43255",
+          "published_at": "2026-12-22T17:01:00+08:00"
+        },
+        {
+          "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+          "published_at": "2026-12-22T17:04:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-23",
+      "updated": null
     }
   ]
 }
