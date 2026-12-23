@@ -812,6 +812,11 @@
           "date": "2026-12-23",
           "probability": 25,
           "note": "Tsahkna says Russia is pushing Putin's 2021 demands, but no allied official has confirmed a Finland or Baltic-bases demand. Nine days remain."
+        },
+        {
+          "date": "2026-12-24",
+          "probability": 20,
+          "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Eight days remain."
         }
       ],
       "status": "open",

@@ -1,0 +1,827 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "window": {
+    "start": "2026-12-23T05:30:00+08:00",
+    "end": "2026-12-24T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-24T06:16:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Finnish Hornet downs unmanned object that crossed from Russia; Russia's mass strike precedes Christmas truce; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log one new incident. Finland's Air Force says a Hornet shot down an unmanned object near Pyhäjärvi at about 11:55 on 23 December. Radar had tracked it crossing the eastern border from Russia at 11:18. Officials have named neither its type nor its owner. Zelensky says Russia fired 76 missiles and more than 240 drones before a 48-hour Christmas truce began at 23:01 Kyiv time. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s3",
+    "s9",
+    "s12"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the Romanian balloon shoot-down (INC-2026-0121) and now the Finnish shoot-down (INC-2026-0123). Neither caused harm. No death on NATO soil has been caused by Russian munitions in 12 months. The truce may briefly thin border-area raids, so next-rung odds hold at unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: two incidents in 30 days, including today's, against an 8.7-a-month baseline. No serious incident in 12 months. The Pyhäjärvi object was unmanned and hurt no one. Held at 20.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: one incident in 30 days against 1.7 a month, and one serious incident in 12 months. The NYT's Serbian GRU-drone report is out of scope. It suggests a more lethal method, but adds no in-scope case. Held.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: nine serious incidents in 12 months, mostly Black Sea ship strikes. Russia claims another hit on a Chornomorsk-bound ship. The truce pauses strikes for only 48 hours. Held at 75.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base: no logged incident in 30 days and none serious in 12 months; 0.2 a month since 2022. Nothing new in the window. Held.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base: no Russian force has crossed a NATO border since 2022. The Kaliningrad build-up continues. Romania's president says allied assessments see a conventional attack as very unlikely. Held.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base: one plant-safety event in 30 days, and none serious since 2022. We opened no new IAEA text in the window. Held.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: no logged incident in 30 days, at 0.3 a month. Russia's UN claim that Romania has lost its neutrality is pressure without a blocked decision. Held.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Held one above the floor of 2 because of the Kaliningrad build-up (INC-2026-0120) and the active redeployment and pretext indicators that name Lithuania.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Held above the floor of 1 because the active strategic indicators on Russian redeployment and pretext narratives name Latvia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Held above the floor of 1 because the active redeployment and pretext indicators name Estonia, including Russia's 'open war' warning to Tallinn.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 2,
+        "reason": "Finnish Hornets shot down an unmanned object that crossed the eastern border on 23 December (INC-2026-0123, rung 3). That lifts Finland's floor to 3.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Held one above the floor of 2 because drone crossings during Russian strikes on Odesa recur. Moldova's ministry was reported to have recorded an entry on 15 December.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Finnish Hornet shoots down unmanned object that crossed the eastern border from Russia",
+      "summary": "Finland's Air Force says radar tracked a single object crossing the eastern border at 11:18 on 23 December. Fire was ordered at 11:43, and Hornets downed the object near Pyhäjärvi at about 11:55, away from populated areas. Defence Minister Häkkänen authorised the use of force. The Border Guard is investigating a suspected violation and has contacted Russia's border service. Officials have named neither the object's type nor its owner.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0123"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 1,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Russia's mass missile and drone strike kills at least 19 in Ukraine before the truce",
+      "summary": "Zelensky said Russia launched six waves: 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 strike drones. Ukrainska Pravda reports 33 Kh-101s and 201 drones downed or jammed. The Guardian, citing Ukrainian authorities, reports at least 19 killed. Kyiv lost power, heating and water in parts of the city.",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims it hit energy and transport sites serving Ukraine's forces, including two Kyiv bridges, the Kyiv hydro plant and a cargo ship bound for Chornomorsk.",
+      "source_ids": [
+        "s9",
+        "s11",
+        "s12",
+        "s6"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "First 48-hour Christmas truce takes effect at 23:01 Kyiv time",
+      "summary": "Russia's Defence Ministry ordered a halt along the whole line of contact and on deep strikes from 00:01 Moscow time on 24 December to 00:01 on 26 December. Ukraine's General Staff said its forces will strictly observe the truce. The Kyiv Independent reports this is the first of three US-brokered 48-hour windows, with the others over New Year and Orthodox Christmas.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The Defence Ministry warns that if Ukraine violates the regime, Russian forces will give \"an adequate response\" (translated).",
+      "source_ids": [
+        "s5",
+        "s8",
+        "s10"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Russia reports first Ukrainian missile downed over Leningrad region",
+      "summary": "Meduza reports the Leningrad governor's press secretary told Fontanka that air defences shot down a Ukrainian missile over Lake Ladoga on 23 December. He called it the first in the region since the war began. The region's first missile alert led Pulkovo airport to reschedule 22 flights. The same morning, the Finnish object crossed into Finland.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The governor's office presents it as a successful interception of a Ukrainian missile, per Meduza.",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "NYT: Western officials suspect a GRU-linked drone attack caused Serbia's Prva Iskra blasts",
+      "summary": "Meduza, citing the New York Times, reports that Western intelligence services believe armed drones caused this month's explosions at the Prva Iskra plant in Barič. The explosions killed 20 people. The preliminary evidence points to the GRU. Serbia, outside our scope, has not commented. NATO's Rutte urged allies to answer Russian sabotage with more support for Ukraine.",
+      "category": "sabotage",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Moscow denies any connection to the explosions, according to Meduza.",
+      "source_ids": [
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Romania's president rejects Russian UN claim that Romania is no longer neutral",
+      "summary": "President Nicușor Dan said Romania will reply within days to a Russian document at the UN arguing that Romania's military support for Ukraine ends its neutrality. He said Russia distorts international law. Dan said NATO and EU assessments expect Russia to escalate through sabotage, cyberattacks and disinformation, and that conventional war with a NATO state is \"very, very unlikely\" (translated).",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's UN document, as Dan describes it, casts Romania as a party that can no longer claim neutrality because of its aid to Ukraine.",
+      "source_ids": [
+        "s13"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Russia reports downing its first Ukrainian missile over Leningrad region, above Lake Ladoga, and Pulkovo rescheduled 22 flights. Russia's Defence Ministry claims 207 Ukrainian drones intercepted in daytime on 23 December. We log no new strike: we opened no Ukrainian claim of a named target in the window.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s4",
+        "s7"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Zelensky reports 36 ballistic missiles, 40 cruise or air-launched missiles and more than 240 drones in six waves. At least 19 people were killed. Kyiv's power, heat and water were cut. Russia says it hit Kyiv bridges and hydro plants.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s9",
+        "s11",
+        "s12",
+        "s6"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "The first of three US-brokered 48-hour truces began at 23:01 Kyiv time on 23 December. Russia's Defence Ministry ordered a halt to front-line fire and deep strikes until 00:01 Moscow time on 26 December. Ukraine's General Staff pledged compliance.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s5",
+        "s8",
+        "s10"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "A Finnish Hornet downed an unmanned object near Pyhäjärvi after it crossed the eastern border. We log it as INC-2026-0123. Searches for Poland, the Baltic states, Romania and Moldova found no incursion dated inside the window.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "The NYT reports Western officials suspect a GRU-linked drone attack caused the deadly Prva Iskra blasts in Serbia, which is outside our scope. Rutte urged allies to answer sabotage with more aid to Ukraine. We found no new in-scope arrest or attribution.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims it hit a dry-cargo ship bound for Chornomorsk on 23 December. We found no strike in Romanian or Bulgarian waters inside the window.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "President Dan said Romania will answer within days a Russian UN document arguing that Romania's aid to Ukraine ends its neutrality. He called the claim a distortion of international law.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s13"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Ukrainska Pravda reports Poland's Border Guard signed a deal worth over €45 million for drone detection along its borders with Russia, Belarus and Ukraine. The EU announced third-country alignment with its 14 December sanctions on Russia's destabilising activities.",
+      "development_ids": [],
+      "source_ids": [
+        "s16",
+        "s17"
+      ]
+    }
+  ],
+  "incidents_new": [
+    {
+      "id": "INC-2026-0123",
+      "date": "2026-12-23",
+      "date_precision": "day",
+      "location_country": "FI",
+      "affected": [
+        "FI"
+      ],
+      "location": "Havukkamäki, Pyhäjärvi (North Ostrobothnia), about 20 km NE of Pihtipudas",
+      "sea": null,
+      "pathway": "airspace",
+      "type": "shootdown",
+      "rung": 3,
+      "serious": false,
+      "summary": "Radar tracked a single unmanned object crossing Finland's eastern border at 11:18. The Air Force commander ordered fire at 11:43, and F/A-18 Hornets downed it at about 11:55 away from populated areas. Officials say it was likely a drone or missile; they have named neither type nor owner. Police are searching for debris, and no one was hurt.",
+      "attribution": 1,
+      "attribution_note": "No official has named an origin beyond the eastern-border crossing. The Border Guard opened an inquiry and contacted Russia's border service. The Air Force release, seen in search results, calls it a likely UAV.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ohjuksesta (What we know now about the drone or missile shot down in Pyhäjärvi, translated)",
+          "outlet": "Yle",
+          "category": "eu_regional_press",
+          "url": "https://yle.fi/a/74-20263933",
+          "published_at": "2026-12-23T18:25:00+02:00"
+        },
+        {
+          "title": "Finland shoots down probable drone suspected of violating Finnish airspace",
+          "outlet": "Yle News",
+          "category": "eu_regional_press",
+          "url": "https://yle.fi/a/74-20263893",
+          "published_at": "2026-12-23T13:51:00+02:00"
+        },
+        {
+          "title": "Finland's air force says it shot down unmanned object that crossed from Russia",
+          "outlet": "France 24 (AFP)",
+          "category": "intl_press",
+          "url": "https://www.france24.com/en/live-news/20261223-finland-s-air-force-says-it-shot-down-suspected-drone",
+          "published_at": "2026-12-23"
+        },
+        {
+          "title": "Air Force engaged a target in Finnish airspace",
+          "outlet": "Finnish Air Force (Ilmavoimat)",
+          "category": "eu_gov_security",
+          "url": "https://ilmavoimat.fi/en/-/air-force-engaged-a-target-in-finnish-airspace",
+          "published_at": "2026-12-23"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-24",
+      "updated": null
+    }
+  ],
+  "incident_updates": [],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log one new incident, INC-2026-0123. Searches covering Poland, Lithuania, Latvia, Estonia, Romania and Moldova found no incursion dated inside the window. We could not match pack leads on a drone falling in Moldova or on Polish jets intercepting an Su-24MR to any report dated in the window, so we do not log them.\n\nFinland's Air Force says radar tracked one object crossing the eastern border at 11:18 on 23 December. Commander Timo Herranen ordered fire at 11:43, and Hornets downed it near Pyhäjärvi at about 11:55. Defence Minister Häkkänen called it a suspected violation of territorial sovereignty. Officials have named neither type nor owner, so attribution stays at 1. Our rules log every allied shoot-down, so the incident sits at rung 3 and lifts Finland's floor to 3.\n\nThe object's origin is the key open question. That morning Leningrad region had its first missile alert, and officials say a Ukrainian missile was downed over Lake Ladoga. In March, Ukrainian drones knocked off course by Russian jamming crashed in Finland, and Kyiv apologised. We assess it is likely (60%) that this object was a diverted Ukrainian drone, and unlikely (30%) that it was Russian. Either way, Finland's first live engagement in decades shows a lower threshold for firing. The episode fits A3.\n\nZelensky says Russia fired 76 missiles and more than 240 drones before the truce, killing at least 19 people. Russia's Defence Ministry ordered a halt until 00:01 Moscow time on 26 December and threatened \"an adequate response\" to violations (translated). We expect fewer drone tracks near the Romanian, Moldovan and Polish borders for 48 hours. A5's medium-term warning stands.\n\nThe New York Times reports that a GRU-linked drone attack may have caused the blasts at Serbia's Prva Iskra plant, which killed 20. Serbia is outside our scope, but if confirmed the case would show a more lethal method that could be used in Europe. It fits A4. Romania's President Dan rejected Russia's UN claim that Romania is no longer neutral.",
+    "change_my_mind": "If Finland identifies the Pyhäjärvi object as Russian, or wreckage shows a warhead aimed at Finnish targets, we would raise airspace and military-pressure odds. If Kyiv acknowledges a stray drone, that would confirm accidental spillover and leave the odds unchanged.",
+    "competing_explanations": [
+      {
+        "subject": "INC-2026-0123: unmanned object shot down over Pyhäjärvi, Finland",
+        "hypotheses": [
+          {
+            "label": "Ukrainian long-range drone diverted by Russian jamming",
+            "assessment": "Ukraine was attacking Leningrad region that morning, and the object entered from the southeast. Ukrainian drones jammed off course crashed in Finland in March 2026, and Kyiv apologised.",
+            "estimate": {
+              "probability": 60,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Russian drone, stray or a deliberate probe",
+            "assessment": "The object crossed from Russian territory, and Russia has probed Finnish airspace before. No official has named Russia, and the timing matches Ukraine's strikes on the region rather than a Russian operation.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Missile or another object",
+            "assessment": "The Air Force has not ruled out a missile. Two Finnish experts told Yle a missile is unlikely, and Yle estimates a speed of 380–630 km/h, which fits a jet or propeller drone.",
+            "estimate": {
+              "probability": 10,
+              "term": "highly_unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-024",
+      "probability": 20,
+      "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Eight days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A3",
+      "text": null,
+      "reason": "Finland's shoot-down involved an unmanned object of unknown origin, entering while Ukraine was striking Leningrad region. No official describes it as an attack, so the case fits spillover rather than invasion preparation."
+    }
+  ],
+  "taiwan": "The most direct read-across is air defence against mass raids. Zelensky says Russia fired 36 ballistic and 40 cruise or air-launched missiles, plus more than 240 drones, in one attack. Ballistic salvos of that size use up Patriot-class interceptors that Taiwan is also waiting for, and each one strengthens Kyiv's claim on early US deliveries. Finland tracked a single unmanned object for 37 minutes before a fighter downed it. That shows the decision-time and cost problem Taiwan faces against PLA drones probing its air defences: a crewed fighter and missile spent on one cheap drone. The US-brokered holiday truces also absorb senior US attention, though the effect on Taiwan is small. We found no new China-specific development today.",
+  "next_72h": [
+    {
+      "date": "2026-12-25",
+      "event": "Christmas truce window ends at 23:01 Kyiv time.",
+      "why": "A return to mass strikes would bring drone tracks back near the Polish, Romanian and Moldovan borders."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Further Finnish findings on the Pyhäjärvi debris; AFP said the Border Guard would update from 24 December.",
+      "why": "The object's origin decides whether attribution rises and whether its cause was Ukrainian drifting or a Russian probe."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Romania due to send its reply to Russia's UN document 'within days'.",
+      "why": "It tests Russia's co-belligerence narrative against a frontline NATO state."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_missiles_launched",
+      "value": 76,
+      "unit": "count",
+      "period": "evening 22 Dec – 23 Dec",
+      "source_ids": [
+        "s9"
+      ],
+      "note": "Zelensky: 36 ballistic plus 40 cruise and air-launched missiles, in six waves."
+    },
+    {
+      "id": "ru_drones_launched",
+      "value": 243,
+      "unit": "count",
+      "period": "evening 22 Dec – 23 Dec",
+      "source_ids": [
+        "s12",
+        "s9"
+      ],
+      "note": "Ukrainska Pravda gives 243; Zelensky says more than 240."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 201,
+      "unit": "count",
+      "period": "evening 22 Dec – 23 Dec",
+      "source_ids": [
+        "s12"
+      ],
+      "note": "Downed or jammed, per Ukrainska Pravda."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ohjuksesta (What we know now about the drone or missile shot down in Pyhäjärvi, translated)",
+      "outlet": "Yle",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20263933",
+      "language": "fi",
+      "published_at": "2026-12-23T18:25:00+02:00",
+      "accessed_at": "2026-12-24T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Finland shoots down probable drone suspected of violating Finnish airspace",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20263893",
+      "language": "en",
+      "published_at": "2026-12-23T13:51:00+02:00",
+      "accessed_at": "2026-12-24T05:55:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Finland's air force says it shot down unmanned object that crossed from Russia",
+      "outlet": "France 24 (AFP)",
+      "category": "intl_press",
+      "url": "https://www.france24.com/en/live-news/20261223-finland-s-air-force-says-it-shot-down-suspected-drone",
+      "language": "en",
+      "published_at": "2026-12-23",
+      "accessed_at": "2026-12-24T05:55:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Ukrainian missile shot down over Russia's Leningrad region for first time since start of war",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/23/ukrainian-missile-shot-down-over-russia-s-leningrad-region-for-first-time-since-start-of-war",
+      "language": "en",
+      "published_at": "2026-12-23T19:24:00+08:00",
+      "accessed_at": "2026-12-24T05:50:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "В зоне проведения СВО вводится режим прекращения огня с 24 по 26 декабря (Ceasefire regime introduced in the special military operation zone from 24 to 26 December, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70241",
+      "language": "ru",
+      "published_at": "2026-12-24T05:00:00+08:00",
+      "accessed_at": "2026-12-24T06:02:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Продолжено нанесение групповых ударов по объектам энергетики, транспорта и морским судам (Group strikes continued on energy, transport and ships, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70231",
+      "language": "ru",
+      "published_at": "2026-12-23T23:19:00+08:00",
+      "accessed_at": "2026-12-24T06:02:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Перехвачены и уничтожены 207 украинских беспилотных летательных аппаратов (207 Ukrainian drones intercepted and destroyed, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70236",
+      "language": "ru",
+      "published_at": "2026-12-24T01:25:00+08:00",
+      "accessed_at": "2026-12-24T06:02:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Сили оборони України забезпечать дотримання тиші на різдвяно-новорічні свята (Ukraine's Defence Forces will observe the Christmas and New Year truce, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43265",
+      "language": "uk",
+      "published_at": "2026-12-24T03:16:00+08:00",
+      "accessed_at": "2026-12-24T05:40:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Шість хвиль російських ракетних атак: 36 балістичних, 40 крилатих ракет, понад 240 дронів (Six waves of Russian attacks: 36 ballistic, 40 cruise missiles, over 240 drones, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22348",
+      "language": "uk",
+      "published_at": "2026-12-23T20:50:00+08:00",
+      "accessed_at": "2026-12-24T05:40:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+      "language": "en",
+      "published_at": "2026-12-24T00:20:00+08:00",
+      "accessed_at": "2026-12-24T06:05:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "language": "en",
+      "published_at": "2026-12-24T01:21:00+08:00",
+      "accessed_at": "2026-12-24T05:40:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Ukrainian air defence downed or jammed 33 Kh-101 cruise missiles and over 200 drones",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069121/",
+      "language": "en",
+      "published_at": "2026-12-23T21:14:00+08:00",
+      "accessed_at": "2026-12-24T05:40:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Nicușor Dan anunță că România pregătește un răspuns la acuzațiile Rusiei transmise la ONU (Nicușor Dan says Romania is preparing a reply to Russia's accusations sent to the UN, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-anunta-ca-romania-pregateste-un-raspuns-la-acuzatiile-rusiei-transmise-la-onu-ce-spune-despre-riscul-unui-atac-asupra-nato-4093079",
+      "language": "ro",
+      "published_at": "2026-12-24T04:06:00+08:00",
+      "accessed_at": "2026-12-24T06:00:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports",
+      "language": "en",
+      "published_at": "2026-12-23T16:48:00+08:00",
+      "accessed_at": "2026-12-24T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Mark Rutte îndeamnă țările occidentale să-și intensifice sprijinul pentru Ucraina (Mark Rutte urges Western countries to step up support for Ukraine, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ue/seful-nato-indeamna-tarile-occidentale-sa-si-intensifice-sprijinul-pentru-ucraina-sa-nu-cadem-in-capcana-lui-putin-4092447",
+      "language": "ro",
+      "published_at": "2026-12-23T19:58:00+08:00",
+      "accessed_at": "2026-12-24T05:40:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Poland to deploy drone detection system along border with Russia, Belarus and Ukraine",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/",
+      "language": "en",
+      "published_at": "2026-12-23T23:52:00+08:00",
+      "accessed_at": "2026-12-24T05:40:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia's destabilising activities",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
+      "language": "en",
+      "published_at": "2026-12-23T19:58:00+08:00",
+      "accessed_at": "2026-12-24T05:40:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Ukraine apologises to Finland over drone incident",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/03/30/8027787",
+      "language": "en",
+      "published_at": "2026-03-30",
+      "accessed_at": "2026-12-24T05:58:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Air Force engaged a target in Finnish airspace",
+      "outlet": "Finnish Air Force (Ilmavoimat)",
+      "category": "eu_gov_security",
+      "url": "https://ilmavoimat.fi/en/-/air-force-engaged-a-target-in-finnish-airspace",
+      "language": "en",
+      "published_at": "2026-12-23",
+      "accessed_at": "2026-12-24T06:30:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-24T05:43:53+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 8.7
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.7
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0.3
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1986,
+    "source_count": 19,
+    "source_category_count": 8
+  }
+}

@@ -4781,6 +4781,63 @@
       "seed": false,
       "added": "2026-12-17",
       "updated": null
+    },
+    {
+      "id": "INC-2026-0123",
+      "date": "2026-12-23",
+      "date_precision": "day",
+      "location_country": "FI",
+      "affected": [
+        "FI"
+      ],
+      "location": "Havukkamäki, Pyhäjärvi (North Ostrobothnia), about 20 km NE of Pihtipudas",
+      "sea": null,
+      "pathway": "airspace",
+      "type": "shootdown",
+      "rung": 3,
+      "serious": false,
+      "summary": "Radar tracked a single unmanned object crossing Finland's eastern border at 11:18. The Air Force commander ordered fire at 11:43, and F/A-18 Hornets downed it at about 11:55 away from populated areas. Officials say it was likely a drone or missile; they have named neither type nor owner. Police are searching for debris, and no one was hurt.",
+      "attribution": 1,
+      "attribution_note": "No official has named an origin beyond the eastern-border crossing. The Border Guard opened an inquiry and contacted Russia's border service. The Air Force release, seen in search results, calls it a likely UAV.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ohjuksesta (What we know now about the drone or missile shot down in Pyhäjärvi, translated)",
+          "outlet": "Yle",
+          "category": "eu_regional_press",
+          "url": "https://yle.fi/a/74-20263933",
+          "published_at": "2026-12-23T18:25:00+02:00"
+        },
+        {
+          "title": "Finland shoots down probable drone suspected of violating Finnish airspace",
+          "outlet": "Yle News",
+          "category": "eu_regional_press",
+          "url": "https://yle.fi/a/74-20263893",
+          "published_at": "2026-12-23T13:51:00+02:00"
+        },
+        {
+          "title": "Finland's air force says it shot down unmanned object that crossed from Russia",
+          "outlet": "France 24 (AFP)",
+          "category": "intl_press",
+          "url": "https://www.france24.com/en/live-news/20261223-finland-s-air-force-says-it-shot-down-suspected-drone",
+          "published_at": "2026-12-23"
+        },
+        {
+          "title": "Air Force engaged a target in Finnish airspace",
+          "outlet": "Finnish Air Force (Ilmavoimat)",
+          "category": "eu_gov_security",
+          "url": "https://ilmavoimat.fi/en/-/air-force-engaged-a-target-in-finnish-airspace",
+          "published_at": "2026-12-23"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-24",
+      "updated": null
     }
   ]
 }
