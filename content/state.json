@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "ladder": {
     "current_rung": 3,
     "next_rung_odds": {
@@ -114,8 +114,8 @@
     },
     {
       "country": "MD",
-      "score": 3,
-      "since": "2026-10-05"
+      "score": 2,
+      "since": "2026-12-25"
     }
   ],
   "indicators": [

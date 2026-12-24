@@ -275,6 +275,11 @@
           "date": "2026-12-12",
           "probability": 20,
           "note": "Putin and Trump agreed holiday truces along the whole front, and Zelensky backs them. We read the question as an open-ended ceasefire; editors should confirm whether time-limited truces count."
+        },
+        {
+          "date": "2026-12-25",
+          "probability": 15,
+          "note": "The Kremlin says nothing beyond the three agreed holiday truces has been decided, and Putin denies receiving a proposal to merge them."
         }
       ],
       "status": "open",
@@ -817,6 +822,11 @@
           "date": "2026-12-24",
           "probability": 20,
           "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Eight days remain."
+        },
+        {
+          "date": "2026-12-25",
+          "probability": 15,
+          "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Seven days remain."
         }
       ],
       "status": "open",
@@ -1104,6 +1114,11 @@
           "date": "2026-11-28",
           "probability": 10,
           "note": "Kyiv tabled a Black Sea truce proposal; Sybiha says Moscow seeks to include oil shipments, which suggests engagement on terms rather than flat refusal."
+        },
+        {
+          "date": "2026-12-25",
+          "probability": 5,
+          "note": "The Kremlin rules out anything beyond the three holiday truces, and none covers Black Sea shipping specifically. Seven days remain."
         }
       ],
       "status": "open",
@@ -1366,6 +1381,11 @@
           "date": "2026-12-15",
           "probability": 65,
           "note": "Russia's Defence Ministry formally ordered all strikes halted for 31 December–2 January, which is more specific than past truces. Breakdown is still likely."
+        },
+        {
+          "date": "2026-12-25",
+          "probability": 55,
+          "note": "The first truce saw no Russian long-range strikes on its first day, according to both Zelensky and Putin. That makes a clean New Year window somewhat more plausible."
         }
       ],
       "status": "open",

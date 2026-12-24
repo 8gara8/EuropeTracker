@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "window": {
+    "start": "2026-12-24T05:30:00+08:00",
+    "end": "2026-12-25T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-25T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Christmas truce largely holds as Kremlin rejects extension; Russian embassy warns Poland over Kaliningrad; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new incident. The 48-hour Christmas truce largely held on its first day. Ukraine's General Staff reports no missile or air strikes but 99 Russian ground attacks; The Moscow Times reports that Russia's Defence Ministry counts 346 Ukrainian violations. The Kremlin dismissed calls to extend the truce. Russia's embassy in Warsaw warned that any attempt to isolate Kaliningrad \"will not go unpunished\" (translated). Romania issued a drone alert in Tulcea; no airspace entry has been confirmed. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s6",
+    "s3",
+    "s4"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the Finnish shoot-down on 23 December (INC-2026-0123) and the Romanian balloon shoot-down on 15 December. We log nothing new. The truce pauses long-range strikes only until 26 December, which is too short to move a 30-day estimate, so next-rung odds hold at unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two incidents in 30 days against a baseline of 8.3 a month, and no serious ones in 12 months. The 48-hour truce briefly lowers the number of drone tracks near the borders but leaves the 30-day estimate unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a baseline of 1.7 a month, and one serious incident in 12 months. No new case in the window. December's arrests in Poland, Latvia and Germany keep the rate elevated.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Nine serious incidents in 12 months, mostly ship strikes near Romania. No new strike in the window. The truce pause is brief, and Romania's new counter-drone kit is not operational until January. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incidents in 30 days and no serious ones in 12 months. Nothing material in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No Russian forces have crossed a NATO border since 2022. The embassy's warning about Kaliningrad is rhetoric, not a deployment. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "No serious incidents in 12 months. Russia's criticism of Poland's debate on hosting allied nuclear weapons does not change readiness. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incidents in 30 days against a baseline of 0.3 a month. Nothing material in the window. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2, because of the Kaliningrad build-up (ind-redeployment) and pretext narratives naming Lithuania. The embassy's Kaliningrad warning in this window adds to them.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "The floor is 1, but active strategic indicators name Latvia: the redeployment toward Kaliningrad and Belarus, and Russian pretext narratives about the Baltic states.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "The floor is 1, but two active strategic indicators name Estonia: the Foreign Ministry's November 'open war' warning (ind-pretext) and the redeployment indicator.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 3,
+        "reason": "No Moldovan incident is logged in 30 days, so the floor is 1. No active strategic indicator names Moldova, so 2 is the highest allowed score. Reported drone entries stay unlogged until ministry text confirms them; the truce pauses strikes.",
+        "source_ids": [
+          "s1",
+          "s15"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Christmas truce largely holds on day one; Kremlin rejects extension",
+      "summary": "Zelensky and Ukraine's General Staff report no Russian missile strikes, guided bombs or mass drone attacks since 23:01 Kyiv time on 23 December. The General Staff still counts 99 ground attacks and 502 shellings. Putin says the truce is generally being observed. The Kremlin says nothing has been decided beyond the three agreed 48-hour truces, despite Zelensky's call, backed by several European countries, for a longer pause.",
+      "category": "diplomacy",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says its forces 'strictly observe' the ceasefire; The Moscow Times reports it counts 346 Ukrainian violations. Putin calls the violations minor and denies receiving a proposal to merge the truces.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6",
+        "s7",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Russian embassy in Poland warns that attempts to isolate Kaliningrad 'will not go unpunished'",
+      "summary": "In a comment published by Russia's Foreign Ministry, the embassy in Warsaw criticised the Polish debate on hosting allied nuclear weapons and what it calls militarist media rhetoric. It said experts' talk of isolating Kaliningrad would be met: 'any attempts to isolate Kaliningrad Oblast will not go unpunished' (translated). It also disputed a NATO commander's account of exercises in Lithuania.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The embassy frames Polish deterrence debate as militarist propaganda and says NATO must respect Russia's 'legitimate security interests' (translated).",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Kremlin says object downed over Finland could have come from anywhere; Finland has not named its origin",
+      "summary": "Yle, citing STT, reports that Peskov told TASS the object Finnish Hornets shot down near Pyhäjärvi on 23 December could have come from anywhere. He also said most drones in Russian airspace are Ukrainian and that their landing sites are hard to predict. Finnish authorities have still named neither type nor origin, so INC-2026-0123 stays at attribution 1.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0123"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 1,
+      "russian_framing": "Peskov, as reported by Yle, said the object could have originated anywhere and that the Kremlin will not comment further until Finland's investigation ends.",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Romania sends RO-Alert in northern Tulcea after two radar contacts west of Snake Island",
+      "summary": "Digi24 reports that Romania's defence ministry radar detected two contacts west of Snake Island on the evening of 24 December, during the truce, and an RO-Alert went to northern and eastern Tulcea. It ended at 18:07. The ministry gave no origin and reported neither an airspace entry nor debris. We do not log it.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Kyiv says Russian missiles crossed Belarusian airspace in the 23 December barrage",
+      "summary": "Foreign Minister Sybiha said Kyiv has confirmed that Russian missiles flew through Belarusian airspace during the mass attack before the truce. He called Belarus an accomplice and urged partners to raise pressure on Minsk. He gave no missile types, numbers or routes, and Belarus has not responded in reporting we saw.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s13"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Romania to buy a second Turkish warship and counter-drone systems; Belgium adds F-16 support for Ukraine",
+      "summary": "Digi24, citing Bloomberg and Turkish officials, reports that Romania will buy a second warship and low-altitude air-defence systems from Turkey to counter drones. Separately, Zelensky thanked Belgium for a new step in strengthening Ukraine's combat aviation, saying F-16s help counter missiles, jet-powered Shaheds and guided bombs.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s19",
+        "s20"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "SpaceX confirms it throttled Starlink speeds that cut off Ukrainian drones in October",
+      "summary": "The Record reports that SpaceX said it imposed the speed limit that cut satellite links to fast-moving Ukrainian military drones in October. The company cites extensive unauthorised drone use. Two months earlier, Musk had said such decisions rested with the US government. The case shows how a private supplier can constrain an ally's drone warfare.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s16"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff counts 99 Russian ground attacks, 502 shellings and 2,537 kamikaze-drone uses on 24 December despite the truce, concentrated on the Kostiantynivka, Lyman and Pokrovsk axes. It reports no territorial change, and TASS relays Donetsk occupation claims of Ukrainian truce violations.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Ukraine's Air Force says Russia launched 52 drones between 18:00 and 23:00 on 23 December, 44 of them jet-powered, and 40 were downed or suppressed. After 23:01 it reports no long-range strikes. A local official says a strike on Kramatorsk cut power to the city on the truce's first day.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s15",
+        "s18"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "The first 48-hour truce largely holds. The Kremlin dismisses Zelensky's call, which BBC reports several European countries back, for a pause lasting until Orthodox Christmas. EU, French, German, Italian, Polish and UK leaders issued a joint statement. Putin says no other proposal has reached him.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s7",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "No confirmed incursion in the window. Peskov says the object downed over Finland could have come from anywhere, and Finland has not named its origin. Romania issued an RO-Alert after two radar contacts west of Snake Island, with no entry reported.",
+      "development_ids": [
+        "d3",
+        "d4"
+      ],
+      "source_ids": [
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Russia's embassy in Warsaw warns that attempts to isolate Kaliningrad 'will not go unpunished' (translated). Kyiv says Russian missiles crossed Belarusian airspace on 23 December, underlining Belarus's role as a launch corridor near Poland and Lithuania.",
+      "development_ids": [
+        "d2",
+        "d5"
+      ],
+      "source_ids": [
+        "s4",
+        "s13"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "Russia's embassy in Poland criticised Polish debate on hosting allied nuclear weapons and a Defence24 piece promoting European participation in nuclear-strike exercises. This is signalling, with no change in posture.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Romania plans to buy a second Turkish warship and counter-drone systems, and Belgium adds F-16 support for Ukraine. SpaceX confirms it throttled Starlink links to Ukrainian drones, which exposes dependence on a private US supplier.",
+      "development_ids": [
+        "d6",
+        "d7"
+      ],
+      "source_ids": [
+        "s16",
+        "s19",
+        "s20"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no confirmed incursion dated inside the window. A pack lead on a drone near Crocmaz in Moldova could not be matched to a ministry text, so we do not log it.\n\nThe truce is the main driver of near-term risk. Zelensky and Ukraine's General Staff report no Russian missile strikes, guided bombs or mass drone attacks since 23:01 Kyiv time on 23 December, though the General Staff still counts 99 ground attacks and 502 shellings. Putin says the truce is generally being observed. The Kremlin says nothing has been decided beyond the three agreed windows. With long-range strikes paused, stray drones over Romania, Moldova and Poland should be rare until the truce ends at 00:01 Moscow time on 26 December. We do not lower the airspace odds. A 48-hour pause barely moves a 30-day estimate, and the barrage before the truce showed the campaign's full scale. A5 holds: the near-term dip is real but brief, and Moscow is not turning it into a longer ceasefire.\n\nRomania's RO-Alert in northern Tulcea followed two radar contacts west of Snake Island during the truce. The defence ministry gave no origin and reported no entry, so we treat it as unresolved.\n\nRussia's embassy in Warsaw responded to Polish debate on hosting allied nuclear weapons by warning that any attempt to isolate Kaliningrad 'will not go unpunished' (translated). It is rhetoric, not a new threat, but it adds Kaliningrad language to ind-pretext alongside the December airlift. Military pressure stays remote (3%).\n\nOn Finland, Peskov told TASS, as reported by Yle, that the object downed on 23 December could have come from anywhere and that most drones in Russian airspace are Ukrainian. Finland has not named its type or origin, so attribution stays at 1, and we still judge a diverted Ukrainian drone likely (60%). Sybiha's claim that Russian missiles crossed Belarus on 23 December, if confirmed, means launch routes run closer to Poland and Lithuania.",
+    "change_my_mind": "Russian long-range strikes resuming before 26 December, an extension of the truce into a standing ceasefire, a confirmed Romanian or Moldovan incursion during the truce, or Finland naming a Russian origin for the downed object.",
+    "competing_explanations": [
+      {
+        "subject": "INC-2026-0123: object shot down over Finland on 23 December",
+        "hypotheses": [
+          {
+            "label": "Ukrainian drone diverted by Russian jamming",
+            "assessment": "It fits the March cases, when Ukrainian drones jammed off course crashed in Finland, and the Ukrainian strikes toward Leningrad region that morning. Peskov's remark points the same way, though it is self-serving.",
+            "estimate": {
+              "probability": 60,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Russian drone or missile, stray or probing",
+            "assessment": "It crossed from Russia, and Finland has not excluded a Russian origin. A deliberate Russian probe of Finnish air defence cannot be ruled out until debris is identified.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-011",
+      "probability": 15,
+      "note": "The Kremlin says nothing beyond the three agreed holiday truces has been decided, and Putin denies receiving a proposal to merge them."
+    },
+    {
+      "id": "F-2026-033",
+      "probability": 5,
+      "note": "The Kremlin rules out anything beyond the three holiday truces, and none covers Black Sea shipping specifically. Seven days remain."
+    },
+    {
+      "id": "F-2026-042",
+      "probability": 55,
+      "note": "The first truce saw no Russian long-range strikes on its first day, according to both Zelensky and Putin. That makes a clean New Year window somewhat more plausible."
+    },
+    {
+      "id": "F-2026-024",
+      "probability": 15,
+      "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Seven days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "The truce has paused long-range strikes, lowering near-term risk, but the Kremlin refuses to extend it. Kaliningrad reinforcement continues to support the medium-term warning."
+    }
+  ],
+  "taiwan": "The most direct lesson is about resilience. SpaceX confirmed that it throttled Starlink speeds, cutting links to Ukrainian combat drones, on its own decision. A single private US provider can therefore cap an ally's drone warfare without a government decision. For Taiwan, which plans drone and command networks that depend on satellite links, this strengthens the case for sovereign or multi-vendor satellite communications. The effect is on planning assumptions, not on supply. Romania is buying Turkish counter-drone systems, and Belgium is adding F-16 support. Both are small signs that Europe is diversifying away from the US air-defence systems Taiwan also needs, which marginally eases competition for them. Kyiv's report of Russian missiles crossing Belarus is a reminder that partners' territory can extend an aggressor's reach, a scenario Taiwan faces with China's partners.",
+  "next_72h": [
+    {
+      "date": "2026-12-26",
+      "event": "The Christmas truce ends at 00:01 Moscow time; first night of possible Russian long-range strikes.",
+      "why": "A resumed mass strike would bring drone tracks back near the Romanian, Moldovan and Polish borders."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Possible update from Finnish authorities on the debris and origin of the object downed on 23 December.",
+      "why": "Naming the origin would set attribution for INC-2026-0123."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 52,
+      "unit": "count",
+      "period": "23 Dec 18:00–23:00",
+      "source_ids": [
+        "s15"
+      ],
+      "note": "Ukrainian Air Force figure for the hours before the truce; 44 jet-powered."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 40,
+      "unit": "count",
+      "period": "23 Dec 18:00–23:00",
+      "source_ids": [
+        "s15"
+      ],
+      "note": "Ukrainian Air Force claim of drones shot down or suppressed."
+    },
+    {
+      "id": "ru_missiles_launched",
+      "value": 0,
+      "unit": "count",
+      "period": "24 Dec (truce day)",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "note": "General Staff and Zelensky report no missile strikes during the truce."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Оперативна інформація станом на 22:00 24.12.2026 (Operational update as of 22:00 on 24 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43273",
+      "language": "uk",
+      "published_at": "2026-12-25T04:00:00+08:00",
+      "accessed_at": "2026-12-25T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Станом на цей час від початку доби не зафіксовано російських ракетних ударів (No Russian missile strikes recorded since the start of the day, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22366",
+      "language": "uk",
+      "published_at": "2026-12-24T20:14:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Главное за день (Main events of the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70267",
+      "language": "ru",
+      "published_at": "2026-12-25T03:01:00+08:00",
+      "accessed_at": "2026-12-25T05:50:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Комментарий Посольства России в Польше (Comment by the Russian Embassy in Poland, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98828",
+      "language": "ru",
+      "published_at": "2026-12-25T01:59:00+08:00",
+      "accessed_at": "2026-12-25T05:47:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "В ходе рождественского перемирия в ДНР зафиксированы две атаки со стороны ВСУ (Two Ukrainian attacks recorded in the DPR during the Christmas truce, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/412589",
+      "language": "ru",
+      "published_at": "2026-12-25T05:13:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+      "language": "en",
+      "published_at": "2026-12-24T16:38:00+08:00",
+      "accessed_at": "2026-12-25T05:50:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Putin says Christmas ceasefire with Ukraine is 'generally' holding and denies receiving proposal to combine three short holiday truces into one",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one",
+      "language": "en",
+      "published_at": "2026-12-25T02:55:00+08:00",
+      "accessed_at": "2026-12-25T06:00:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-24T21:22:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+      "outlet": "Council of the EU",
+      "category": "nato_eu",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+      "language": "en",
+      "published_at": "2026-12-24T15:55:00+08:00",
+      "accessed_at": "2026-12-25T05:55:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Kreml: Suomessa alas ammuttu kohde voi olla peräisin mistä vain (Kremlin: object shot down in Finland could have come from anywhere, translated)",
+      "outlet": "Yle",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20263975?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-24T23:59:00+08:00",
+      "accessed_at": "2026-12-25T05:47:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Mesaj RO-Alert emis în nordul județului Tulcea, după o posibilă incursiune a unor drone (RO-Alert issued in northern Tulcea after a possible drone incursion, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-a-unor-drone-recomandarile-autoritatilor-4093913",
+      "language": "ro",
+      "published_at": "2026-12-25T00:25:00+08:00",
+      "accessed_at": "2026-12-25T05:46:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Russian missiles flew over Belarus during attack on Ukraine, Kyiv says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/",
+      "language": "en",
+      "published_at": "2026-12-24T16:55:00+08:00",
+      "accessed_at": "2026-12-25T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Збито/подавлено 40 ворожих БпЛА (40 enemy drones shot down or suppressed, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/107439",
+      "language": "uk",
+      "published_at": "2026-12-24T14:23:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "outlet": "The Record",
+      "category": "intl_press",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "language": "en",
+      "published_at": "2026-12-24T17:30:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Russia struck critical infrastructure in Ukraine's Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
+      "language": "en",
+      "published_at": "2026-12-25T03:09:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Дякуємо бельгійським партнерам за новий крок в посиленні бойової авіації України (Thanks to Belgian partners for a new step in strengthening Ukraine's combat aviation, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22370",
+      "language": "uk",
+      "published_at": "2026-12-24T23:30:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "România cumpără încă o navă de război, dar și sisteme antidronă, din Turcia (Bloomberg) (Romania buys another warship and counter-drone systems from Turkey, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/romania-cumpara-inca-o-nava-de-razboi-din-turcia-si-sisteme-antidrona-bloomberg-4092753",
+      "language": "ro",
+      "published_at": "2026-12-24T05:55:00+08:00",
+      "accessed_at": "2026-12-25T05:45:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-25T05:42:50+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 8.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.7
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1847,
+    "source_count": 17,
+    "source_category_count": 8
+  }
+}
