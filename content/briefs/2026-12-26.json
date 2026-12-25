@@ -1,0 +1,790 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "window": {
+    "start": "2026-12-25T05:30:00+08:00",
+    "end": "2026-12-26T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-26T06:14:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Finland says downed object was likely a Russian Kh-101 bound for an arms depot; suspected Russian jet off Porvoo; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new incident. Finland's president says the object downed on 23 December was highly likely a Russian Kh-101 cruise missile carrying explosives, and the Air Force says it was heading for an ammunition depot. Finnish leaders see no sign of intent. We raise its attribution to suspected. Finland's defence ministry also suspects a Russian military aircraft entered its airspace off Porvoo on 25 December. The Christmas truce ended with no major long-range strikes reported. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s4",
+    "s1",
+    "s9",
+    "s11"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the 15 December balloon shoot-down over Romania and the 23 December shoot-down in Finland. Rung 4 needs deaths or a deliberate strike. An armed Kh-101 reaching central Finland shows the path, but Finnish leaders see no intent. Held at unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: no serious incident in 12 months; 2 logged in 30 days against a baseline of 8.3 a month. Held: the armed Kh-101 in Finland shows the risk, and strikes resume after the truce.",
+        "source_ids": [
+          "s1",
+          "s11"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 1 incident in 30 days against 1.7 a month, and 1 serious case in 12 months. Nothing new in the window; A4 holds.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 9 serious incidents in 12 months, mostly Black Sea ship strikes. Held: strikes on Odesa-bound shipping are likely to resume now the truce has ended.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base rate: no logged incident in 90 days and none serious in 12 months. No disruptive or attributed attack found in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base rate: no Russian deliberate border crossing since 2022. The suspected aircraft violation off Porvoo is a probe, not a land crossing. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base rate: 0.7 logged events a month and none serious. No readiness change or plant-safety event found in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 0.3 logged operations a month and none serious. Nothing new in the window.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: active strategic indicators on the Kaliningrad build-up and Russian pretext narratives name Lithuania.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because active strategic indicators on redeployment toward the Baltics and pretext narratives name Latvia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1 because active strategic indicators name Estonia, including Russia's November warning of 'open war' and the Kaliningrad build-up.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: Russian strike routes run along Moldova's border, and long-range strikes are expected to resume after the truce.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Finland says object downed on 23 December was highly likely a Russian Kh-101 heading for an ammunition depot",
+      "summary": "President Stubb says the object was highly likely a Russian Kh-101 carrying explosives, and sees no sign of intent. Air Force commander Herranen says it flew from the Lake Ladoga area toward the Haapajärvi ammunition depot and was engaged without visual identification. St Petersburg air traffic control had warned Finland. Helsinki summoned Russia's ambassador. Defence Minister Häkkänen says Russia bears the main responsibility.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0123"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 2,
+      "russian_framing": "Ukrainska Pravda reports Finland's Border Guard says Russia answered in writing and described the entry as unintentional. We found no Kremlin comment on Finland's Kh-101 identification in the window.",
+      "source_ids": [
+        "s4",
+        "s1",
+        "s2",
+        "s3",
+        "s6",
+        "s7",
+        "s20",
+        "s21"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Finland suspects a Russian military aircraft violated its airspace off Porvoo",
+      "summary": "Finland's defence ministry says a Russian military aircraft is suspected of entering Finnish airspace over the Gulf of Finland off Porvoo on the evening of 25 December. Defence Command linked Hornet flights seen over Turku and Tampere to the incident. Häkkänen says Finland takes it seriously. The Border Guard is investigating and notes similar violations there in 2025.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Christmas truce ends with no major long-range strikes but continued front-line fighting",
+      "summary": "The truce ended at 00:01 Moscow time on 26 December, TASS reports. US European Command says neither side made major long-range strikes. Ukraine's General Staff counted 38 Russian ground attacks and 144 shellings on 25 December. Russia's Defence Ministry claims 3,210 Ukrainian violations and an 'adequate response' (translated).",
+      "category": "diplomacy",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims Ukraine broke the truce 3,210 times and says Russian forces responded 'adequately' (translated).",
+      "source_ids": [
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s16"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Romania issues drone alert in Tulcea after radar contact north of Snake Island",
+      "summary": "Romania's defence ministry says radar detected a contact about 35 km north of Snake Island on the morning of 25 December, during the truce. RO-Alert messages went to northern Tulcea County, and the alert ended at 09:29. The ministry reported no entry into Romanian airspace.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s15"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Allies rally behind Finland; Trump questions Russian role in Serbia blasts",
+      "summary": "Rutte called the missile 'yet another dangerous incident' from Russia's war and pledged stronger eastern-flank defences. Romania's foreign minister and Ukraine, which offered air-defence help, expressed solidarity. Separately, Meduza, citing AP, reports Trump asked 'why would it be Russia?' about Serbia's Prva Iskra blasts, despite US intelligence pointing to Russian sabotage.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s5",
+        "s17",
+        "s18",
+        "s19"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "deep_strikes",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "US European Command reports no major long-range strikes by either side during the truce. Romania issued an RO-Alert in Tulcea after a radar contact north of Snake Island, with no reported entry. We expect strikes, and drone tracks near Romania, Moldova and Poland, to resume after 00:01 Moscow time on 26 December.",
+      "development_ids": [
+        "d3",
+        "d4"
+      ],
+      "source_ids": [
+        "s11",
+        "s15"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "The 48-hour Christmas truce ended without extension. Ukraine's General Staff reports continued ground attacks, and Russia's Defence Ministry claims 3,210 Ukrainian violations. The next truce window runs from 31 December to 2 January.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s12",
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Finland identifies the 23 December object as highly likely a Russian Kh-101 heading for the Haapajärvi ammunition depot, and we raise its attribution to 2. Finland also suspects a Russian military aircraft entered its airspace off Porvoo on 25 December; we hold that case until we open the ministry's text.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s4",
+        "s1",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "NATO, the EU, Romania and Ukraine backed Finland, and Rutte pledged stronger eastern-flank defences. Finland did not request Article 4 consultations, and Stubb sees no need to raise readiness. Trump doubted Russia's role in the Serbia plant blasts despite US intelligence, a small test of A2.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s5",
+        "s17",
+        "s18",
+        "s19",
+        "s1"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [
+    {
+      "id": "INC-2026-0123",
+      "changes": {
+        "attribution": 2,
+        "attribution_note": "Stubb calls it highly likely a Russian Kh-101, pending investigation, with no sign of intent. Häkkänen says Russia bears main responsibility. We hold at 2 until we open an official Finnish text.",
+        "rung": null,
+        "serious": null,
+        "casualties": null,
+        "disruption_hours": null,
+        "summary": "An object crossed Finland's eastern border near Parikkala from the Lake Ladoga direction at 11:18 on 23 December. Hornets downed it near Pyhäjärvi at about 11:55 without visual identification. Stubb says it was highly likely a Russian Kh-101 carrying explosives, heading for the Haapajärvi ammunition depot. No one was hurt.",
+        "host_statement": null
+      },
+      "add_sources": [
+        {
+          "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/",
+          "published_at": "2026-12-25T22:10:00+08:00"
+        },
+        {
+          "title": "Nämä asiat tiedämme nyt Pyhäjärvelle päätyneestä ohjuksesta (What we now know about the missile that came down at Pyhäjärvi, translated)",
+          "outlet": "Yle",
+          "category": "eu_regional_press",
+          "url": "https://yle.fi/a/74-20264012",
+          "published_at": "2026-12-25T23:32:00+08:00"
+        },
+        {
+          "title": "Puolustusministeri Antti Häkkänen Pyhäjärven ohjuksesta: Kyse on Venäjästä, ja se tekee tästä vakavaa (Häkkänen: it is Russia, which makes it serious, translated)",
+          "outlet": "Yle",
+          "category": "eu_regional_press",
+          "url": "https://yle.fi/a/74-20264013",
+          "published_at": "2026-12-25T23:05:00+08:00"
+        }
+      ],
+      "reason": "Finland's president and defence minister now identify the object as highly likely a Russian Kh-101. That is an official Russian link, so attribution rises from 1 to 2."
+    }
+  ],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new incident. Searches covering Poland, Lithuania, Latvia, Estonia, Romania and Moldova found no confirmed incursion dated inside the window. Romania's RO-Alert in Tulcea followed a radar contact north of Snake Island, and the defence ministry reported no entry.\n\nThe main change is Finland's identification of the 23 December object. Stubb says it was highly likely a Russian Kh-101 carrying explosives. Air Force commander Herranen says it flew from the Lake Ladoga area straight toward the Haapajärvi ammunition depot. Häkkänen says Russia bears the main responsibility 'regardless of the degree of intent' (translated). This reverses yesterday's judgement that a diverted Ukrainian drone was likely. We now assess it likely (60%) that this was a misrouted Russian missile and unlikely (30%) that it was a deliberate probe. St Petersburg air traffic control warned Finland before the crossing, which argues against intent. A warhead tracking toward a depot still cannot be dismissed. We raise attribution to 2 and will move to 3 once we open an official Finnish text. A1 and A3 hold. The case shows how an accident could reach rung 4: by our estimate, an armed cruise missile flew roughly 300 km into Finland.\n\nFinland's defence ministry also suspects a Russian military aircraft entered its airspace off Porvoo on the evening of 25 December. We hold it unlogged until we open the ministry's own text. Logging it would not change the rung or Finland's floor. Coming two days after the shoot-down, it fits a pattern of probing but adds no new capability.\n\nThe Christmas truce ended at 00:01 Moscow time on 26 December. EUCOM says neither side made major long-range strikes. Ground fighting continued: Ukraine's General Staff counted 38 attacks on 25 December, and Russia's Defence Ministry claims 3,210 Ukrainian violations. We expect long-range strikes, and drone tracks near Romania, Moldova and Poland, to resume within days, so airspace odds stay highly unlikely (20%). A5 holds: the pause was brief, and Moscow has not extended it.",
+    "change_my_mind": "Evidence that the Kh-101 followed a pre-programmed route into Finland, or a second Russian missile entering NATO territory within weeks, would raise airspace and next-rung odds. A Russian admission of a malfunction would support the accident reading.",
+    "competing_explanations": [
+      {
+        "subject": "INC-2026-0123: Kh-101 downed near Pyhäjärvi, Finland",
+        "hypotheses": [
+          {
+            "label": "Misrouted Russian missile",
+            "assessment": "St Petersburg air traffic control warned Finland before the crossing, and Finnish leaders see no sign of intent. A malfunction, mis-programming or interference near Lake Ladoga could explain the route.",
+            "estimate": {
+              "probability": 60,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Deliberate Russian probe of Finnish air defence",
+            "assessment": "A direct track toward the Haapajärvi depot is hard to explain as chance. Yle's military sources say Russian information cannot be trusted and that intent may never be proven.",
+            "estimate": {
+              "probability": 30,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Not a Russian object",
+            "assessment": "Finland first suspected a stray Ukrainian drone. Stubb's identification and the recovered missile make that very unlikely.",
+            "estimate": {
+              "probability": 5,
+              "term": "remote",
+              "confidence": "moderate"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-005",
+      "probability": 95,
+      "note": "Finland's defence ministry suspects a Russian military aircraft violated its airspace off Porvoo on 25 December. This resolves yes once a violation is confirmed."
+    },
+    {
+      "id": "F-2026-042",
+      "probability": 45,
+      "note": "The 48-hour Christmas truce ended with no major long-range strikes by either side, according to EUCOM. That makes a clean New Year window more plausible."
+    },
+    {
+      "id": "F-2026-024",
+      "probability": 10,
+      "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Six days remain."
+    },
+    {
+      "id": "F-2026-033",
+      "probability": 3,
+      "note": "The Christmas truce ended without extension, and no Black Sea shipping truce has been announced. Six days remain."
+    },
+    {
+      "id": "F-2026-030",
+      "probability": 10,
+      "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Six days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A1",
+      "text": null,
+      "reason": "Finnish leaders see no sign that the Kh-101 was aimed at Finland, and Russian air traffic control warned Helsinki before it crossed the border."
+    }
+  ],
+  "taiwan": "Most direct: military lessons. Finland's Hornets engaged an armed cruise missile on radar tracking alone, without visual identification, which the Air Force chief called exceptional. Taiwan faces the same identify-or-engage problem with PLA drones and balloons near its airspace. The case argues for agreed rules of engagement for unidentified armed objects before a crisis. Second, China's calculus: NATO and the EU answered with solidarity statements and a pledge to strengthen the eastern flank, not Article 4 consultations. Beijing may read that as allies absorbing single incidents without escalating. Nothing today changes US interceptor or munitions supply to Taiwan. We judge the overall impact small.",
+  "next_72h": [
+    {
+      "date": "2026-12-27",
+      "event": "First full day after the Christmas truce; watch for resumed Russian long-range strikes.",
+      "why": "Strike routes near Romania, Moldova and Poland drive stray drone and missile risk."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Finnish Border Guard investigations into the Kh-101 and the suspected Porvoo violation continue.",
+      "why": "Findings could raise INC-2026-0123 to attribution 3 and resolve F-2026-005."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ua_deep_strikes",
+      "value": 0,
+      "unit": "count",
+      "period": "25 Dec",
+      "source_ids": [
+        "s11"
+      ],
+      "note": "Christmas truce; EUCOM reports no major long-range strikes by either side."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Nämä asiat tiedämme nyt Pyhäjärvelle päätyneestä ohjuksesta (What we now know about the missile that came down at Pyhäjärvi, translated)",
+      "outlet": "Yle",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264012",
+      "language": "fi",
+      "published_at": "2026-12-25T23:32:00+08:00",
+      "accessed_at": "2026-12-26T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Puolustusministeri Antti Häkkänen Pyhäjärven ohjuksesta: Kyse on Venäjästä, ja se tekee tästä vakavaa (Häkkänen: it is Russia, which makes it serious, translated)",
+      "outlet": "Yle",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264013",
+      "language": "fi",
+      "published_at": "2026-12-25T23:05:00+08:00",
+      "accessed_at": "2026-12-26T06:02:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Venäjä varoitti Suomen viranomaisia ohjuksesta, ensimmäiset vastaukset Venäjältä saatu (Russia warned Finnish authorities about the missile; first answers received from Russia, translated)",
+      "outlet": "Yle",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264009",
+      "language": "fi",
+      "published_at": "2026-12-25T22:08:00+08:00",
+      "accessed_at": "2026-12-26T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/",
+      "language": "en",
+      "published_at": "2026-12-25T22:10:00+08:00",
+      "accessed_at": "2026-12-26T06:02:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "NATO secretary general responds to Russian missile shot down over Finland",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069437/",
+      "language": "en",
+      "published_at": "2026-12-25T22:21:00+08:00",
+      "accessed_at": "2026-12-26T06:02:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Finnish Air Force chief: Missile was shot down because it was heading towards arms depot",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069440/",
+      "language": "en",
+      "published_at": "2026-12-25T22:55:00+08:00",
+      "accessed_at": "2026-12-26T06:04:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Finland says it shot down a Russian missile — the first time it has fired on a hostile target within its borders since World War II",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
+      "language": "en",
+      "published_at": "2026-12-25T20:38:00+08:00",
+      "accessed_at": "2026-12-26T06:06:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Venäläiskoneen epäillään loukanneen Suomen ilmatilaa – Hornetit nousivat ilmaan (Russian aircraft suspected of violating Finnish airspace; Hornets scrambled, translated)",
+      "outlet": "Yle",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264022",
+      "language": "fi",
+      "published_at": "2026-12-26T04:23:00+08:00",
+      "accessed_at": "2026-12-26T05:58:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Russian military aircraft suspected of violating Finnish airspace on Christmas Eve",
+      "outlet": "Sweden Herald (TT)",
+      "category": "eu_regional_press",
+      "url": "https://swedenherald.com/article/russian-military-aircraft-suspected-of-violating-finnish-airspace-on-christmas-eve",
+      "language": "en",
+      "published_at": "2026-12-25T21:43:00+01:00",
+      "accessed_at": "2026-12-26T06:06:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "US European Command says no major strikes recorded between Russia and Ukraine over past day",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069456/",
+      "language": "en",
+      "published_at": "2026-12-26T01:23:00+08:00",
+      "accessed_at": "2026-12-26T06:06:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Оперативна інформація станом на 22:00 25.12.2026 щодо відбиття російського вторгнення (Operational update as of 22:00 on 25 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43280",
+      "language": "uk",
+      "published_at": "2026-12-26T04:00:00+08:00",
+      "accessed_at": "2026-12-26T06:08:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Главное за день: 3210 нарушений режима прекращения огня (Main events of the day: 3,210 ceasefire violations, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70287",
+      "language": "ru",
+      "published_at": "2026-12-26T02:34:00+08:00",
+      "accessed_at": "2026-12-26T06:08:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Завершился режим прекращения огня на католическое Рождество (The Catholic Christmas ceasefire has ended, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/412749",
+      "language": "ru",
+      "published_at": "2026-12-26T05:04:00+08:00",
+      "accessed_at": "2026-12-26T06:10:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Mesaje Ro-Alert în nordul județului Tulcea: MApN a detectat un contact radar la 35 km nord de Insula Șerpilor (RO-Alert in Tulcea after radar contact north of Snake Island, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/mesaje-ro-alert-in-nordul-judetului-tulcea-mapn-a-detectat-un-contact-radar-la-35-km-nord-de-insula-serpilor-4094165",
+      "language": "ro",
+      "published_at": "2026-12-25T08:33:00+02:00",
+      "accessed_at": "2026-12-26T06:04:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
+      "language": "en",
+      "published_at": "2026-12-25T17:19:00+08:00",
+      "accessed_at": "2026-12-26T06:10:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Reacția României după încălcarea spațiului aerian finlandez de o rachetă rusă. Ce spune MAE (Romania's reaction after a Russian missile violated Finnish airspace, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/reactia-romaniei-dupa-incalcarea-spatiului-aerian-finlandez-de-o-racheta-rusa-ce-spune-mae-4094863",
+      "language": "ro",
+      "published_at": "2026-12-26T00:00:00+08:00",
+      "accessed_at": "2026-12-26T06:10:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Deep State Digest: 25 грудня (Deep State Digest: 25 December, translated)",
+      "outlet": "DeepState (Telegram)",
+      "category": "osint_data",
+      "url": "https://t.me/DeepStateUA/24325",
+      "language": "uk",
+      "published_at": "2026-12-26T03:25:00+08:00",
+      "accessed_at": "2026-12-26T06:10:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "'Why would it be Russia?': Trump questions Moscow's involvement in deadly Serbia factory explosions — despite U.S. intelligence pointing to Russian sabotage",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/25/why-would-it-be-russia-trump-questions-moscow-s-involvement-in-deadly-serbia-factory-explosions-despite-u-s-intelligence-pointing-to-russian-sabotage",
+      "language": "en",
+      "published_at": "2026-12-25T21:51:00+08:00",
+      "accessed_at": "2026-12-26T06:10:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Oliko jouluyllätys Venäjän juoni vai vahinko? Näin sotilaslähteet arvioivat Pyhäjärven ohjusta Ylelle (Russian plot or accident? Military sources assess the Pyhäjärvi missile for Yle, translated)",
+      "outlet": "Yle",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264002",
+      "language": "fi",
+      "published_at": "2026-12-26T02:00:00+08:00",
+      "accessed_at": "2026-12-26T06:11:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Finnish jets shot down likely Russian cruise missile",
+      "outlet": "UK Defence Journal",
+      "category": "intl_press",
+      "url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
+      "language": "en",
+      "published_at": "2026-12-25T20:33:00+08:00",
+      "accessed_at": "2026-12-26T06:12:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-26T05:45:12+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 8.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1521,
+    "source_count": 20,
+    "source_category_count": 8
+  }
+}

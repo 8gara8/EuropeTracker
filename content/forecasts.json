@@ -127,6 +127,11 @@
           "date": "2026-11-22",
           "probability": 85,
           "note": "Finland's defence ministry suspects a Russian helicopter flew 4.1 km into Finnish airspace off Loviisa on 21 November. It resolves yes if the violation is confirmed."
+        },
+        {
+          "date": "2026-12-26",
+          "probability": 95,
+          "note": "Finland's defence ministry suspects a Russian military aircraft violated its airspace off Porvoo on 25 December. This resolves yes once a violation is confirmed."
         }
       ],
       "status": "open",
@@ -827,6 +832,11 @@
           "date": "2026-12-25",
           "probability": 15,
           "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Seven days remain."
+        },
+        {
+          "date": "2026-12-26",
+          "probability": 10,
+          "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Six days remain."
         }
       ],
       "status": "open",
@@ -1025,6 +1035,11 @@
           "date": "2026-12-07",
           "probability": 15,
           "note": "Lithuania reportedly chose mandatory transit routes over closure, which fits regulating rather than shutting crossings. Unchanged."
+        },
+        {
+          "date": "2026-12-26",
+          "probability": 10,
+          "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Six days remain."
         }
       ],
       "status": "open",
@@ -1119,6 +1134,11 @@
           "date": "2026-12-25",
           "probability": 5,
           "note": "The Kremlin rules out anything beyond the three holiday truces, and none covers Black Sea shipping specifically. Seven days remain."
+        },
+        {
+          "date": "2026-12-26",
+          "probability": 3,
+          "note": "The Christmas truce ended without extension, and no Black Sea shipping truce has been announced. Six days remain."
         }
       ],
       "status": "open",
@@ -1386,6 +1406,11 @@
           "date": "2026-12-25",
           "probability": 55,
           "note": "The first truce saw no Russian long-range strikes on its first day, according to both Zelensky and Putin. That makes a clean New Year window somewhat more plausible."
+        },
+        {
+          "date": "2026-12-26",
+          "probability": 45,
+          "note": "The 48-hour Christmas truce ended with no major long-range strikes by either side, according to EUCOM. That makes a clean New Year window more plausible."
         }
       ],
       "status": "open",
