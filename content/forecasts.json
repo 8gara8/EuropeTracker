@@ -132,6 +132,11 @@
           "date": "2026-12-26",
           "probability": 95,
           "note": "Finland's defence ministry suspects a Russian military aircraft violated its airspace off Porvoo on 25 December. This resolves yes once a violation is confirmed."
+        },
+        {
+          "date": "2026-12-27",
+          "probability": 97,
+          "note": "Yle reports Finland's Border Guard names the Porvoo intruder as a Russian An-124 and has opened a criminal investigation. We resolve once we open an official text."
         }
       ],
       "status": "open",
@@ -837,6 +842,11 @@
           "date": "2026-12-26",
           "probability": 10,
           "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Six days remain."
+        },
+        {
+          "date": "2026-12-27",
+          "probability": 5,
+          "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Five days remain."
         }
       ],
       "status": "open",
@@ -1040,6 +1050,11 @@
           "date": "2026-12-26",
           "probability": 10,
           "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Six days remain."
+        },
+        {
+          "date": "2026-12-27",
+          "probability": 5,
+          "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Five days remain."
         }
       ],
       "status": "open",
@@ -1139,6 +1154,11 @@
           "date": "2026-12-26",
           "probability": 3,
           "note": "The Christmas truce ended without extension, and no Black Sea shipping truce has been announced. Six days remain."
+        },
+        {
+          "date": "2026-12-27",
+          "probability": 2,
+          "note": "Russia's Defence Ministry claims a hit on an Odesa-bound cargo ship after the truce; no Black Sea shipping truce is in sight. Five days remain."
         }
       ],
       "status": "open",

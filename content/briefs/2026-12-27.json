@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "window": {
+    "start": "2026-12-26T05:30:00+08:00",
+    "end": "2026-12-27T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-27T06:14:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Russian drone breaches Polish airspace; Finland names An-124 in Porvoo violation; Russia hits Kyiv after truce; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths). Poland's Operational Command says a Russian drone breached Polish airspace at 19:24 on 26 December and likely crashed about 12 km south of Hrubieszów. It says Ukrainian electronic warfare most likely diverted it. Yle reports that Finland's Border Guard names the 25 December Porvoo intruder as a Russian An-124. We log neither yet, because we have not opened the official texts. Russia struck Kyiv within hours of the truce ending. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s2",
+    "s3",
+    "s4",
+    "s10"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 comes from the Finnish and Romanian shoot-downs within 30 days. A Russian drone crashing in Poland and an armed Kh-101 over Finland in one week show how an accident could cause deaths, but no one has been hurt and both look unintended. Unchanged."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 20,
+          "term": "highly_unlikely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No serious airspace incident in 12 months; 2 logged in 30 days against a 8.3 monthly baseline. The Hrubieszów crash shows strike routes reach Poland again after the truce, but it caused no harm. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One serious sabotage incident in 12 months; 1 logged in 30 days against 1.7 a month. Nothing new in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Nine serious maritime incidents in 12 months, mostly Black Sea ship strikes. Russia's Defence Ministry claims it hit an Odesa-bound cargo ship after the truce. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No serious cyber or EW incident in 12 months and none logged in 30 days. Nothing new in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No deliberate Russian border crossing since 2022. Poland's interception of an Il-20 over international waters is routine probing. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "No raised readiness or release in 12 months; baseline 0.7 logged events a month. Nothing new in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No serious political or economic incident in 12 months; baseline 0.3 a month. Nothing new in the window. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: active strategic indicators on the Kaliningrad build-up (ind-redeployment) and Russian pretext narratives (ind-pretext) both name Lithuania.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because active strategic indicators on Russian redeployment toward the Baltics and pretext narratives name Latvia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1 because active strategic indicators name Estonia, including Russia's November warning that Tallinn was on the verge of triggering open war (ind-pretext).",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-pretext",
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: Russian strike routes near Moldova's border resumed after the truce, and Romania issued another drone alert in neighbouring Tulcea.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Russian drone breaches Polish airspace and likely crashes south of Hrubieszów",
+      "summary": "Poland's Operational Command said a Russian UAV breached Polish airspace at 19:24 on 26 December during a Russian raid on Ukraine. It said the drone most likely entered because of Ukrainian electronic warfare. Search teams went to a suspected crash site about 12 km south of Hrubieszów, and no injuries were reported. Tusk called the drone 'probably Russian'.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s2",
+        "s3",
+        "s1"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Finnish Border Guard names a Russian An-124 in the 25 December Porvoo airspace violation",
+      "summary": "Yle reports that Finland's Border Guard says a Russian armed forces An-124 transport, reportedly bound for Kaliningrad, was inside Finnish airspace off Porvoo for about two minutes on the evening of 25 December. The Border Guard opened a preliminary criminal investigation. The defence minister called it a suspected territorial violation.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Russia strikes Kyiv energy within hours of truce ending; Zelensky warns of massive pre-New Year strike",
+      "summary": "Russia struck Kyiv shortly after the 48-hour Christmas truce ended at 00:01 Moscow time on 26 December, killing one person and injuring at least 12, according to Kyiv's mayor. Zelensky says 11 ballistic missiles were used and more than 3,000 Kyiv apartment blocks lost heating. He says intelligence shows Russia preparing a massive strike before New Year.",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says it struck Darnytsia CHP-4 because it powers Ukraine's defence industry, and hit a cargo ship carrying military cargo to Odesa.",
+      "source_ids": [
+        "s9",
+        "s10",
+        "s25",
+        "s8",
+        "s11"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Christmas truce ends without extension as both sides trade violation counts",
+      "summary": "Ukraine's General Staff counts 7,383 Russian violations during the 48-hour truce, including 6,213 drone strikes and 129 assaults. Russia's Defence Ministry claims 5,924 Ukrainian violations. Two more agreed truces remain: 31 December–1 January and 6–7 January.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry claims 5,924 Ukrainian violations and says each received 'an adequate response' (translated).",
+      "source_ids": [
+        "s12",
+        "s13",
+        "s21"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Finland seeks Russian explanation for Kh-101 as NATO and EU pledge to bolster the eastern flank",
+      "summary": "Defence Minister Häkkänen said Finland has 'signs that Russia has blundered or aimed the missile incorrectly' (translated), and sees no immediate military threat. Yle reports that Finnish and Russian border authorities will meet early next week. NATO says it will keep strengthening eastern defences, the EU voiced solidarity, and Sweden joins Finnish air and sea surveillance.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s6",
+        "s7",
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Polish jets intercept a Russian Il-20 over the Baltic flying without a flight plan",
+      "summary": "Polish fighters from Malbork intercepted a Russian Il-20 reconnaissance aircraft over international waters about 140 km north of Łeba on 26 December. Defence Minister Kosiniak-Kamysz says it flew without a flight plan or active transponder. Polish airspace was not violated, so we do not log it.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS reported the Polish claim alongside Russia's Defence Ministry's standing line that all Russian military flights follow international rules.",
+      "source_ids": [
+        "s14",
+        "s15"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff reported 130 combat clashes on 26 December, with Russia using 164 guided bombs and 3,200 kamikaze drones as fighting resumed after the truce. We saw no sign of collapse or breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s24"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Russia's Defence Ministry says it downed 172 Ukrainian drones in daytime on 26 December over regions including Perm Krai and Samara, after 87 overnight. We opened no Ukrainian claim or site confirmation, so we log no strike.",
+      "development_ids": [],
+      "source_ids": [
+        "s20"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia struck Kyiv's energy grid shortly after the truce ended, and Zelensky warns of a massive strike before New Year. Ukraine's Air Force says 146 of 187 daytime attack drones were downed or jammed, with jet drones heading for Volyn and Lviv regions near Poland.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s9",
+        "s10",
+        "s19"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "The 48-hour truce ended without extension. Kyiv counts 7,383 Russian violations, and Moscow claims 5,924 Ukrainian ones. The 31 December–1 January window is next.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s12",
+        "s13",
+        "s21"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "A Russian drone breached Polish airspace and likely crashed near Hrubieszów. Finland's Border Guard names an An-124 in the Porvoo violation. Romania issued another RO-Alert for drones in northern Tulcea, with no confirmed entry. Both entries are held for logging until we open the official texts.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s2",
+        "s4",
+        "s16"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims it hit a dry-cargo ship carrying military cargo to Odesa after the truce. We found no confirmation and no strike in Romanian or Bulgarian waters.",
+      "development_ids": [],
+      "source_ids": [
+        "s9"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Polish jets intercepted a Russian Il-20 flying without a flight plan over the Baltic, and an An-124 bound for Kaliningrad is suspected of crossing Finnish airspace. Both point to busy Kaliningrad air traffic.",
+      "development_ids": [
+        "d6",
+        "d2"
+      ],
+      "source_ids": [
+        "s14",
+        "s15",
+        "s4"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "NATO says it will keep strengthening the eastern flank after the Kh-101 incident, EU leaders and Estonia backed Finland, and Sweden joins Finnish surveillance. Yle reports Trump replied to Stubb's contact about the missile.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s17",
+        "s18",
+        "s23",
+        "s22",
+        "s6"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new incident, although two qualify on the facts. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found nothing else dated inside the window.\n\nPoland's Operational Command, quoted by Reuters via The Moscow Times and by LB.ua, says a Russian UAV breached Polish airspace at 19:24 on 26 December. It says the drone entered 'most likely as a result of the impact of Ukrainian electronic warfare measures'. Search teams went to a suspected crash site about 12 km south of Hrubieszów, and no injuries were reported. Our rules require the host statement as a source, and we could not open the Command's own text. We therefore hold the incident for logging. Logging it would change neither the rung nor Poland's floor. We assess it likely (70%) that jamming diverted the drone, and unlikely (25%) that it was a deliberate probe. It is the fourth Russian entry into Poland we know of since July. It fits A3.\n\nYle reports that Finland's Border Guard names the 25 December Porvoo intruder as a Russian An-124 bound for Kaliningrad. It says the aircraft was in Finnish airspace for about two minutes, and it has opened a criminal investigation. We hold this one for the same reason. Häkkänen says Finland has 'signs that Russia has blundered' with the Kh-101 (translated), and border authorities meet early next week. This supports our view that the missile was misrouted, not aimed at Finland, and A1 holds.\n\nThe truce ended without extension. Russia's Defence Ministry says it hit Kyiv's Darnytsia CHP-4 and a cargo ship bound for Odesa. Zelensky says Russia used 11 ballistic missiles, and that intelligence shows a massive strike coming before New Year. Drone tracks over Volyn and Lviv regions near Poland show strike routes back at the border. We expect more stray drones near Poland, Romania and Moldova this week. A5 holds: the pauses are brief, and they are bracketed by barrages.",
+    "change_my_mind": "An official finding that the Hrubieszów drone flew a steady course into Poland with no sign of jamming, or evidence that the Kh-101 was aimed at Finland, would raise the airspace odds and weaken A1 and A3.",
+    "competing_explanations": [
+      {
+        "subject": "Russian drone crash near Hrubieszów, 26 December",
+        "hypotheses": [
+          {
+            "label": "Diverted by Ukrainian electronic warfare",
+            "assessment": "Poland's Operational Command says this is the most likely cause. It fits a mass raid with jet drones routed over Volyn toward Lviv region, close to the border.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Deliberate Russian probe of Polish air defence",
+            "assessment": "A single drone after the Kh-101 over Finland could test reactions. No official has suggested intent, and there was no follow-on activity.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-005",
+      "probability": 97,
+      "note": "Yle reports Finland's Border Guard names the Porvoo intruder as a Russian An-124 and has opened a criminal investigation. We resolve once we open an official text."
+    },
+    {
+      "id": "F-2026-024",
+      "probability": 5,
+      "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Five days remain."
+    },
+    {
+      "id": "F-2026-030",
+      "probability": 5,
+      "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Five days remain."
+    },
+    {
+      "id": "F-2026-033",
+      "probability": 2,
+      "note": "Russia's Defence Ministry claims a hit on an Odesa-bound cargo ship after the truce; no Black Sea shipping truce is in sight. Five days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A3",
+      "text": null,
+      "reason": "Poland attributes the Hrubieszów drone to Ukrainian jamming, and Finland sees signs of a Russian blunder with the Kh-101. Both fit spillover rather than preparation for attack."
+    }
+  ],
+  "taiwan": "The most direct effect is on interceptors. Zelensky says Russia used 11 ballistic missiles, some North Korean-made, in its post-truce strike, and he again pressed partners for interceptors. Patriot is Ukraine's main defence against ballistic missiles, so each new European or Ukrainian order competes with Taiwan's PAC-3 deliveries from the same constrained production. The Hrubieszów drone is also a lesson for Taiwan's air defence: Poland says Ukrainian jamming probably diverted the Russian drone across the border. Electronic warfare can push drones into civilian or neighbouring areas, so Taiwan's counter-drone plans need to track and dispose of drones that jamming has diverted. North Korean missiles in Russian salvoes also show Pyongyang's systems gaining combat experience near Taiwan's region.",
+  "next_72h": [
+    {
+      "date": "2026-12-28",
+      "event": "Finnish and Russian border authorities are expected to meet early in the week over the Kh-101 that entered Finland.",
+      "why": "Russia's explanation, or refusal to give one, will shape our view on whether the missile was misrouted or deliberate."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Polish findings on the drone wreckage near Hrubieszów, and the Operational Command's own text.",
+      "why": "This would confirm the drone's type and cause, and let us log the incident."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "The window for the massive Russian strike Zelensky warns of before the 31 December truce.",
+      "why": "Mass raids over western Ukraine are the main source of stray drones and missiles into Poland, Romania and Moldova."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 187,
+      "unit": "count",
+      "period": "26 Dec, 07:00–18:30 Kyiv",
+      "source_ids": [
+        "s19"
+      ],
+      "note": "Daytime raid only; Ukraine's Air Force says 147 were jet-powered."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 146,
+      "unit": "count",
+      "period": "26 Dec, 07:00–18:30 Kyiv",
+      "source_ids": [
+        "s19"
+      ],
+      "note": "Downed or jammed; hits recorded at 22 locations."
+    },
+    {
+      "id": "ru_missiles_launched",
+      "value": 11,
+      "unit": "count",
+      "period": "night of 25–26 Dec",
+      "source_ids": [
+        "s25"
+      ],
+      "note": "Ballistic missiles, per Zelensky; some North Korean-made."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Russian drone violates Polish airspace before crashing, officials say",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+      "language": "en",
+      "published_at": "2026-12-27T04:18:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Polish Army Says Airspace Breached by Russian Drone",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+      "language": "en",
+      "published_at": "2026-12-27T04:55:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Poland says Russian drone violated airspace near Hrubieszów",
+      "outlet": "LB.ua",
+      "category": "ua_independent",
+      "url": "https://en.lb.ua/news/2026/12/26/56384_poland_says_russian_drone.html",
+      "language": "en",
+      "published_at": "2026-12-26",
+      "accessed_at": "2026-12-27T06:05:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Rajavartiolaitos: Epäillyn alueloukkauksen kesto oli noin kaksi minuuttia (Border Guard: the suspected violation lasted about two minutes, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264043?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-26T18:19:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-27T00:48:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Puolustusministeri Häkkänen: Meillä on merkkejä siitä, että Venäjä on sählännyt (Defence Minister Häkkänen: we have signs that Russia has blundered, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264058?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-26T23:48:00+08:00",
+      "accessed_at": "2026-12-27T06:03:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Suomen ja Venäjän rajaviranomaiset tapaavat alkuviikosta – Suomi haluaa tietää, miksi ohjus tuli yli rajan (Finnish and Russian border authorities to meet early next week, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264051?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-26T22:21:00+08:00",
+      "accessed_at": "2026-12-27T06:03:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Zelensky: Russian strikes came both on the eve of the ceasefire and immediately after it ended",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22374",
+      "language": "en",
+      "published_at": "2026-12-27T00:32:00+08:00",
+      "accessed_at": "2026-12-27T06:06:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "С окончанием действия режима прекращения огня ВС РФ нанесли групповой удар (After the ceasefire ended, Russian forces carried out a group strike, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70291",
+      "language": "ru",
+      "published_at": "2026-12-26T12:53:00+08:00",
+      "accessed_at": "2026-12-27T06:06:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "language": "en",
+      "published_at": "2026-12-26T22:39:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "outlet": "DW",
+      "category": "intl_press",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf",
+      "language": "en",
+      "published_at": "2026-12-27T01:10:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "За 48 годин припинення вогню росія порушила його 7 383 рази (Russia violated the 48-hour ceasefire 7,383 times, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43281",
+      "language": "uk",
+      "published_at": "2026-12-26T12:32:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Главное за день: 5924 случая нарушения перемирия украинской стороной (Day summary: 5,924 Ukrainian truce violations, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70310",
+      "language": "ru",
+      "published_at": "2026-12-27T03:12:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Polish Air Force intercepts Russian reconnaissance aircraft over international waters",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069532/",
+      "language": "en",
+      "published_at": "2026-12-26T22:53:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Два польских истребителя сопроводили российский самолет Ил-20 над Балтийским морем (Two Polish fighters escorted a Russian Il-20 over the Baltic, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/412858",
+      "language": "ru",
+      "published_at": "2026-12-27T04:07:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Mesaj RO-Alert emis în nordul județului Tulcea, în a doua zi de Crăciun (RO-Alert issued in northern Tulcea on the second day of Christmas, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-in-a-doua-zi-de-craciun-exista-riscul-caderii-unor-drone-4095659",
+      "language": "ro",
+      "published_at": "2026-12-27T01:49:00+08:00",
+      "accessed_at": "2026-12-27T06:06:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "outlet": "The Guardian",
+      "category": "intl_press",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "language": "en",
+      "published_at": "2026-12-26T06:54:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "UE și NATO, alături de Finlanda după ce a doborât o rachetă rusească (EU and NATO stand with Finland after it downed a Russian missile, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ue-si-nato-alaturi-de-finlanda-dupa-ce-a-doborat-o-racheta-ruseasca-intrata-in-spatiul-sau-aerian-reactia-liderilor-europeni-4095539",
+      "language": "ro",
+      "published_at": "2026-12-26T21:52:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Ukrainian air defence downs or jams almost 150 attack drones during the day, hits recorded at 22 locations",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069540/",
+      "language": "en",
+      "published_at": "2026-12-27T00:38:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "В течение дня перехвачены и уничтожены 172 украинских БПЛА (172 Ukrainian drones intercepted during the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70306",
+      "language": "ru",
+      "published_at": "2026-12-27T01:11:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+      "language": "en",
+      "published_at": "2026-12-26T17:37:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "TPK: Trump vastasi Stubbin yhteydenottoon Pyhäjärvellä alas ammutusta venäläisohjuksesta (President's office: Trump replied to Stubb's contact about the missile, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264063?origin=rss",
+      "language": "fi",
+      "published_at": "2026-12-27T01:06:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Estonian leaders support Finland after suspected Russian missile shot down",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+      "language": "en",
+      "published_at": "2026-12-26T16:26:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Оперативна інформація станом на 22:00 26.12.2026 (Operational update as of 22:00 on 26 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43293",
+      "language": "uk",
+      "published_at": "2026-12-27T04:01:00+08:00",
+      "accessed_at": "2026-12-27T06:00:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "Провів селектор по ситуації в українських областях після російських ударів (Zelensky holds call on the regions after Russian strikes, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22372",
+      "language": "uk",
+      "published_at": "2026-12-26T20:44:00+08:00",
+      "accessed_at": "2026-12-27T06:06:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-27T05:42:50+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 8.3
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1688,
+    "source_count": 25,
+    "source_category_count": 7
+  }
+}
