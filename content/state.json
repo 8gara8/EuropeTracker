@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "ladder": {
     "current_rung": 3,
     "next_rung_odds": {
@@ -13,12 +13,12 @@
     {
       "pathway": "airspace",
       "serious_odds": {
-        "probability": 20,
-        "term": "highly_unlikely",
-        "confidence": "moderate"
+        "probability": 25,
+        "term": "unlikely",
+        "confidence": "low"
       },
       "impact": 3,
-      "trend": "flat"
+      "trend": "up"
     },
     {
       "pathway": "sabotage",
@@ -426,11 +426,11 @@
     }
   ],
   "weekly": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-28",
     "medium_term": {
       "question": "Will a Russian drone, missile or debris kill anyone on the land territory of a NATO or EU member state between 2 November 2026 and 2 November 2027?",
       "estimate": {
-        "probability": 40,
+        "probability": 45,
         "term": "realistic_possibility",
         "confidence": "low"
       }

@@ -1,0 +1,965 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "window": {
+    "start": "2026-12-27T05:30:00+08:00",
+    "end": "2026-12-28T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-28T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": true,
+  "title": "Geran explodes near Moldovan homes; Poland names Geran-5; Finland confirms Kh-101; airspace odds edge up; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths). We log no new incident, because we could not open the official texts. Moldova's Defence Ministry reported four drone violations on 27 December, and police say a Geran-type drone exploded in a field about 250 metres from homes near Mihăileni. Lublin prosecutors say the drone that crashed near Hrubieszów on 26 December was most likely a Geran-5 whose warhead exploded. Finnish police confirmed that the 23 December object was a Russian Kh-101. We raise the airspace serious-incident odds to unlikely (25%). A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s2",
+    "s4",
+    "s5",
+    "s7"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Rung 3 rests on the Finnish Kh-101 shoot-down (23 December) and the Romanian balloon shoot-down (15 December). Armed Gerans exploding in Poland and Moldova show a path to deaths, but no one has been hurt. The odds stay unlikely (35%)."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 25,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "up",
+        "rationale": "Base rate: no serious incident in 12 months. Raised 5 points because armed munitions detonated or landed in Finland, Poland and Moldova within five days, one 250 m from homes, and Zelensky warns a mass strike is coming.",
+        "source_ids": [
+          "s1",
+          "s5",
+          "s7",
+          "s18"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "One incident in 30 days against a baseline of 1.7 a month, and one serious case in 12 months. Nothing new in the window.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Nine serious incidents in 12 months, driven by Black Sea strikes. Russia's Defence Ministry claims another hit on a cargo ship off Odesa. Unchanged.",
+        "source_ids": [
+          "s17"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No incidents in 30 days and none serious in 12 months. UK spoofing figures cover 2025, so they are background. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "No Russian crossing of a NATO land border since 2022. The Kaliningrad build-up claims remain unverified. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "No change in readiness, and no IAEA safety event in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Baseline of 0.3 incidents a month, and none serious in 12 months. Lavrov's remarks are rhetoric. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2, because active strategic indicators on the Kaliningrad build-up and Russian pretext narratives name Lithuania.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1, because active strategic indicators on redeployment toward the Baltics and Russian pretext narratives name Latvia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1, because the Foreign Ministry's 'open war' warning (ind-pretext) and redeployment toward the Baltics name Estonia.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1. Moldova reported four drone violations on 27 December, and a Geran exploded near homes; we have not logged them yet.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Moldova reports four drone violations; Geran-type drone explodes about 250 metres from homes in Briceni district",
+      "summary": "Moldova's Defence Ministry reported four unauthorised drone flights on 27 December. Northern airspace closed for 15 minutes. Police say a drone resembling a Geran exploded near Mihăileni around 02:20, about 250 metres from the nearest home, leaving a crater five metres wide. No injuries were reported. The Foreign Ministry called the incidents 'gross violations of Moldova's sovereignty' (translated).",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s23"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Polish prosecutors say the drone that crashed near Hrubieszów was most likely a Geran-5 whose warhead exploded",
+      "summary": "Lublin prosecutor Marcin Kozak said that 'with a high degree of probability' the drone that crashed near Hrubieszów on 26 December was a jet-powered Geran-5. Its warhead exploded, and investigators ruled out a cruise missile. Defence Minister Kosiniak-Kamysz says Ukrainian electronic warfare diverted it. No one was hurt.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Finnish police confirm the object downed on 23 December was a Russian Kh-101; NATO AWACS to deploy north in January",
+      "summary": "Finnish police, after a joint inspection of the impact site, confirmed that the missile which entered Finnish airspace on 23 December was a Russian Kh-101. The National Bureau of Investigation is still determining the explosive load. A senior NATO military official told Yle that an AWACS will be based in the north next month and that Russia 'must stop its aggression' (translated).",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0123"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 2,
+      "russian_framing": null,
+      "source_ids": [
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Ukraine says it struck Bryansk's Elektrodetal plant using only Ukrainian-made missiles",
+      "summary": "Ukraine's General Staff, relaying Zelensky, says FP-5 Flamingo, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal plant in Bryansk region. Ukraine says the plant makes components for Iskander and Kinzhal missiles. Kyiv calls it its first strike on Russia using only domestic missile and ballistic capabilities. The Kyiv Independent could not verify the damage.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0120"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s11",
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Russia keeps up post-truce drone strikes; Zelensky warns of a 'massive' attack before the New Year truce",
+      "summary": "Ukraine's Air Force says Russia launched 229 drones overnight into 27 December, 144 of them jet-powered, and 161 more by day. Strikes killed one person in Kyiv and one in Kremenchuk, where 29 were injured. Russia's Defence Ministry claims hits on a 330 kV substation in Kovel, about 60 km from Poland, and on a cargo ship off Odesa.",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says it struck energy facilities that supply Ukraine's defence industry and a ship carrying military cargo to Ukraine.",
+      "source_ids": [
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s21"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Lavrov sees no prospect of rapprochement with current Western elites",
+      "summary": "Lavrov told 'Moscow. Kremlin. Putin' that convergence with the West 'will happen at some point' (translated), but that he sees no prospects with current Western elites. He said calls from the leaders of Norway and Finland had not changed Western actions. He did not mention NATO.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Lavrov says Russia stays open to contact, but that Western actions have not changed despite conversations.",
+      "source_ids": [
+        "s19"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "TASS, citing Russia's Defence Ministry, claims Russian forces captured Svyatohorivka and Lyman in Donetsk region; we have not verified this. Ukraine's General Staff counted 131 combat clashes on 27 December. We found no sign of a collapse or a breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s20",
+        "s24"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims it struck the Elektrodetal plant in Bryansk region with FP-5, Neptune, Sapsan and FP-7 missiles, its first strike on Russia with only domestic missiles. We opened no Russian official acknowledgement, so verification is 1.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s11",
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "There were 229 drones overnight and 161 by day; 101 of the 127 downed by day were jet-powered. Deaths were reported in Kyiv and Kremenchuk. Russia claims a hit on a Kovel substation near Poland. Zelensky expects a 'massive' strike before the New Year truce.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s21"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Lavrov sees no prospects with current Western elites. The New Year truce window remains the only agreed pause, and Zelensky expects Russia to bracket it with strikes.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s19",
+        "s18"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Two cases await logging: four Moldovan violations including a Geran blast near Mihăileni, and a Geran-5 detonating near Hrubieszów. Finnish police confirmed the logged 23 December object was a Russian Kh-101. Romania scrambled F-16s over a target in Moldovan airspace. Searches found nothing in Lithuania, Latvia or Estonia.",
+      "development_ids": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s13"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims a drone hit a dry-cargo ship southwest of Odesa carrying military cargo. We found no strike in Romanian or Bulgarian waters and no Baltic cable incident.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s17"
+      ]
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "A senior NATO military official told Yle that an AWACS now flying from Greece over Poland will be based in the north in January, and that Russia must stop its aggression. Romania's ambassador to Moldova accused Russia of 'contempt for international law' (translated).",
+      "development_ids": [
+        "d3",
+        "d1"
+      ],
+      "source_ids": [
+        "s10",
+        "s23"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [
+    {
+      "id": "INC-2026-0123",
+      "changes": {
+        "attribution": null,
+        "attribution_note": null,
+        "rung": null,
+        "serious": null,
+        "casualties": null,
+        "disruption_hours": null,
+        "summary": "An object crossed Finland's eastern border near Parikkala at 11:18 on 23 December, and Hornets downed it near Pyhäjärvi at about 11:55. Finnish police confirmed on 27 December, after a site inspection, that it was a Russian Kh-101 cruise missile. The NBI is still examining the explosive load. No one was hurt.",
+        "host_statement": null
+      },
+      "add_sources": [
+        {
+          "title": "Finland confirms it shot down Russian Kh-101 cruise missile",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+          "published_at": "2026-12-28T05:22:00+08:00"
+        },
+        {
+          "title": "Finland confirms downed cruise missile was Russian",
+          "outlet": "UK Defence Journal",
+          "category": "intl_press",
+          "url": "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian/",
+          "published_at": "2026-12-28T01:01:00+08:00"
+        }
+      ],
+      "reason": "Police confirm the object was a Russian Kh-101. We hold attribution at 2 until we open the police text itself."
+    }
+  ],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0120",
+      "date": "2026-12-27",
+      "target_name": "Elektrodetal plant, Karachev",
+      "target_type": "defence_industry",
+      "region": "Bryansk Oblast",
+      "occupied_territory": false,
+      "lat": 53.12,
+      "lon": 34.98,
+      "distance_km": 130,
+      "weapon": "missile",
+      "weapon_detail": "FP-5, Neptune, Sapsan, FP-7",
+      "western_weapon": false,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff, relaying Zelensky, claims FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal plant, which it says makes Iskander and Kinzhal components. Kyiv calls it its first strike using only Ukrainian missiles. The exact time is not stated, and no Russian acknowledgement was opened.",
+      "sources": [
+        {
+          "title": "Важлива наша далекобійна операція... завод «Електродеталь» (Our important long-range operation: the Elektrodetal plant, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43299",
+          "published_at": "2026-12-27T20:55:00+08:00"
+        },
+        {
+          "title": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+          "published_at": "2026-12-27T23:26:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-28",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk stays at rung 3, but the airspace pathway rises to unlikely (25%). We log no new incident. Three cases qualify on the facts, but in each case we could not open the host government's own text, so we hold them.\n\nThe common thread is armed munitions reaching European ground. Lublin prosecutors say the drone that crashed near Hrubieszów was most likely a jet-powered Geran-5, and that its warhead exploded. In Moldova, police say a Geran-type drone exploded about 250 metres from the nearest home near Mihăileni. The Defence Ministry reported four violations that day and closed northern airspace for 15 minutes. Finnish police confirmed the 23 December object was a Russian Kh-101. Within five days, three countries had explosive-laden Russian munitions land or be shot down on their territory. That is why we move airspace odds up 5 points, despite a zero base rate of serious incidents over 12 months. No one has been hurt, and the margin was a field.\n\nWe assess that these are spillover, not deliberate attacks. Poland's defence minister blames Ukrainian electronic warfare for diverting the Geran-5. The Moldovan crashes sit on strike routes toward Odesa and western Ukraine. The Kh-101 shows no sign of intent, according to Stubb. A1 and A3 hold. The risk comes from volume. Ukraine's Air Force counted 390 drones in about 24 hours, most of them jet-powered, which are harder to intercept and more likely to stray. Russia's Defence Ministry claims a hit on a substation in Kovel, about 60 km from Poland. Zelensky warns that a 'massive' strike is coming before the New Year truce. We expect more entries into Poland, Moldova and Romania this week.\n\nLavrov's remarks and the short truce windows confirm A5: pauses are brief and bracketed by barrages, with no move toward a durable ceasefire. Searches for Lithuania, Latvia, Estonia and Romania found no new incursion in the window.",
+    "change_my_mind": "An official finding that the Hrubieszów or Mihăileni drones were aimed at targets on Polish or Moldovan soil would challenge A1. A week of mass raids with no border entries would argue for cutting the airspace odds back to 20%.",
+    "competing_explanations": [
+      {
+        "subject": "Geran entries into Poland (26 Dec) and Moldova (27 Dec)",
+        "hypotheses": [
+          {
+            "label": "Diverted by jamming or misrouted on strike routes",
+            "assessment": "Fits Poland's defence minister's account, the routes toward Volyn and Odesa, and the brief exits back into Ukraine that Moldova reported.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Deliberate probes of NATO and Moldovan reactions",
+            "assessment": "Detonating warheads and repeated crossings are consistent with probing. No official has alleged intent, and the timing tracks Russia's strike waves.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-001",
+      "probability": 25,
+      "note": "A Geran-5 warhead detonated in Poland and the Kh-101 over Finland was armed. Moldova shows the same pattern near homes. Mass raids are expected before New Year."
+    },
+    {
+      "id": "F-2026-008",
+      "probability": 60,
+      "note": "A Geran exploded about 250 m from homes near Mihăileni on 27 December, and there were four violations that day. No injuries. This confirms the risk; the odds are unchanged."
+    },
+    {
+      "id": "F-2026-024",
+      "probability": 3,
+      "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Four days remain."
+    },
+    {
+      "id": "F-2026-030",
+      "probability": 3,
+      "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Four days remain."
+    },
+    {
+      "id": "F-2026-033",
+      "probability": 1,
+      "note": "Russia claims another hit on an Odesa-bound cargo ship, and no Black Sea shipping truce is in sight. Four days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [],
+  "taiwan": "The most direct lesson is air defence against jet-powered drones. On 27 December, 101 of the 127 drones Ukraine downed by day were jet-powered. These are faster and harder to stop with guns and cheap interceptors, which pushes demand toward the missile interceptors Taiwan also needs. Finland's Hornets downed a Kh-101 without visual identification, a reminder that cruise-missile defence needs early warning and clear rules of engagement. Ukraine's first strike using only domestic missiles is a precedent for indigenous long-range strike that does not depend on US release decisions. This is relevant to Taiwan's own missile programmes. The size of the effect is modest. Nothing today changes US allocation decisions or China's calculus directly.",
+  "next_72h": [
+    {
+      "date": "2026-12-29",
+      "event": "Finnish and Russian border authorities are expected to meet over the Kh-101 and the Porvoo violation.",
+      "why": "Any Russian explanation or admission would bear on whether the missile was misrouted, which tests A1."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Possible Russian mass missile and drone strike before the New Year truce, as Zelensky has warned.",
+      "why": "Mass raids routed west drive stray entries into Poland, Moldova and Romania."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The New Year holiday truce window opens at 00:01 Kyiv time; F-2026-003, -013, -015, -024, -030 and -033 fall due.",
+      "why": "Whether long-range strikes pause tests A5 and F-2026-042, and several year-end forecasts resolve."
+    }
+  ],
+  "weekly_outlook": {
+    "medium_term": {
+      "question": "Will a Russian drone, missile or debris kill anyone on the land territory of a NATO or EU member state between 2 November 2026 and 2 November 2027?",
+      "estimate": {
+        "probability": 45,
+        "term": "realistic_possibility",
+        "confidence": "low"
+      },
+      "text": "We raise this from 40% to 45%, still a realistic possibility. In the past two weeks, an armed Kh-101 crossed about 300 km of Finland, a Geran-5 warhead detonated in Poland, and a Geran exploded 250 metres from homes in Moldova. Moldova is outside this question but shows the same routes. The structural drivers persist. Russia's mass raids are now mostly jet-powered drones, Zelensky expects more before New Year, and routes run along the Polish, Romanian and Moldovan borders. Since 2022, the only death on NATO land was Przewodów in 2022, which keeps the base rate low. Poland's planned eastern-border engagement zone and NATO's added AWACS and fighter cover could cut the time munitions spend over allied land. A durable ceasefire would cut the near-term risk sharply, but we see no sign of one. What would move us: a fatal incident anywhere on the flank, a sustained fall in mass raids, or allies adopting rules to intercept over Ukraine."
+    },
+    "long_term": {
+      "question": "Will Russia carry out a deliberate, attributable armed attack on the territory of a NATO member by 2 November 2030?",
+      "estimate": {
+        "probability": 20,
+        "term": "highly_unlikely",
+        "confidence": "low"
+      },
+      "text": "Unchanged at highly unlikely (20%). This week's incidents look like spillover, not intent. Stubb and Poland's defence minister both point away from deliberate targeting, which supports A1 in the near term. The long-term risk rests on the indicators European services stress: Russian force regeneration, the planned Kaliningrad build-up (unverified at the claimed 40,000), and doubts about US posture after the 2026 withdrawals from Romania. European defence spending and production are rising, which strengthens deterrence over a 2–5 year horizon. A ceasefire that frees Russian forces would raise this estimate, as A5 implies. A US step back from Article 5 would raise it more."
+    },
+    "assumptions_check": [
+      {
+        "id": "A1",
+        "status": "holds",
+        "note": "Finland, Poland and Moldova all describe this week's munitions as strays or misroutes, not deliberate attacks.",
+        "text": "Russia avoids deliberate, attributable armed attacks on NATO territory while its main force is committed in Ukraine."
+      },
+      {
+        "id": "A2",
+        "status": "holds",
+        "note": "No new US statement on Article 5 this week. NATO is reinforcing northern surveillance with an AWACS deployment in January.",
+        "text": "The United States remains committed to defending NATO allies under Article 5."
+      },
+      {
+        "id": "A3",
+        "status": "holds",
+        "note": "The Geran entries track strike routes and Ukrainian jamming, and the Kh-101 looks misrouted. Nothing points to invasion preparation.",
+        "text": "Most airspace incidents are spillover from strikes on Ukraine or deliberate probes below the threshold of attack, not preparation for an invasion."
+      },
+      {
+        "id": "A4",
+        "status": "holds",
+        "note": "Germany's 22 December arrests and Poland's 21 December charges show the covert campaign continuing through the truce period.",
+        "text": "Russia's covert campaign in Europe (sabotage, cables, jamming) continues regardless of battlefield or diplomatic developments."
+      },
+      {
+        "id": "A5",
+        "status": "holds",
+        "note": "The Christmas truce was brief and bracketed by barrages, and Lavrov offers no path to a durable ceasefire.",
+        "text": "A ceasefire in Ukraine would lower near-term incident risk but raise medium-term risk as Russian forces reconstitute near NATO borders."
+      }
+    ],
+    "calibration_note": "No forecast resolved this week. Five past-due questions (F-2026-002, -022, -025, -028 and -036) stand at 1–3% and await official texts before we resolve them no. Most will likely score better than their base rates of 35–70%, because we cut them as each window ran down. Our backlog of unresolved items reflects a habit of waiting for primary texts that our tools often cannot open. Editors should consider allowing resolution on two independent press reports."
+  },
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 229,
+      "unit": "count",
+      "period": "night of 26–27 Dec",
+      "source_ids": [
+        "s14"
+      ],
+      "note": "Ukrainian Air Force figure; 144 were jet-powered Shahed-type drones."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 127,
+      "unit": "count",
+      "period": "27 Dec, 07:00–18:30 Kyiv",
+      "source_ids": [
+        "s21",
+        "s22"
+      ],
+      "note": "Of 161 daytime drones, 101 downed were jet-powered; hits at 17 locations."
+    },
+    {
+      "id": "ua_deep_strikes",
+      "value": 1,
+      "unit": "count",
+      "period": "27 Dec",
+      "source_ids": [
+        "s11"
+      ],
+      "note": "Elektrodetal, Bryansk region; claimed only."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
+      "language": "en",
+      "published_at": "2026-12-27T20:52:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Patru încălcări ale spațiului aerian al Republicii Moldova într-o singură zi (Four violations of Moldova's airspace in a single day, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/moldova/patru-incalcari-ale-spatiului-aerian-al-republicii-moldova-intr-o-singura-zi-o-drona-cu-propulsie-reactiva-a-patruns-dinspre-ucraina-4096613",
+      "language": "ro",
+      "published_at": "2026-12-28T02:57:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "МИД Молдовы осудил нарушение воздушного пространства и падение дрона в Бричанском районе (Moldova's Foreign Ministry condemns airspace violation and drone crash in Briceni district, translated)",
+      "outlet": "NewsMaker (Moldova)",
+      "category": "eu_regional_press",
+      "url": "https://newsmaker.md/ru/mid-moldovy-osudil-narushenie-vozdushnogo-prostranstva-i-padenie-drona-v-brichanskom-raione",
+      "language": "ru",
+      "published_at": "2026-12-27T16:51:00+08:00",
+      "accessed_at": "2026-12-28T06:03:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "В Бричанском районе упал беспилотник, похожий на «Герань» (A drone resembling a Geran fell in Briceni district, translated)",
+      "outlet": "NewsMaker (Moldova)",
+      "category": "eu_regional_press",
+      "url": "https://newsmaker.md/ru/v-brichanskom-raione-upal-bespilotnik-pohojii-na-geran",
+      "language": "ru",
+      "published_at": "2026-12-27T15:36:00+08:00",
+      "accessed_at": "2026-12-28T06:03:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Polish prosecutor's office believes Geran-5 drone crashed near Hrubieszów",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069634/",
+      "language": "en",
+      "published_at": "2026-12-28T00:22:00+08:00",
+      "accessed_at": "2026-12-28T06:05:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Drona rusească prăbușită în Polonia este, cel mai probabil, de tip Geran-5, anunță procurorii polonezi (Russian drone that crashed in Poland most likely a Geran-5, Polish prosecutors say, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ue/drona-ruseasca-prabusita-in-polonia-este-cel-mai-probabil-de-tip-geran-5-anunta-procurorii-polonezi-4096687",
+      "language": "ro",
+      "published_at": "2026-12-28T04:17:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Finland confirms it shot down Russian Kh-101 cruise missile",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+      "language": "en",
+      "published_at": "2026-12-28T05:22:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Finland confirms that Kh-101 missile violated its airspace",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069647/",
+      "language": "en",
+      "published_at": "2026-12-28T02:16:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Finland confirms downed cruise missile was Russian",
+      "outlet": "UK Defence Journal",
+      "category": "intl_press",
+      "url": "https://ukdefencejournal.org.uk/finland-confirms-downed-cruise-missile-was-russian/",
+      "language": "en",
+      "published_at": "2026-12-28T01:01:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Nato Ylelle: Nato lähettää tutkavalvontakoneensa Pohjoismaiden ylle tammikuussa (NATO to Yle: NATO sends its surveillance aircraft over the Nordic countries in January, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264121",
+      "language": "fi",
+      "published_at": "2026-12-28T04:10:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Важлива наша далекобійна операція... завод «Електродеталь» (Our important long-range operation: the Elektrodetal plant, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43299",
+      "language": "uk",
+      "published_at": "2026-12-27T20:55:00+08:00",
+      "accessed_at": "2026-12-28T06:08:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+      "language": "en",
+      "published_at": "2026-12-27T23:26:00+08:00",
+      "accessed_at": "2026-12-28T06:08:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
+      "language": "en",
+      "published_at": "2026-12-28T00:34:00+08:00",
+      "accessed_at": "2026-12-28T06:00:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
+      "language": "en",
+      "published_at": "2026-12-27T23:04:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Russian strike on Kremenchuk: number of injured rises to 29",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069644/",
+      "language": "en",
+      "published_at": "2026-12-28T01:38:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+      "language": "en",
+      "published_at": "2026-12-28T01:51:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Сегодня Вооруженными Силами Российской Федерации нанесены удары... электроподстанция 330 кВ в г. Ковеле (Today Russia's Armed Forces struck... a 330 kV substation in Kovel, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70334",
+      "language": "ru",
+      "published_at": "2026-12-27T21:58:00+08:00",
+      "accessed_at": "2026-12-28T06:08:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Тільки за цей тиждень... понад 1750 ударних дронів (This week alone, over 1,750 strike drones, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22375",
+      "language": "uk",
+      "published_at": "2026-12-27T16:59:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Ответ Министра иностранных дел С.В.Лаврова на вопрос программы «Москва. Кремль. Путин» (Lavrov's answer to 'Moscow. Kremlin. Putin', translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98960",
+      "language": "ru",
+      "published_at": "2026-12-28T04:45:00+08:00",
+      "accessed_at": "2026-12-28T06:08:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Кадры освобождения Святогоровки и Лимана в ДНР показали в Минобороны РФ (Russia's Defence Ministry shows footage of the 'liberation' of Svyatohorivka and Lyman, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/412978",
+      "language": "ru",
+      "published_at": "2026-12-28T02:48:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Ukrainian air defence downs 127 strike drones on 27 December: hits recorded at 17 locations",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069643/",
+      "language": "en",
+      "published_at": "2026-12-28T01:19:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Воздушные силы ВСУ: Россия в течение дня атаковала Украину 161 ударным БПЛА (Ukraine's Air Force: Russia attacked with 161 strike drones during the day, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/135064",
+      "language": "ru",
+      "published_at": "2026-12-28T01:23:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Ambasadorul României în Republica Moldova reacționează după prăbușirea dronei (Romania's ambassador to Moldova reacts to drone crash, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/ambasadorul-romaniei-in-republica-moldova-reactioneaza-dupa-ce-o-drona-s-a-prabusit-pe-teritoriul-tarii-rusia-demonstreaza-dispret-4096229",
+      "language": "ro",
+      "published_at": "2026-12-27T21:40:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Оперативна інформація станом на 22:00 27.12.2026 щодо відбиття російського вторгнення (Operational update as of 22:00 on 27 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43301",
+      "language": "uk",
+      "published_at": "2026-12-28T04:01:00+08:00",
+      "accessed_at": "2026-12-28T06:10:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-28T05:44:07+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 2,
+        "baseline_monthly": 8
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1686,
+    "source_count": 24,
+    "source_category_count": 7
+  }
+}

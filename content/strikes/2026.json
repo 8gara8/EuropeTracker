@@ -4201,6 +4201,43 @@
       "seed": false,
       "added": "2026-12-23",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0120",
+      "date": "2026-12-27",
+      "target_name": "Elektrodetal plant, Karachev",
+      "target_type": "defence_industry",
+      "region": "Bryansk Oblast",
+      "occupied_territory": false,
+      "lat": 53.12,
+      "lon": 34.98,
+      "distance_km": 130,
+      "weapon": "missile",
+      "weapon_detail": "FP-5, Neptune, Sapsan, FP-7",
+      "western_weapon": false,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff, relaying Zelensky, claims FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal plant, which it says makes Iskander and Kinzhal components. Kyiv calls it its first strike using only Ukrainian missiles. The exact time is not stated, and no Russian acknowledgement was opened.",
+      "sources": [
+        {
+          "title": "Важлива наша далекобійна операція... завод «Електродеталь» (Our important long-range operation: the Elektrodetal plant, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43299",
+          "published_at": "2026-12-27T20:55:00+08:00"
+        },
+        {
+          "title": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says",
+          "outlet": "The Moscow Times",
+          "category": "ru_by_independent",
+          "url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+          "published_at": "2026-12-27T23:26:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-28",
+      "updated": null
     }
   ]
 }

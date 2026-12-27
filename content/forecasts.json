@@ -17,6 +17,11 @@
           "date": "2026-11-21",
           "probability": 20,
           "note": "Two Kh-101s crashed in Poland on 20 November; one landed several hundred metres from buildings. It is the second Kh-101 in Poland since July."
+        },
+        {
+          "date": "2026-12-28",
+          "probability": 25,
+          "note": "A Geran-5 warhead detonated in Poland and the Kh-101 over Finland was armed. Moldova shows the same pattern near homes. Mass raids are expected before New Year."
         }
       ],
       "status": "open",
@@ -211,6 +216,11 @@
           "date": "2026-12-10",
           "probability": 60,
           "note": "Likely Geran wreckage fell near Tîrnova on 9 December after an explosion; no one was hurt. This confirms the risk but does not change the odds."
+        },
+        {
+          "date": "2026-12-28",
+          "probability": 60,
+          "note": "A Geran exploded about 250 m from homes near Mihăileni on 27 December, and there were four violations that day. No injuries. This confirms the risk; the odds are unchanged."
         }
       ],
       "status": "open",
@@ -847,6 +857,11 @@
           "date": "2026-12-27",
           "probability": 5,
           "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Five days remain."
+        },
+        {
+          "date": "2026-12-28",
+          "probability": 3,
+          "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Four days remain."
         }
       ],
       "status": "open",
@@ -1055,6 +1070,11 @@
           "date": "2026-12-27",
           "probability": 5,
           "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Five days remain."
+        },
+        {
+          "date": "2026-12-28",
+          "probability": 3,
+          "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Four days remain."
         }
       ],
       "status": "open",
@@ -1159,6 +1179,11 @@
           "date": "2026-12-27",
           "probability": 2,
           "note": "Russia's Defence Ministry claims a hit on an Odesa-bound cargo ship after the truce; no Black Sea shipping truce is in sight. Five days remain."
+        },
+        {
+          "date": "2026-12-28",
+          "probability": 1,
+          "note": "Russia claims another hit on an Odesa-bound cargo ship, and no Black Sea shipping truce is in sight. Four days remain."
         }
       ],
       "status": "open",
