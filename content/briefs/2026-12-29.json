@@ -1,0 +1,937 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "window": {
+    "start": "2026-12-28T05:30:00+08:00",
+    "end": "2026-12-29T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-29T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Putin admits Kh-101 over Finland was Russian; Poland's Geran-5 crash logged; SVR threatens radars in Poland and Romania; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths). Finland's presidential office says Putin acknowledged in a 28 December call that the missile downed on 23 December was Russian and strayed because of a technical malfunction. We raise its attribution to 3. Lublin prosecutors say a Geran-5 warhead exploded at Miętkie-Kolonia on 26 December, damaging three farms. Now that we have opened their statement, we log the incident. Russia's foreign intelligence service named German radars planned for Poland and Romania as first targets in a war with NATO. Zelensky says Russia is readying about 70 missiles. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s2",
+    "s4",
+    "s6",
+    "s8"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Four rung-3 incidents in 30 days: Romania, Finland and now Poland, where the Geran-5 is logged. None caused deaths. Putin's admission supports accident over intent. Zelensky expects a 70-missile raid before the New Year truce, so the volume that drives stray munitions stays high. Odds are unchanged."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 25,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 3 incidents in 30 days with today's log, against 8 a month over 90 days; no serious incident in 12 months. Held at 25%: armed munitions keep landing near homes, and a 70-missile raid is expected.",
+        "source_ids": [
+          "s4",
+          "s8"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 1 incident in 30 days, against 1.7 a month over 90 days, and 1 serious incident in 12 months. We found no new plot or attribution in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 9 serious incidents in 12 months, driven by Black Sea ship strikes; none logged in 30 days. Russia keeps claiming hits on Odesa-bound ships. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base: no incidents in 30 or 90 days and no serious incident in 12 months. We found no attributed disruption in Europe in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base: no Russian border crossing since 2022. The SVR's conditional threat to radars in Poland and Romania is rhetoric, not movement. Unchanged.",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base: 0.7 incidents a month over 90 days and no serious incident in 12 months. We found no readiness change or IAEA safety event in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 0.3 incidents a month over 90 days. Fico's Kremlin visit signals friction but blocks no EU or NATO decision. Unchanged.",
+        "source_ids": [
+          "s12"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the rung-1 floor because active indicators name Lithuania: the Kaliningrad build-up (ind-redeployment) and Russian pretext narratives (ind-pretext).",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "No incident in 30 days, but active strategic indicators name Latvia: the Kaliningrad build-up and Russian pretext narratives about the Baltics.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Russia's Foreign Ministry warned Tallinn it is 'on the verge of triggering open war' (ind-pretext). Herem says the situation near Estonia has worsened over six months.",
+        "source_ids": [
+          "s13"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor. Moldova's Defence Ministry reported four drone violations on 27 December, and a Geran is reported to have exploded near homes. These are unlogged because we have not opened the ministry's text.",
+        "source_ids": [
+          "s20"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "SK",
+        "score": 1,
+        "previous_score": null,
+        "reason": "Fico met Putin in the Kremlin on 28 December. Putin pitched restoring trade, which puts Slovakia's sanctions stance in play.",
+        "source_ids": [
+          "s12"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": true
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Putin tells Stubb the missile downed over Finland was Russian and blames a technical malfunction",
+      "summary": "Putin initiated a call with Stubb on 28 December. Finland's presidential office says he acknowledged that a Russian missile entered Finnish airspace because of a technical malfunction. Stubb demanded a full account and cooperation with Finnish authorities. He said Finland would decide further measures nationally and with its EU and NATO allies. We raise INC-2026-0123 to attribution 3.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0123"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": "The Kremlin text, posted by Russia's Foreign Ministry, says the incident was unintentional and caused by a technical fault. It says Russia is investigating and 'understands its responsibility' (translated). It asks Stubb to brief Poland and avoid 'information problems' (translated).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Polish prosecutors say a Geran-5 warhead exploded at Miętkie-Kolonia; incident logged",
+      "summary": "The Lublin District Prosecutor's Office says engine and warhead parts identify the drone that crashed near Hrubieszów on 26 December as a Geran-5. It rules out a Kh-101. Crater traces show an explosion that damaged windows at three farms. It is investigating the offence of causing an explosion. Sikorski says the incursion 'will not go unanswered'.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0124"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": null,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s15"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Russia's SVR says German radars in Poland and Romania would be first targets if NATO attacks",
+      "summary": "Russia's Foreign Intelligence Service said German-Israeli TRL-4D radars under discussion for Poland and Romania would be the 'first' targets of Russian retaliation if NATO launched direct aggression. It accused Berlin of using its allies as a 'human shield'. Poland's defence minister says no decision on the radars has been made.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The SVR claims the radars serve German, not Polish or Romanian, security, and that both countries are 'effectively embroiled in the hostilities' through their support for Ukraine.",
+      "source_ids": [
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Ukraine strikes the Smolensk Aviation Plant, which it says builds Kh-59 and Kh-101 missiles",
+      "summary": "Ukraine's General Staff says explosions and a fire hit the Smolensk Aviation Plant, about 280 km from the border, on the night of 27–28 December. It says the plant's work underpins Kh-59 and Kh-101 production. Meduza reports that the Smolensk governor said an unnamed industrial facility was damaged. We opened no Russian official text.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0121"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": "Governor Vasily Anokhin, as reported by Meduza, said an industrial facility was damaged in an overnight attack, without naming it.",
+      "source_ids": [
+        "s9",
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Zelensky says Russia is preparing about 70 missiles for a mass strike before the second truce phase",
+      "summary": "Zelensky says intelligence shows Russia readying about 70 missiles against energy, critical infrastructure and water supply before the New Year truce. He says a promised NASAMS interceptor package is delayed. Shahed strikes on transmission lines deepened power deficits in Kyiv and the surrounding region on 28 December.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s8",
+        "s17"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Putin hosts Slovakia's Fico in the Kremlin",
+      "summary": "Putin received Prime Minister Fico on 28 December for what he called an informal visit focused on trade. He said bilateral turnover fell significantly last year. He said better ties with Europe depend 'primarily on our European partners' (translated), and offered to brief Fico on Ukraine.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Putin says Russia never cut ties with Europe and is ready to reverse the decline in trade within existing 'frameworks and restrictions' (translated).",
+      "source_ids": [
+        "s12"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims the capture of Sviatohorivka, Bokove and Urytske in Donetsk region. Ukraine's General Staff counted 156 clashes on 28 December. The claims are unverified, and there is no sign of a breakthrough.",
+      "development_ids": [],
+      "source_ids": [
+        "s18",
+        "s19"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims a strike on the Smolensk Aviation Plant, about 280 km inside Russia, which it links to Kh-101 production. Verification level 1.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s9",
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Zelensky warns of a strike with about 70 missiles before the New Year truce. Shahed hits on power lines worsened deficits around Kyiv.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s8",
+        "s17"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Lavrov told TASS that Russia will not agree to a permanent ceasefire, which he says Kyiv wants in order to regroup. Ukraine's negotiator says 700 prisoners of war return in a 30 December exchange.",
+      "development_ids": [],
+      "source_ids": [
+        "s14",
+        "s21"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Putin admitted the Kh-101 downed over Finland was Russian, blaming a malfunction; attribution rises to 3. We log Poland's 26 December Geran-5 crash.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "The SVR named German radars planned for Poland and Romania as first targets if NATO attacks Russia. Estonia's Herem says Russia is pushing boundaries to sow confusion.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s6",
+        "s7",
+        "s13"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Putin hosted Slovakia's Fico in the Kremlin and offered to reverse the fall in trade, saying better ties depend on Europe. Slovakia's cohesion flag is set.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Sikorski says Poland will respond to the drone incursion. Herem welcomes reports of NATO AWACS cover over the Nordics in January. Stubb says Finland will decide further measures with its EU and NATO allies.",
+      "development_ids": [
+        "d1",
+        "d2"
+      ],
+      "source_ids": [
+        "s15",
+        "s13",
+        "s1"
+      ]
+    }
+  ],
+  "incidents_new": [
+    {
+      "id": "INC-2026-0124",
+      "date": "2026-12-26",
+      "date_precision": "day",
+      "location_country": "PL",
+      "affected": [
+        "PL"
+      ],
+      "location": "Miętkie-Kolonia, Hrubieszów County, Lublin Voivodeship",
+      "sea": null,
+      "pathway": "airspace",
+      "type": "drone_incursion",
+      "rung": 3,
+      "serious": false,
+      "summary": "A Russian drone entered Polish airspace from Ukraine on the evening of 26 December. It flew about 20 km and crashed at Miętkie-Kolonia, south of Hrubieszów, where its warhead exploded. Lublin prosecutors identify it as a Geran-5 from its engine and warhead parts. The blast damaged windows at three farms. No one was hurt.",
+      "attribution": 3,
+      "attribution_note": "Poland's Operational Command calls it a Russian drone, most likely diverted by Ukrainian electronic warfare. Prosecutors identify it as a Geran-5. Sikorski says Russia's action 'will not go unanswered'.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Komunikat Prokuratury Okręgowej w Lublinie w sprawie upadku drona w miejscowości Miętkie-Kolonia, pow. hrubieszowski (statement on the drone crash at Miętkie-Kolonia, translated)",
+          "outlet": "Lublin District Prosecutor's Office",
+          "category": "eu_gov_security",
+          "url": "https://www.gov.pl/web/po-lublin/komunikat-prokuratury-okregowej-w-lublinie-w-sprawie-upadku-drona-w-miejscowosci-mietkie-kolonia-pow-hrubieszowski",
+          "published_at": "2026-12-27"
+        },
+        {
+          "title": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+          "outlet": "Notes from Poland",
+          "category": "eu_regional_press",
+          "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+          "published_at": "2026-12-28T18:55:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-29",
+      "updated": null
+    }
+  ],
+  "incident_updates": [
+    {
+      "id": "INC-2026-0123",
+      "changes": {
+        "attribution": 3,
+        "attribution_note": "Finland's presidential office says Putin acknowledged in a 28 December call that the missile was Russian and entered because of a technical malfunction. Stubb holds Russia responsible.",
+        "rung": null,
+        "serious": null,
+        "casualties": null,
+        "disruption_hours": null,
+        "summary": "A Russian Kh-101 cruise missile crossed Finland's eastern border near Parikkala at 11:18 on 23 December, and Hornets downed it near Pyhäjärvi at about 11:55. Police confirmed the type on 27 December. On 28 December, Putin told Stubb the missile was Russian and had strayed because of a technical malfunction. No one was hurt.",
+        "host_statement": "yes"
+      },
+      "add_sources": [
+        {
+          "title": "President Stubb in telephone conversation with President Putin",
+          "outlet": "Office of the President of the Republic of Finland",
+          "category": "eu_gov_security",
+          "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
+          "published_at": "2026-12-28"
+        },
+        {
+          "title": "О телефонном разговоре Президента России Владимира Путина с Президентом Финляндии Александром Стуббом (On Putin's phone call with Stubb, translated)",
+          "outlet": "Russian Foreign Ministry (Telegram)",
+          "category": "ru_gov",
+          "url": "https://t.me/MID_Russia/98991",
+          "published_at": "2026-12-29T02:44:00+08:00"
+        }
+      ],
+      "reason": "Finland's presidential office says Putin admitted the missile was Russian. Finland holds Russia responsible, and Russia accepts it, so attribution rises from 2 to 3 with the host statement cited."
+    }
+  ],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0121",
+      "date": "2026-12-27",
+      "target_name": "Smolensk Aviation Plant",
+      "target_type": "defence_industry",
+      "region": "Smolensk Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 280,
+      "weapon": "missile",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff says explosions and fire hit the Smolensk Aviation Plant overnight on 27–28 December, about 280 km from Ukraine. It links the plant to Kh-59 and Kh-101 production. Monitoring channels cited by the Kyiv Independent report a missile hit. Meduza says the governor reported an unnamed facility damaged.",
+      "sources": [
+        {
+          "title": "Сили оборони вдарили по заводу, що збирає ракети для атак по Україні (Defence Forces strike a plant that assembles missiles for attacks on Ukraine, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43306",
+          "published_at": "2026-12-28T22:32:00+08:00"
+        },
+        {
+          "title": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
+          "published_at": "2026-12-28T16:59:00+08:00"
+        },
+        {
+          "title": "Ukraine strikes Russian aerospace plant in Smolensk, General Staff confirms",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+          "published_at": "2026-12-28T08:00:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-29",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log one incident: the 26 December Geran-5 crash in Poland. We can do so now because we have opened the Lublin District Prosecutor's statement. It changes neither the rung nor Poland's floor. It is the fourth Russian entry into Poland we know of since July.\n\nThe main change is Moscow's admission over Finland. Finland's presidential office says Putin initiated the call and 'acknowledged that it was a Russian missile that had entered Finnish airspace due to a technical malfunction'. The Kremlin text calls the incident unintentional, and says Russia 'understands its responsibility' (translated). We raise attribution to 3. The admission supports our view that the Kh-101 was misrouted, not aimed at Finland, and A1 and A3 hold. There are two caveats. Putin asked Stubb to brief his 'Polish colleagues' and avoid 'information problems' (translated), which reads as damage control meant to pre-empt a coordinated allied response. Estonia's Herem says Russia deserves no benefit of the doubt. And a malfunction does not lower the hazard: by our estimate, an armed cruise missile flew roughly 300 km into Finland.\n\nThe risk still comes from volume. Zelensky says Russia is preparing about 70 missiles against energy and water targets before the New Year truce, and that a NASAMS interceptor package is delayed. Mass raids routed over western Ukraine are what send Kh-101s and jet-powered Gerans into Poland, Moldova and Romania. Poland's Operational Command again blames Ukrainian jamming for diverting the Geran-5. Prosecutors are treating the crash as causing an explosion, and Sikorski promises a response.\n\nThe SVR's warning that German radars in Poland and Romania would be 'first' targets is conditional on a NATO attack. Still, it is Russia's first official comment after a week of silence on the missile incidents, and it names two frontline hosts. It fits the pretext indicator, which is already active, so its status does not change.\n\nFico's Kremlin visit puts Slovakia's cohesion in play. Lavrov's rejection of a permanent ceasefire confirms A5: pauses are brief and bracketed by barrages. Searches for Lithuania, Latvia, Estonia and Romania found no new incursion in the window. Moldovan reports of drones on 28 December are not yet backed by an official text we opened.",
+    "change_my_mind": "Signs of intent would move the airspace and next-rung odds up: a second Kh-101 on a similar track, Finnish findings that contradict the malfunction claim, or Russian munitions striking near the planned radar sites. A New Year truce held without raids would lower them.",
+    "competing_explanations": [
+      {
+        "subject": "INC-2026-0123: Kh-101 downed over Finland",
+        "hypotheses": [
+          {
+            "label": "Technical malfunction or misrouting, as Putin claims",
+            "assessment": "Putin's admission, the prior warning from St Petersburg air traffic control and Häkkänen's talk of a Russian 'blunder' all point to an accident. Russia also has an interest in claiming one.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Deliberate probe of Finnish air defences",
+            "assessment": "An armed missile tracking toward an ammunition depot cannot be ruled out. Putin's request that Finland brief Poland suggests concern about allied unity rather than candour.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      },
+      {
+        "subject": "INC-2026-0124: Geran-5 explosion near Hrubieszów",
+        "hypotheses": [
+          {
+            "label": "Diverted by Ukrainian electronic warfare",
+            "assessment": "Poland's Operational Command and defence minister both say Ukrainian jamming most likely diverted it. It crossed only about 20 km of Poland before crashing.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "Deliberate probe of Polish air defences",
+            "assessment": "It is the fourth entry since July, and it was tracked but not engaged. That is useful data for Russia, but there is no direct evidence of intent.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-024",
+      "probability": 2,
+      "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Three days remain."
+    },
+    {
+      "id": "F-2026-030",
+      "probability": 2,
+      "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Three days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A1",
+      "text": null,
+      "reason": "Putin calls the Kh-101 incursion an unintentional malfunction and accepts responsibility. This is consistent with Russia avoiding deliberate, attributable attacks on NATO territory."
+    },
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "Lavrov rejects a permanent ceasefire, and Zelensky expects a mass strike before the next truce window. Pauses stay brief and bracketed by barrages."
+    }
+  ],
+  "taiwan": "The most direct effect is on interceptor supply. Zelensky says a promised NASAMS missile package for Ukraine is delayed while Russia prepares a 70-missile raid. NASAMS and Patriot interceptors are the same items Taiwan is waiting for, so mounting European and Ukrainian demand lengthens the queue. The US strike on Cuba adds another claim on US attention and assets. For Taiwan's defence, Ukraine reports Russian jamming of Starshield terminals on the Zaporizhzhia front, a lesson for resilient satellite links and drone control under electronic attack. For Beijing, Putin's quick apology to Finland signals that Moscow wants to avoid a NATO crisis.",
+  "next_72h": [
+    {
+      "date": "2026-12-30",
+      "event": "Ukraine and Russia exchange about 700 prisoners of war, according to Ukraine's negotiator.",
+      "why": "It is a sign of whether the holiday-truce diplomacy is holding."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Zelensky expects a Russian mass strike with about 70 missiles before the New Year truce.",
+      "why": "Mass raids over western Ukraine are the main source of stray munitions in Poland, Moldova and Romania."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The New Year truce starts at 00:01 Kyiv time; forecasts F-2026-003, F-2026-013, F-2026-024 and F-2026-030 fall due.",
+      "why": "It tests whether long-range strikes pause (F-2026-042), and four open forecasts resolve."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "President Stubb in telephone conversation with President Putin",
+      "outlet": "Office of the President of the Republic of Finland",
+      "category": "eu_gov_security",
+      "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
+      "language": "en",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "О телефонном разговоре Президента России Владимира Путина с Президентом Финляндии Александром Стуббом (On Putin's phone call with Stubb, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98991",
+      "language": "ru",
+      "published_at": "2026-12-29T02:44:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
+      "language": "en",
+      "published_at": "2026-12-29T00:45:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Komunikat Prokuratury Okręgowej w Lublinie w sprawie upadku drona w miejscowości Miętkie-Kolonia (statement on the drone crash at Miętkie-Kolonia, translated)",
+      "outlet": "Lublin District Prosecutor's Office",
+      "category": "eu_gov_security",
+      "url": "https://www.gov.pl/web/po-lublin/komunikat-prokuratury-okregowej-w-lublinie-w-sprawie-upadku-drona-w-miejscowosci-mietkie-kolonia-pow-hrubieszowski",
+      "language": "pl",
+      "published_at": "2026-12-27",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+      "language": "en",
+      "published_at": "2026-12-28T18:55:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Russian warns Poland and Romania that hosting German radars would make them first targets",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets/",
+      "language": "en",
+      "published_at": "2026-12-29T05:16:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Служба внешней разведки России обещает удары ВС РФ по немецким РЛС в Польше и Румынии (Russia's SVR threatens strikes on German radars in Poland and Romania, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/135179",
+      "language": "ru",
+      "published_at": "2026-12-29T01:59:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "This morning, there was a report from our intelligence on what the Russians are preparing for the near future",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22383",
+      "language": "en",
+      "published_at": "2026-12-29T02:41:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Сили оборони вдарили по заводу, що збирає ракети для атак по Україні (Defence Forces strike a plant that assembles missiles for attacks on Ukraine, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43306",
+      "language": "uk",
+      "published_at": "2026-12-28T22:32:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
+      "language": "en",
+      "published_at": "2026-12-28T16:59:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Ukraine strikes Russian aerospace plant in Smolensk, General Staff confirms",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+      "language": "en",
+      "published_at": "2026-12-28T08:00:00+08:00",
+      "accessed_at": "2026-12-29T06:00:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "В Кремле состоялась встреча Президента России Владимира Путина с Председателем Правительства Словацкой Республики Робертом Фицо (Putin meets Slovak Prime Minister Fico in the Kremlin, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/98975",
+      "language": "ru",
+      "published_at": "2026-12-28T19:14:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Defense minister: Russia keeps pushing boundaries to sow confusion",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610234725/defense-minister-russia-keeps-pushing-boundaries-to-sow-confusion",
+      "language": "en",
+      "published_at": "2026-12-28T15:14:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Russia Won't Agree to Permanent Ceasefire, Lavrov Tells TASS",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624",
+      "language": "en",
+      "published_at": "2026-12-28T17:06:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "„Incursiunea dronei rusești nu va rămâne fără răspuns”, promite ministrul polonez de Externe, Radoslaw Sikorski (The Russian drone incursion will not go unanswered, Sikorski promises, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/incursiunea-dronei-rusesti-nu-va-ramane-fara-raspuns-promite-ministrul-polonez-de-externe-radoslaw-sikorski-4097291",
+      "language": "ro",
+      "published_at": "2026-12-28T19:04:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "СБ ООН 29 декабря проведет экстренное заседание в связи с ударами США по Кубе (UN Security Council to hold emergency session on US strikes on Cuba on 29 December, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/413272",
+      "language": "ru",
+      "published_at": "2026-12-29T04:04:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "Провів селектор. Ситуація у Запоріжжі, в Київській області та в столиці (Held a coordination call on Zaporizhzhia, Kyiv region and the capital, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22380",
+      "language": "uk",
+      "published_at": "2026-12-28T19:50:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Главное за день: Гвардейцам, взявшим Святогоровку (Main events of the day: the guards who took Sviatohorivka, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70363",
+      "language": "ru",
+      "published_at": "2026-12-29T02:31:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Оперативна інформація станом на 22:00 28.12.2026 щодо відбиття російського вторгнення (Operational update as of 22:00, 28 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43310",
+      "language": "uk",
+      "published_at": "2026-12-29T04:02:00+08:00",
+      "accessed_at": "2026-12-29T06:05:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Patru încălcări ale spațiului aerian al Republicii Moldova într-o singură zi (Four violations of Moldovan airspace in a single day, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/moldova/patru-incalcari-ale-spatiului-aerian-al-republicii-moldova-intr-o-singura-zi-o-drona-cu-propulsie-reactiva-a-patruns-dinspre-ucraina-4096613",
+      "language": "ro",
+      "published_at": "2026-12-28T02:57:00+08:00",
+      "accessed_at": "2026-12-29T06:08:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "language": "en",
+      "published_at": "2026-12-29T03:17:00+08:00",
+      "accessed_at": "2026-12-29T06:08:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Atacul SUA asupra Cubei a fost executat de avioane F-35, a anunțat Pete Hegseth (The US attack on Cuba was carried out by F-35s, Hegseth says, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/atacul-sua-asupra-cubei-a-fost-executat-de-avioane-f-35-a-anuntat-pete-hegseth-orice-represalii-vor-fi-intampinate-cu-forta-4097099",
+      "language": "ro",
+      "published_at": "2026-12-28T17:11:00+08:00",
+      "accessed_at": "2026-12-29T06:08:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-29T05:42:46+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 3,
+        "baseline_monthly": 8
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1977,
+    "source_count": 22,
+    "source_category_count": 7
+  }
+}

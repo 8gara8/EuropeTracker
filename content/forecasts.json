@@ -862,6 +862,11 @@
           "date": "2026-12-28",
           "probability": 3,
           "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Four days remain."
+        },
+        {
+          "date": "2026-12-29",
+          "probability": 2,
+          "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Three days remain."
         }
       ],
       "status": "open",
@@ -1075,6 +1080,11 @@
           "date": "2026-12-28",
           "probability": 3,
           "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Four days remain."
+        },
+        {
+          "date": "2026-12-29",
+          "probability": 2,
+          "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Three days remain."
         }
       ],
       "status": "open",

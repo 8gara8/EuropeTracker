@@ -4238,6 +4238,50 @@
       "seed": false,
       "added": "2026-12-28",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0121",
+      "date": "2026-12-27",
+      "target_name": "Smolensk Aviation Plant",
+      "target_type": "defence_industry",
+      "region": "Smolensk Oblast",
+      "occupied_territory": false,
+      "lat": null,
+      "lon": null,
+      "distance_km": 280,
+      "weapon": "missile",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff says explosions and fire hit the Smolensk Aviation Plant overnight on 27–28 December, about 280 km from Ukraine. It links the plant to Kh-59 and Kh-101 production. Monitoring channels cited by the Kyiv Independent report a missile hit. Meduza says the governor reported an unnamed facility damaged.",
+      "sources": [
+        {
+          "title": "Сили оборони вдарили по заводу, що збирає ракети для атак по Україні (Defence Forces strike a plant that assembles missiles for attacks on Ukraine, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43306",
+          "published_at": "2026-12-28T22:32:00+08:00"
+        },
+        {
+          "title": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
+          "outlet": "Meduza",
+          "category": "ru_by_independent",
+          "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
+          "published_at": "2026-12-28T16:59:00+08:00"
+        },
+        {
+          "title": "Ukraine strikes Russian aerospace plant in Smolensk, General Staff confirms",
+          "outlet": "Kyiv Independent",
+          "category": "ua_independent",
+          "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+          "published_at": "2026-12-28T08:00:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-29",
+      "updated": null
     }
   ]
 }
