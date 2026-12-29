@@ -867,6 +867,11 @@
           "date": "2026-12-29",
           "probability": 2,
           "note": "No allied official confirmed a Russian Finland-exit or Baltic-bases demand on the record in the window. Three days remain."
+        },
+        {
+          "date": "2026-12-30",
+          "probability": 1,
+          "note": "No allied official confirmed a Russian demand for Finland to leave NATO or for removal of Baltic bases. Lavrov's 1997 demand is Russian, not an allied confirmation. Two days remain."
         }
       ],
       "status": "open",
@@ -1085,6 +1090,11 @@
           "date": "2026-12-29",
           "probability": 2,
           "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Three days remain."
+        },
+        {
+          "date": "2026-12-30",
+          "probability": 1,
+          "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Two days remain."
         }
       ],
       "status": "open",

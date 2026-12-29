@@ -4902,7 +4902,7 @@
       "type": "drone_incursion",
       "rung": 3,
       "serious": false,
-      "summary": "A Russian drone entered Polish airspace from Ukraine on the evening of 26 December. It flew about 20 km and crashed at Miętkie-Kolonia, south of Hrubieszów, where its warhead exploded. Lublin prosecutors identify it as a Geran-5 from its engine and warhead parts. The blast damaged windows at three farms. No one was hurt.",
+      "summary": "A Russian drone entered Polish airspace from Ukraine on 26 December and crashed at Miętkie-Kolonia, south of Hrubieszów, where its warhead exploded and damaged three farms. Prosecutors and the SKW identify it as a Geran-5. Tusk says its serial numbers show recent manufacture. Putin called Poland's claim untrue on 28 December. No one was hurt.",
       "attribution": 3,
       "attribution_note": "Poland's Operational Command calls it a Russian drone, most likely diverted by Ukrainian electronic warfare. Prosecutors identify it as a Geran-5. Sikorski says Russia's action 'will not go unanswered'.",
       "host_statement": "yes",
@@ -4925,11 +4925,18 @@
           "category": "eu_regional_press",
           "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
           "published_at": "2026-12-28T18:55:00+08:00"
+        },
+        {
+          "title": "Downed drone \"unequivocally Russian and I'll send evidence to Kremlin,\" says Polish PM after Putin denial",
+          "outlet": "Notes from Poland",
+          "category": "eu_regional_press",
+          "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+          "published_at": "2026-12-29T22:56:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-29",
-      "updated": null
+      "updated": "2026-12-30"
     }
   ]
 }

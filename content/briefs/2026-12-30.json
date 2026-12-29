@@ -1,0 +1,832 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "window": {
+    "start": "2026-12-29T05:30:00+08:00",
+    "end": "2026-12-30T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-30T06:15:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Tusk rejects Putin's denial over Poland's Geran-5; Romania reports drone surge near border; strike expected before truce; rung at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new incident. Tusk says Polish prosecutors and military counter-intelligence have no doubt that the drone that crashed at Miętkie-Kolonia on 26 December was a Russian Geran-5. He rejects Putin's claim that this is untrue, and says Moscow is trying to split NATO by apologising only to Finland. Romania's Defence Ministry reports intensifying drone attacks near its border: there were ten alerts in under 24 hours, but no confirmed entry. Zelensky warns of a major strike before the New Year truce. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s2",
+    "s4",
+    "s7"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "The highest logged incidents in the last 30 days are at rung 3: the Kh-101 over Finland, the Geran-5 in Poland and the balloon shoot-down over Romania. We log no new incident today. Next-rung odds hold at unlikely (35%). No one has died yet, but a barrage routed over western Ukraine is expected before the truce."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 25,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 3 incidents in 30 days against a 7.7-a-month baseline, and no serious incident in 12 months. Held at 25 because the expected pre-truce barrage keeps armed munitions near Poland, Romania and Moldova.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 1 incident in 30 days against a 1.7-a-month baseline, and one serious incident in 12 months. No new Russia-linked case in the window; A4 holds. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 9 serious incidents in 12 months, mostly Black Sea ship strikes, and none logged in 30 days. Russia's claimed strikes on vessels and ports serving Ukraine keep the risk high. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base rate: no serious incident in 12 months. The 23–24 December Kraków city-hall outage falls outside the window and is unattributed. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base rate: no deliberate Russian border crossing since 2022. Lavrov's renewed 1997 demand is rhetoric, not a force movement. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base rate: no serious incident in 12 months. Rosatom's claims of drone strikes on Enerhodar are not confirmed by the IAEA. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 0.3 incidents a month and no serious incident in 12 months. Moscow's different treatment of Finland and Poland targets allied cohesion but blocks no decision. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: the Kaliningrad build-up and Russian pretext narratives name Lithuania. No new incident in the window.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because active strategic indicators (redeployment, pretext narratives) name Latvia. No new incident in the window.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Held above the floor of 1 by active indicators naming Estonia, notably Russia's 'open war' warning to Tallinn under the pretext indicator. No new incident in the window.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: drone violations reported on 27 December are not yet logged, and Russian strike routes toward Odesa pass along Moldova's border.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "Tusk rejects Putin's denial that the Geran-5 that crashed in Poland was Russian and accuses Moscow of trying to split NATO",
+      "summary": "Tusk said prosecutors and the Military Counterintelligence Service had 'unequivocally' confirmed the 26 December drone as a Russian Geran-5. He showed engine and fuselage photographs, said serial numbers indicate recent manufacture, and said he would send the evidence to the Kremlin. Putin told Stubb on 28 December that Poland's claim was untrue. Tusk calls the contrast with the Finland apology an attempt to divide allies.",
+      "category": "airspace",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0124"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": "Putin told Stubb on 28 December that Poland's claim that a Russian drone violated its airspace was 'not true'. In the same call he called the Finland missile an unintentional malfunction.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s24"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Romania's Defence Ministry reports intensifying drone attacks near its border, with ten alerts in under 24 hours",
+      "summary": "Romania's Defence Ministry said drone attacks near its borders with Ukraine and Moldova are intensifying. Radars tracked contacts north of Snake Island, and F-16s scrambled from Fetești. Digi24 counts ten RO-Alert messages in under 24 hours, and the ministry reports ten air-policing sorties from 26 to 29 December, two of them by Turkish F-16s. The ministry confirmed no entry into Romanian airspace. The Isaccea ferry was suspended.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Trump confirms a New Year ceasefire and a 1,400-prisoner swap; Lavrov restates the demand for NATO's 1997 borders",
+      "summary": "Trump says the New Year ceasefire starts at 23:01 Kyiv time on 30 December, and that 1,400 prisoners will be exchanged in Belarus on 30–31 December. Lavrov told Interfax that Russia's demand for NATO to return to its 1997 borders remains relevant and belongs in any new security architecture. Ukraine's drone forces commander says Russia plans two more years of war.",
+      "category": "diplomacy",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Lavrov says the 1997 demands 'remain relevant' (translated), and that Moscow's position could harden as 'political-military realities' change (translated).",
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Zelensky says intelligence confirms a large Russian strike before the truce; Russia claims hits on ports and ships",
+      "summary": "Zelensky said intelligence confirms Russia is preparing another attack and warned that the night and day before the New Year ceasefire 'can be very difficult'. He earlier cited about 70 missiles. Ukrainska Pravda reports that Ukraine shot down or jammed 96 of 130 drones launched in the daytime on 29 December, with hits at 17 locations. Russia's Defence Ministry claims strikes on Ukrainian ports and on vessels serving the army.",
+      "category": "russian_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says it struck port infrastructure and 'maritime vessels used in the interests of' Ukraine's armed forces (translated).",
+      "source_ids": [
+        "s7",
+        "s9",
+        "s12"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Romania funds US interceptors for Ukraine; Finland and Latvia buy counter-drone systems; NATO AWACS for the Nordics",
+      "summary": "Zelensky says Romania will contribute €56 million to the PURL scheme to buy US interceptors. Finland's defence minister announced an €80 million anti-drone radar from Robin Radar. The European Commission approved Latvia's €40.4 million SkyShield border drone project. Estonia's defence minister says NATO will deploy AWACS over the Nordic countries in January.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s8",
+        "s16",
+        "s15",
+        "s13"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff counted 104 clashes, 69 guided bombs and 4,171 kamikaze drones on 29 December. There is no sign of a breakthrough. Ukraine's drone forces commander, Brovdi, says Russia intends to keep fighting for at least two more years.",
+      "development_ids": [],
+      "source_ids": [
+        "s11",
+        "s6"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine's General Staff claims hits on a drone port in occupied Donetsk and a mesh-network repeater in Kherson region. Russia's Defence Ministry claims 21 drones downed overnight and 10 more in the daytime over Bryansk, Belgorod and Crimea. We log no new strike inside Russia.",
+      "development_ids": [],
+      "source_ids": [
+        "s23",
+        "s10"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia launched 130 drones in the daytime on 29 December. Zelensky says intelligence confirms a large strike before the truce. Romania's Defence Ministry reports more drone attacks near its border and ten alerts in under 24 hours, but no confirmed entry.",
+      "development_ids": [
+        "d2",
+        "d4"
+      ],
+      "source_ids": [
+        "s12",
+        "s7",
+        "s3",
+        "s4",
+        "s9"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "Trump confirmed that the New Year ceasefire starts at 23:01 Kyiv time on 30 December and that 1,400 prisoners will be exchanged on 30–31 December. Lavrov restated the demand for NATO's 1997 borders. Brovdi expects two more years of war.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Tusk says prosecutors and military counter-intelligence have no doubt the 26 December drone was a Russian Geran-5. He rejects Putin's denial and will send evidence to the Kremlin. Searches found no new confirmed violation in Poland, the Baltic states, Finland, Romania or Moldova in the window.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s24",
+        "s21",
+        "s22",
+        "s14"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Lavrov says Russia still demands that NATO return to its 1997 borders, which would strip allied forces from the Baltic states, Poland and Finland, and that its terms may harden. The pretext indicator is already active, so its status does not change.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "TASS, citing Rosatom, claims Ukrainian drones attacked heating facilities in Enerhodar at least 17 times in three days. Russia's Foreign Ministry says a Zaporizhzhia plant employee was killed in a 26 December drone strike on a bus. These are Russian claims, and the IAEA has not confirmed them.",
+      "development_ids": [],
+      "source_ids": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "The European Commission condemned Russian strikes between the truces and promised more sanctions. Urals crude fell to about $50 a barrel at the steepest discounts since 2022. Meduza describes a fuel crisis inside Russia at year's end.",
+      "development_ids": [],
+      "source_ids": [
+        "s19",
+        "s20",
+        "s25"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Romania will contribute €56 million to PURL for US interceptors. Finland is buying an €80 million anti-drone radar, and Latvia gets €40.4 million for SkyShield. Herem says NATO AWACS will fly over the Nordic countries in January. Estonian politicians urge a collective NATO response.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s8",
+        "s16",
+        "s15",
+        "s13"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [
+    {
+      "id": "INC-2026-0124",
+      "changes": {
+        "attribution": null,
+        "attribution_note": null,
+        "rung": null,
+        "serious": null,
+        "casualties": null,
+        "disruption_hours": null,
+        "summary": "A Russian drone entered Polish airspace from Ukraine on 26 December and crashed at Miętkie-Kolonia, south of Hrubieszów, where its warhead exploded and damaged three farms. Prosecutors and the SKW identify it as a Geran-5. Tusk says its serial numbers show recent manufacture. Putin called Poland's claim untrue on 28 December. No one was hurt.",
+        "host_statement": null
+      },
+      "add_sources": [
+        {
+          "title": "Downed drone \"unequivocally Russian and I'll send evidence to Kremlin,\" says Polish PM after Putin denial",
+          "outlet": "Notes from Poland",
+          "category": "eu_regional_press",
+          "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+          "published_at": "2026-12-29T22:56:00+08:00"
+        }
+      ],
+      "reason": "Tusk and Siemoniak add the SKW's identification and serial-number evidence, and Putin denies the drone was Russian. Attribution stays at 3: there are no charges or joint allied attribution yet."
+    }
+  ],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no violation in the window that an official text confirms.\n\nThe main development is political: Moscow is treating the two recent incidents differently. Tusk says Polish prosecutors and the Military Counterintelligence Service 'have no doubt whatsoever' that the 26 December drone was a Russian Geran-5. He showed photographs of serial numbers that he says date its manufacture to shortly before the crash, and he will send them to the Kremlin. According to Notes from Poland, Putin told Stubb on 28 December that Poland's claim was 'not true', while he accepted responsibility for the Kh-101 over Finland. We assess it likely (70%) that the split treatment is deliberate. It rewards Helsinki's quiet diplomacy and casts Warsaw as alarmist. Tusk warns that Russia seeks to 'divide and differentiate' allies, and Estonia's Herem says Russia is pushing boundaries to divide them. A Russian denial does not lower attribution. Without charges or a joint allied attribution, the incident stays at 3; we update its summary.\n\nThe physical risk still comes from volume. Romania's Defence Ministry reports intensifying drone attacks near its borders, with ten alerts in under 24 hours and ten air-policing sorties since 26 December. It has confirmed no entry. Zelensky says intelligence confirms a large strike before the New Year truce, which Trump says starts at 23:01 Kyiv time on 30 December. A barrage of about 70 missiles over western Ukraine is the likeliest trigger for another stray into Poland, Romania or Moldova. That is why we hold airspace odds at unlikely (25%) and do not lower them after a quiet day.\n\nLavrov's renewed demand that NATO return to its 1997 footprint confirms A5: Moscow treats the truces as pauses, not a path to settlement. A1 and A3 hold.",
+    "change_my_mind": "Our view would change if a Russian munition caused casualties in Poland, Romania or Moldova during the expected barrage, or if Poland requested Article 4 consultations over the Geran-5. Either would move the dispute from evidence to alliance action.",
+    "competing_explanations": [
+      {
+        "subject": "Putin admits the Finland missile but denies the Polish Geran-5",
+        "hypotheses": [
+          {
+            "label": "Deliberate wedge between allies",
+            "assessment": "Selective contrition rewards Finland's quiet handling and paints Poland as alarmist. That fits Putin's request that Stubb brief his 'Polish colleagues', and it fits Tusk's and Herem's reading.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Moscow sees no responsibility for a jammed drone",
+            "assessment": "Poland's own command says Ukrainian electronic warfare most likely diverted the drone. The Kremlin may argue it was not aimed at Poland and deny on that basis, without a wider strategy.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-024",
+      "probability": 1,
+      "note": "No allied official confirmed a Russian demand for Finland to leave NATO or for removal of Baltic bases. Lavrov's 1997 demand is Russian, not an allied confirmation. Two days remain."
+    },
+    {
+      "id": "F-2026-030",
+      "probability": 1,
+      "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Two days remain."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "Lavrov says the 1997 demands remain relevant, and Ukraine's drone commander expects two more years of war. The truces are short pauses, not a settlement, so the ceasefire paradox stays hypothetical."
+    }
+  ],
+  "taiwan": "The most direct effect is on interceptor supply. Romania's €56 million PURL contribution buys US air-defence interceptors for Ukraine, adding European demand on the same Patriot-class production lines that fill Taiwan's orders. One contribution is marginal, but the pre-truce barrage of about 70 missiles shows how fast stocks drain. Second, Moscow's split treatment, contrition toward Finland and denial toward Poland, is a wedge tactic that Beijing can study for dividing a coalition after a grey-zone incident. Third, Finland's €80 million anti-drone radar and Latvia's €40.4 million SkyShield show growing European demand for counter-drone sensors that Taiwan is also buying.",
+  "next_72h": [
+    {
+      "date": "2026-12-31",
+      "event": "The New Year ceasefire is in force from 23:01 Kyiv time on 30 December, according to Trump.",
+      "why": "Tests F-2026-042 and whether Russia honours a truce it proposed."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "The exchange of 1,400 prisoners in Belarus concludes; Budanov joins talks during the swap.",
+      "why": "Signals whether US-brokered contacts extend beyond holiday pauses."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "F-2026-003, F-2026-013, F-2026-024, F-2026-030 and F-2026-032 reach their due dates.",
+      "why": "Resolutions feed calibration."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "The EU ban on Russian LNG imports takes effect.",
+      "why": "A step in energy coercion and sanctions unity; watch for Hungarian or Slovak pushback."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ru_drones_launched",
+      "value": 130,
+      "unit": "count",
+      "period": "29 Dec (daytime)",
+      "source_ids": [
+        "s12"
+      ],
+      "note": "Daytime only, per Ukraine's Air Force via Ukrainska Pravda."
+    },
+    {
+      "id": "ru_drones_intercepted",
+      "value": 96,
+      "unit": "count",
+      "period": "29 Dec (daytime)",
+      "source_ids": [
+        "s12"
+      ],
+      "note": "Shot down or jammed; hits recorded at 17 locations."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Downed drone \"unequivocally Russian and I'll send evidence to Kremlin,\" says Polish PM after Putin denial",
+      "outlet": "Notes from Poland",
+      "category": "eu_regional_press",
+      "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+      "language": "en",
+      "published_at": "2026-12-29T22:56:00+08:00",
+      "accessed_at": "2026-12-30T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Tusk explains danger of Stubb's call with Putin, who apologised for missile",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069915/",
+      "language": "en",
+      "published_at": "2026-12-29T21:00:00+08:00",
+      "accessed_at": "2026-12-30T05:50:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Atacuri tot mai frecvente cu drone în apropierea României. Cum reacționează MApN (More frequent drone attacks near Romania: how the Defence Ministry is responding, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/atacuri-tot-mai-frecvente-cu-drone-in-apropierea-romaniei-cum-reactioneaza-mapn-si-ce-masuri-de-aparare-a-luat-4099011",
+      "language": "ro",
+      "published_at": "2026-12-29T22:14:00+08:00",
+      "accessed_at": "2026-12-30T05:50:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Val de alerte de dronă în România: S-a ajuns la zece în mai puțin de 24 de ore (Wave of drone alerts in Romania: ten in under 24 hours, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/val-de-alerte-de-drona-in-romania-s-a-ajuns-la-zece-in-mai-putin-de-24-de-ore-4099209",
+      "language": "ro",
+      "published_at": "2026-12-29T23:34:00+08:00",
+      "accessed_at": "2026-12-30T05:50:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Rusia cere NATO să se retragă la granițele din 1997 (Russia asks NATO to withdraw to its 1997 borders, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia-cere-nato-sa-se-retraga-la-granitele-din-1997-si-invoca-o-noua-arhitectura-de-securitate-4099241",
+      "language": "ro",
+      "published_at": "2026-12-30T00:55:00+08:00",
+      "accessed_at": "2026-12-30T05:55:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-has-no-intention-of-ending-war-in-next-2-years-ukraines-drone-forces-commander-says/",
+      "language": "en",
+      "published_at": "2026-12-30T02:54:00+08:00",
+      "accessed_at": "2026-12-30T05:55:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Unfortunately, intel that Russia is preparing another attack is confirmed",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22397",
+      "language": "en",
+      "published_at": "2026-12-30T04:15:00+08:00",
+      "accessed_at": "2026-12-30T05:55:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "Сьогодні є рішення Румунії про внесок на 56 мільйонів євро у програму PURL (Romania decides on a €56 million PURL contribution, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22394",
+      "language": "uk",
+      "published_at": "2026-12-29T22:19:00+08:00",
+      "accessed_at": "2026-12-30T05:55:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Главное за день (Main events of the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70386",
+      "language": "ru",
+      "published_at": "2026-12-30T02:32:00+08:00",
+      "accessed_at": "2026-12-30T06:00:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "В течение прошедшей ночи ... уничтожен 21 украинский беспилотный летательный аппарат (21 Ukrainian drones destroyed overnight, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70368",
+      "language": "ru",
+      "published_at": "2026-12-29T13:13:00+08:00",
+      "accessed_at": "2026-12-30T06:00:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Оперативна інформація станом на 22:00 29.12.2026 (Operational update as of 22:00 on 29 December, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43315",
+      "language": "uk",
+      "published_at": "2026-12-30T04:04:00+08:00",
+      "accessed_at": "2026-12-30T06:00:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Russia attacks Ukraine with 130 drones during day: hits recorded at 17 locations",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069966/",
+      "language": "en",
+      "published_at": "2026-12-30T00:58:00+08:00",
+      "accessed_at": "2026-12-30T06:00:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Estonian politicians: Russian boundary-testing demands a response",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response",
+      "language": "en",
+      "published_at": "2026-12-29T15:14:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Expert: No reason to trust Putin's words on Finland missile breach",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610235610/expert-no-reason-to-trust-putin-s-words-on-finland-missile-breach",
+      "language": "en",
+      "published_at": "2026-12-29T16:50:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Drones and anti-drone systems to be bought for Latvia's borders",
+      "outlet": "LSM (English)",
+      "category": "eu_regional_press",
+      "url": "https://eng.lsm.lv/article/society/defence/29.12.2026-drones-and-anti-drone-systems-to-be-bought-for-latvias-borders.a677949/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "language": "en",
+      "published_at": "2026-12-29T19:53:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Finlanda achiziţionează un sistem radar antidronă în valoare de 80 de milioane de euro (Finland buys an €80 million anti-drone radar system, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/finlanda-achizitioneaza-un-sistem-radar-antidrona-in-valoare-de-80-de-milioane-de-euro-4098487",
+      "language": "ro",
+      "published_at": "2026-12-29T16:53:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "ВСУ не менее 17 раз атаковали беспилотниками объекты теплоснабжения в Энергодаре (Ukrainian forces attacked Enerhodar heating facilities with drones at least 17 times, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/413441",
+      "language": "ru",
+      "published_at": "2026-12-30T03:14:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Запорожская АЭС потеряла еще одну сотрудницу (The Zaporizhzhia plant has lost another employee, translated)",
+      "outlet": "Russian Foreign Ministry (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/MID_Russia/99069",
+      "language": "ru",
+      "published_at": "2026-12-30T04:31:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "EU accuses Russia of cynical attacks between ceasefires and vows to increase sanctions pressure",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069967/",
+      "language": "en",
+      "published_at": "2026-12-30T01:13:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Discounts on Russian oil reach highest level since 2022",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069908/",
+      "language": "en",
+      "published_at": "2026-12-29T20:24:00+08:00",
+      "accessed_at": "2026-12-30T06:05:00+08:00"
+    },
+    {
+      "id": "s21",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-29T04:03:00+08:00",
+      "accessed_at": "2026-12-30T06:10:00+08:00"
+    },
+    {
+      "id": "s22",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "outlet": "BBC News",
+      "category": "intl_press",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "language": "en",
+      "published_at": "2026-12-30T00:44:00+08:00",
+      "accessed_at": "2026-12-30T06:10:00+08:00"
+    },
+    {
+      "id": "s23",
+      "title": "Сили оборони уразили місце пуску безпілотників і ретранслятор противника (Defence Forces hit a drone launch site and an enemy repeater, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43314",
+      "language": "uk",
+      "published_at": "2026-12-29T22:39:00+08:00",
+      "accessed_at": "2026-12-30T06:10:00+08:00"
+    },
+    {
+      "id": "s24",
+      "title": "Vladimir Putin încearcă să divizeze NATO, avertizează premierul Poloniei (Putin is trying to divide NATO, Poland's prime minister warns, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/vladimir-putin-incearca-sa-divizeze-nato-avertizeaza-premierul-poloniei-cum-explica-donald-tusk-strategia-rusiei-4099217",
+      "language": "ro",
+      "published_at": "2026-12-29T23:38:00+08:00",
+      "accessed_at": "2026-12-30T06:10:00+08:00"
+    },
+    {
+      "id": "s25",
+      "title": "Putin began 2026 with an advancing army, a rapport with Trump, and 80% approval. He's ending it with a slowing offensive, a fuel crisis, and threats of war with NATO.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/29/putin-began-2026-with-an-advancing-army-a-rapport-with-trump-and-80-approval-he-s-ending-it-with-a-slowing-offensive-a-fuel-crisis-and-threats-of-war-with-nato",
+      "language": "en",
+      "published_at": "2026-12-30T03:46:00+08:00",
+      "accessed_at": "2026-12-30T06:10:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-30T05:42:06+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 3,
+        "baseline_monthly": 7.7
+      },
+      "sabotage": {
+        "incidents_30d": 1,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1822,
+    "source_count": 25,
+    "source_category_count": 7
+  }
+}
