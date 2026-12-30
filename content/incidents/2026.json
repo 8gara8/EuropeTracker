@@ -4696,7 +4696,7 @@
       "type": "force_buildup",
       "rung": 1,
       "serious": false,
-      "summary": "Putin announced that Russia will strengthen its military presence in Kaliningrad. Zelensky said HUR documents show a new combined-arms army of more than 40,000 is planned, against about 3,000 personnel now, and that the build-up has begun. We have not verified the size or timing independently.",
+      "summary": "Putin announced that Russia will strengthen its military presence in Kaliningrad. Zelensky, citing HUR, says a 40,000-plus combined-arms army is planned. On 30 December NATO's Lt Gen Remigijus Baltrenas said Russia will add 3,000–4,000 troops to a force now under 10,000, calling it strategic signalling. The size and timing remain unverified.",
       "attribution": 2,
       "attribution_note": "Announced by Putin; the scale is a Ukrainian intelligence claim. Polish and Lithuanian governments have not yet commented in sources we opened.",
       "host_statement": "none_yet",
@@ -4726,11 +4726,18 @@
           "category": "ua_independent",
           "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067138/",
           "published_at": "2026-12-10T23:05:00+08:00"
+        },
+        {
+          "title": "Un general al NATO dezvăluie viitoarea mișcare a lui Putin în Kaliningrad (A NATO general reveals Putin's next move in Kaliningrad, translated)",
+          "outlet": "Digi24 (AFP, Agerpres)",
+          "category": "eu_regional_press",
+          "url": "https://www.digi24.ro/stiri/externe/un-general-al-nato-dezvaluie-viitoarea-miscare-a-lui-putin-in-kaliningrad-trebuie-sa-arate-ca-detine-controlul-4100599",
+          "published_at": "2026-12-31T00:52:00+08:00"
         }
       ],
       "seed": false,
       "added": "2026-12-11",
-      "updated": null
+      "updated": "2026-12-31"
     },
     {
       "id": "INC-2026-0121",
@@ -4780,6 +4787,56 @@
       ],
       "seed": false,
       "added": "2026-12-17",
+      "updated": null
+    },
+    {
+      "id": "INC-2026-0125",
+      "date": "2026-12-20",
+      "date_precision": "day",
+      "location_country": "DE",
+      "affected": [
+        "DE"
+      ],
+      "location": "Breisgau-Hochschwarzwald district, Baden-Württemberg",
+      "sea": null,
+      "pathway": "sabotage",
+      "type": "sabotage_arrest",
+      "rung": 2,
+      "serious": false,
+      "summary": "Police arrested two Latvian men, aged 26 and 34, on 20 December near a firm making drone parts for interceptor systems of the Bundeswehr, NATO allies and Ukraine. Smoke grenades, petrol canisters and Molotov materials were hidden nearby. On 30 December the Federal Prosecutor took over, alleging an intermediary ordered the arson for Russian state agencies.",
+      "attribution": 3,
+      "attribution_note": "According to dpa, Germany's Federal Prosecutor alleges that the pair acted for Russian state agencies through an intermediary, and charges preparing a terrorist offence and sabotage-related agent activity. There is no conviction yet.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Männer wegen Vorbereitung eines Anschlags auf ein Unternehmen in Untersuchungshaft (Men in custody for preparing an attack on a company, translated)",
+          "outlet": "Baden-Württemberg Ministry of the Interior",
+          "category": "eu_gov_security",
+          "url": "https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/maenner-wegen-vorbereitung-eines-anschlags-auf-ein-unternehmen-in-untersuchungshaft",
+          "published_at": null
+        },
+        {
+          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Ermittler sehen Russland dahinter (Arms firm: attack plan in South Baden? Investigators see Russia behind it, translated)",
+          "outlet": "Handelsblatt (dpa)",
+          "category": "eu_regional_press",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-ermittler-sehen-russland-dahinter/100281059.html",
+          "published_at": "2026-12-30"
+        },
+        {
+          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt (Arms firm: attack plan in South Baden? Federal prosecutors investigate, translated)",
+          "outlet": "Tagesspiegel (dpa)",
+          "category": "eu_regional_press",
+          "url": "https://www.tagesspiegel.de/politik/dpa-rustungsfirma-anschlagsplan-in-sudbaden-bundesanwaltschaft-ermittelt-16465997.html",
+          "published_at": "2026-12-30"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-31",
       "updated": null
     },
     {

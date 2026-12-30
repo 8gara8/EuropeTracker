@@ -1,0 +1,924 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "window": {
+    "start": "2026-12-30T05:30:00+08:00",
+    "end": "2026-12-31T05:30:00+08:00"
+  },
+  "generated_at": "2026-12-31T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Germany's federal prosecutors tie Breisgau arson plot to Russian state; barrage precedes New Year truce; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths). We log one new incident. According to dpa, Germany's Federal Prosecutor has taken over the case of two Latvians arrested on 20 December near a firm that makes drone parts for NATO and Ukrainian interceptor systems, and alleges that they were tasked with arson on behalf of Russian state agencies. Russia struck Ukraine's grid until a 48-hour New Year truce began at 23:01 Kyiv time. A NATO general says Russia will add 3,000–4,000 troops to Kaliningrad. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s14",
+    "s15",
+    "s12",
+    "s2",
+    "s5"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Four rung-3 airspace incidents in Poland, Finland and Romania in 30 days set the rung; today's German plot is rung 2. The truce pauses long-range strikes until 1 January, but post-truce barrages over western Ukraine remain the likeliest route to a deadly stray. Unchanged at 35%."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 25,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Three incidents in 30 days against a 7.7 baseline and no serious case in 12 months. Held at 25%: the truce lowers exposure for 48 hours, but barrages resume afterwards and armed strays keep landing near homes.",
+        "source_ids": []
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Two incidents in 30 days with today's German case, near the 1.7 baseline; one serious in 12 months. The foiled Breisgau plot confirms targeting of defence suppliers but caused no damage. Unchanged.",
+        "source_ids": [
+          "s14"
+        ]
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days, but nine serious cases in 12 months, mostly Black Sea ship strikes. Russia's Defence Ministry claimed another cargo-ship hit at Yuzhny before the truce. Unchanged.",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days and none serious in 12 months. Nothing new in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "One incident in 30 days (Kaliningrad build-up) and no deliberate border crossing since 2022. A 3,000–4,000-troop reinforcement is signalling, not an assault force. Unchanged.",
+        "source_ids": [
+          "s12"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against a 0.7 baseline and none serious in 12 months. Rosatom's claim of a drone attack on a ZNPP staff bus does not change readiness. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against a 0.3 baseline. The Kremlin's Kaliningrad 'blockade' narrative is pressure, not a blocked decision. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: active redeployment and pretext indicators name Lithuania, and a NATO general now expects 3,000–4,000 more Russian troops in neighbouring Kaliningrad.",
+        "source_ids": [
+          "s12"
+        ],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because the active redeployment and pretext indicators name Latvia. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1 because active strategic indicators name Estonia, including Moscow's November warning of 'open war'. Debris washing ashore is Ukrainian, per ERR, and is not logged. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: Geran-type drones exploded near Moldovan homes on 9 and 27 December (not yet logged), and strike routes toward Odesa keep crossing Moldova. Unchanged.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "DE",
+        "score": 3,
+        "previous_score": null,
+        "reason": "A rung-2 sabotage plot against a drone-parts maker supplying NATO and Ukraine, which federal prosecutors say was ordered for Russian state agencies, sets a floor of 3.",
+        "source_ids": [
+          "s14",
+          "s15"
+        ],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "German federal prosecutors say arson plot on drone-parts maker was ordered for Russian state agencies",
+      "summary": "According to dpa, Germany's Federal Prosecutor has taken over the case of two Latvians arrested on 20 December. It alleges an intermediary tasked them, for Russian state agencies, with burning a Breisgau-Hochschwarzwald firm making drone parts for Bundeswehr, allied and Ukrainian interceptor systems. The Foreign Office reserves diplomatic steps.",
+      "category": "sabotage",
+      "importance": "major",
+      "incident_ids": [
+        "INC-2026-0125"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": null,
+      "source_ids": [
+        "s14",
+        "s19",
+        "s15"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Russia hits Ukraine's grid and hydro plants until the New Year truce begins",
+      "summary": "Russia's Defence Ministry claims strikes on the Kaniv and Kremenchuk hydro plants, a Dnipropetrovsk substation and a cargo ship at Yuzhny. Meduza reports blackouts in Kryvyi Rih and Kharkiv and outages in ten regions. Zelensky says inter-regional transmission lines were targeted all day.",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says it hit energy and transport facilities supporting Ukraine's military-industrial complex, and ships carrying military cargo.",
+      "source_ids": [
+        "s6",
+        "s9",
+        "s4"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Second 48-hour holiday truce takes effect; Kyiv says it covers the Black Sea",
+      "summary": "Ukraine's General Staff says the truce runs from 23:01 Kyiv time on 30 December to 23:01 on 1 January, covering all weapons, all of Ukraine and the Black Sea. Russia's Defence Ministry ordered a halt to all strikes across Ukraine, without mentioning the sea. The sides swapped 350 prisoners each.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "The Defence Ministry says the halt follows the Supreme Commander's decision, and warns that any Ukrainian strike on Russian regions will bring an adequate response.",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s7",
+        "s17"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "NATO general says Russia will add 3,000–4,000 troops in Kaliningrad",
+      "summary": "According to AFP via Digi24, Lt Gen Remigijus Baltrenas, director general of NATO's International Military Staff, says Russia will add 3,000–4,000 soldiers to a Kaliningrad force now under 10,000. He called it signalling to Putin's domestic audience. Meduza reports a state-media campaign about a NATO 'blockade' of the exclave.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0120"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 2,
+      "russian_framing": "According to Meduza, Russian officials and state media claim NATO is preparing to blockade Kaliningrad, and the Kremlin says France and the UK want to occupy it.",
+      "source_ids": [
+        "s12",
+        "s10"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "Romania issues new RO-ALERT in Tulcea; no confirmed drone entry",
+      "summary": "According to Digi24, Romania sent a RO-ALERT about a possible drone incursion in Tulcea on the evening of 30 December. The Defence Ministry reported several aerial targets near the border and air-policing missions, but no entry into Romanian airspace and no debris. This follows ten alerts in under 24 hours on 29 December.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Ukraine claims hit on Su-34 jets at Khanskaya airbase, about 450 km from the front",
+      "summary": "Ukraine's General Staff says that on the night of 30 December, Ukrainian forces struck Su-34 aircraft at the Khanskaya airbase in Adygea, about 450 km from the front line. It reports strong explosions, a fire and a detonation. The damage is still being clarified. We opened no Russian acknowledgement.",
+      "category": "deep_strikes",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [
+        "STR-2026-0122"
+      ],
+      "verification": 1,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "id": "d7",
+      "headline": "French air force chief backs intercepting Russian missiles over Ukraine",
+      "summary": "According to Ukrainska Pravda, General Jérôme Bellanger, chief of France's Air and Space Force, favours intercepting Russian missiles in Ukrainian airspace before they threaten NATO countries. Presidential candidate Raphaël Glucksmann endorsed the idea. The French government has stated no position, and NATO still lacks consensus.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s16"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Ukraine's General Staff counted 99 clashes on 30 December, concentrated near Kostiantynivka, Sloviansk and Lyman. Russia's Defence Ministry claims Revoliutsiine in Kharkiv region. There is no sign of breakthrough or collapse before the truce.",
+      "development_ids": [],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "material",
+      "text": "Ukraine claims a strike on Su-34 jets at Khanskaya airbase in Adygea, about 450 km from the front, which we log at verification 1. We opened no Russian acknowledgement of damage.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Russia hit hydro plants, substations and transmission lines before the truce, causing blackouts across ten regions. A drone critically injured a 12-day-old baby in Kherson.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s6",
+        "s9",
+        "s4",
+        "s18"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "The second holiday truce began at 23:01 Kyiv time on 30 December and runs to 23:01 on 1 January. Kyiv's text covers the Black Sea; Moscow's does not mention it. The two sides exchanged 350 prisoners each. There is no move toward a durable ceasefire.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s2",
+        "s5",
+        "s17"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "Romania alerted Tulcea again but confirmed no entry. Drone debris on Estonia's Ida-Viru coast is believed Ukrainian and is not logged. Searches for Poland, Lithuania, Latvia, Finland and Moldova found no confirmed violation.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s11",
+        "s13",
+        "s20"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "material",
+      "text": "Germany's Federal Prosecutor alleges that two Latvians arrested on 20 December were tasked, on behalf of Russian state agencies, with burning a drone-parts maker that supplies NATO and Ukraine. We log it as INC-2026-0125 at attribution 3.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s14",
+        "s15",
+        "s19"
+      ]
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "NATO's Baltrenas expects 3,000–4,000 more Russian troops in Kaliningrad, on top of fewer than 10,000 now, and calls it signalling. That is far below Kyiv's 40,000 claim. We update INC-2026-0120; the redeployment indicator stays active.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "material",
+      "text": "According to TASS, Rosatom says a Ukrainian drone hit a bus carrying Zaporizhzhia plant staff and injured six. This is unverified. We opened no IAEA statement in the window.",
+      "development_ids": [],
+      "source_ids": [
+        "s8"
+      ]
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "Meduza documents a month-long Russian official and state-media campaign claiming that NATO plans to blockade Kaliningrad. This is a domestic pretext narrative of the kind the active pretext indicator tracks. No operation was exposed.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "France's air force chief backs intercepting Russian missiles over Ukraine; the government has not adopted the idea. Germany's Foreign Office says those behind the Breisgau plot must be held to account.",
+      "development_ids": [
+        "d7",
+        "d1"
+      ],
+      "source_ids": [
+        "s16",
+        "s14"
+      ]
+    }
+  ],
+  "incidents_new": [
+    {
+      "id": "INC-2026-0125",
+      "date": "2026-12-20",
+      "date_precision": "day",
+      "location_country": "DE",
+      "affected": [
+        "DE"
+      ],
+      "location": "Breisgau-Hochschwarzwald district, Baden-Württemberg",
+      "sea": null,
+      "pathway": "sabotage",
+      "type": "sabotage_arrest",
+      "rung": 2,
+      "serious": false,
+      "summary": "Police arrested two Latvian men, aged 26 and 34, on 20 December near a firm making drone parts for interceptor systems of the Bundeswehr, NATO allies and Ukraine. Smoke grenades, petrol canisters and Molotov materials were hidden nearby. On 30 December the Federal Prosecutor took over, alleging an intermediary ordered the arson for Russian state agencies.",
+      "attribution": 3,
+      "attribution_note": "According to dpa, Germany's Federal Prosecutor alleges that the pair acted for Russian state agencies through an intermediary, and charges preparing a terrorist offence and sabotage-related agent activity. There is no conviction yet.",
+      "host_statement": "yes",
+      "casualties": {
+        "killed": 0,
+        "injured": 0
+      },
+      "disruption_hours": null,
+      "sources": [
+        {
+          "title": "Männer wegen Vorbereitung eines Anschlags auf ein Unternehmen in Untersuchungshaft (Men in custody for preparing an attack on a company, translated)",
+          "outlet": "Baden-Württemberg Ministry of the Interior",
+          "category": "eu_gov_security",
+          "url": "https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/maenner-wegen-vorbereitung-eines-anschlags-auf-ein-unternehmen-in-untersuchungshaft",
+          "published_at": null
+        },
+        {
+          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Ermittler sehen Russland dahinter (Arms firm: attack plan in South Baden? Investigators see Russia behind it, translated)",
+          "outlet": "Handelsblatt (dpa)",
+          "category": "eu_regional_press",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-ermittler-sehen-russland-dahinter/100281059.html",
+          "published_at": "2026-12-30"
+        },
+        {
+          "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt (Arms firm: attack plan in South Baden? Federal prosecutors investigate, translated)",
+          "outlet": "Tagesspiegel (dpa)",
+          "category": "eu_regional_press",
+          "url": "https://www.tagesspiegel.de/politik/dpa-rustungsfirma-anschlagsplan-in-sudbaden-bundesanwaltschaft-ermittelt-16465997.html",
+          "published_at": "2026-12-30"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-31",
+      "updated": null
+    }
+  ],
+  "incident_updates": [
+    {
+      "id": "INC-2026-0120",
+      "changes": {
+        "attribution": null,
+        "attribution_note": null,
+        "rung": null,
+        "serious": null,
+        "casualties": null,
+        "disruption_hours": null,
+        "summary": "Putin announced that Russia will strengthen its military presence in Kaliningrad. Zelensky, citing HUR, says a 40,000-plus combined-arms army is planned. On 30 December NATO's Lt Gen Remigijus Baltrenas said Russia will add 3,000–4,000 troops to a force now under 10,000, calling it strategic signalling. The size and timing remain unverified.",
+        "host_statement": null
+      },
+      "add_sources": [
+        {
+          "title": "Un general al NATO dezvăluie viitoarea mișcare a lui Putin în Kaliningrad (A NATO general reveals Putin's next move in Kaliningrad, translated)",
+          "outlet": "Digi24 (AFP, Agerpres)",
+          "category": "eu_regional_press",
+          "url": "https://www.digi24.ro/stiri/externe/un-general-al-nato-dezvaluie-viitoarea-miscare-a-lui-putin-in-kaliningrad-trebuie-sa-arate-ca-detine-controlul-4100599",
+          "published_at": "2026-12-31T00:52:00+08:00"
+        }
+      ],
+      "reason": "A senior NATO officer gives the first allied estimate of the reinforcement's size, which is far below Kyiv's figure."
+    }
+  ],
+  "strikes_new": [
+    {
+      "id": "STR-2026-0122",
+      "date": "2026-12-29",
+      "target_name": "Khanskaya airbase (Su-34 aircraft)",
+      "target_type": "airbase",
+      "region": "Republic of Adygea",
+      "occupied_territory": false,
+      "lat": 44.68,
+      "lon": 40.03,
+      "distance_km": 450,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff says forces struck Su-34 aircraft at Khanskaya airbase near Maykop on the night of 30 December, about 450 km from the front line, causing strong explosions, a fire and a detonation. The damage is being clarified. We opened no Russian acknowledgement.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили літаки Су-34 на авіабазі «Ханська» (Defence Forces hit Su-34 aircraft at Khanskaya airbase, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43322",
+          "published_at": "2026-12-30T22:03:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-31",
+      "updated": null
+    }
+  ],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log one incident: the foiled arson plot in Baden-Württemberg. It does not change the rung.\n\nThe German case matters because of who it names and what it targets. According to dpa, the Federal Prosecutor has taken over the case from Stuttgart. Prosecutors allege that the two Latvians received their orders through an intermediary acting for Russian state agencies. They are charged with preparing a terrorist offence and with agent activity for sabotage. The target makes drone parts for interceptor systems used by the Bundeswehr, other allies and Ukraine. That fits the pattern of Poland's Gdańsk plot and Estonia's Threod cases: low-paid proxies, often EU citizens, sent against the defence supply chain. We log it at attribution 3 because a federal prosecutor is alleging Russian state tasking, not just a possible link. Without charges filed in court, it stays below 4. A4 holds, and the sabotage pathway stays at unlikely (35%): the plot was disrupted before any damage.\n\nThe physical risk to Poland, Romania and Moldova pauses only briefly. Russia used the hours before the truce to hit hydro plants, substations and inter-regional lines. Its Defence Ministry claims a substation in Dnipropetrovsk region and a cargo ship at Yuzhny. Romania's ministry tracked several aerial targets near Tulcea but confirmed no entry. The truce runs to 23:01 Kyiv time on 1 January. After the Christmas truce, barrages resumed within the hour. That is why we hold airspace odds at unlikely (25%) rather than lowering them. Kyiv's text covers the Black Sea and Moscow's does not mention it. That gap matters for shipping off Romania.\n\nBaltrenas puts the Kaliningrad reinforcement at 3,000–4,000 troops, far below Kyiv's 40,000. We assess it as signalling backed by a modest real increase. It keeps the redeployment indicator active without raising military-pressure odds. The Kremlin's 'blockade' narrative, documented by Meduza, is the more worrying element, because it builds a domestic pretext. A1, A3 and A5 hold.",
+    "change_my_mind": "Long-range strikes during the truce, a Russian munition killing someone in Poland, Romania or Moldova, court charges or an allied joint attribution in the German case, or imagery showing Kaliningrad reinforcement well above 4,000 troops would change our view.",
+    "competing_explanations": [
+      {
+        "subject": "INC-2026-0120: Russian reinforcement of Kaliningrad",
+        "hypotheses": [
+          {
+            "label": "Political signalling with a modest real increase",
+            "assessment": "Baltrenas's 3,000–4,000 figure, a force halved since 2022, and the state-media blockade campaign point to messaging for domestic and allied audiences rather than an offensive build-up.",
+            "estimate": {
+              "probability": 70,
+              "term": "likely",
+              "confidence": "moderate"
+            }
+          },
+          {
+            "label": "First phase of a larger force able to coerce Lithuania",
+            "assessment": "HUR's claim of a planned 40,000-plus army and Putin's pledge leave room for growth over months, but there is no observed stockpiling or mobilisation.",
+            "estimate": {
+              "probability": 25,
+              "term": "unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-039",
+      "probability": 98,
+      "note": "Germany's Federal Prosecutor alleges the two Latvians arrested on 20 December acted for Russian state agencies against a Ukraine drone-parts supplier. Looks met; we resolve at the due date."
+    },
+    {
+      "id": "F-2026-033",
+      "probability": 40,
+      "note": "Both sides announced a truce from 23:01 on 30 December. Kyiv's covers Black Sea waters; Moscow's halts strikes across Ukraine without naming the sea. Editors should decide if it qualifies."
+    },
+    {
+      "id": "F-2026-013",
+      "probability": 2,
+      "note": "Due today. Our sweep found no White House or Pentagon announcement of a further US force reduction in Europe since 3 November."
+    },
+    {
+      "id": "F-2026-032",
+      "probability": 3,
+      "note": "Due today. Our Poland searches found no detentions or charges tied to the November Kaliningrad border plot."
+    },
+    {
+      "id": "F-2026-040",
+      "probability": 15,
+      "note": "France's air force chief backs intercepting Russian missiles over Ukraine, but no government has adopted such rules and NATO lacks consensus. Unchanged."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A4",
+      "text": null,
+      "reason": "Germany's prosecutors allege Russian state tasking of the Breisgau arson plot during the holiday truces. The covert campaign continues regardless of diplomacy."
+    },
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "The New Year truce is a 48-hour pause bracketed by barrages, and Kaliningrad is being reinforced. Short pauses lower near-term exposure without changing Russian posture."
+    }
+  ],
+  "taiwan": "The most direct effect is on interceptor demand. Russia's pre-truce barrage against Ukraine's grid, and France's air force chief backing intercepts over Ukraine, add to European demand for Patriot, NASAMS and similar interceptors, which Taiwan also needs. The marginal effect on Taiwan's delivery queue today is small, but the direction is toward more European competition for the same production lines. The German case is a second lesson. A Russian-tasked plot targeted a maker of drone parts for interceptor systems, which shows that adversaries go after the drone and counter-drone supply chain itself. Taiwan, which is scaling up domestic drone production, faces a comparable sabotage and insider risk from Chinese state proxies. Physical security at component suppliers should be part of its resilience planning.",
+  "next_72h": [
+    {
+      "date": "2027-01-01",
+      "event": "The New Year truce ends at 23:01 Kyiv time (00:01 Moscow time on 2 January).",
+      "why": "Barrages followed within an hour of the Christmas truce ending; post-truce raids over western Ukraine drive strays into Poland, Romania and Moldova."
+    },
+    {
+      "date": "2027-01-02",
+      "event": "Ukraine's Air Force reports on whether Russian drones or missiles were launched during the truce.",
+      "why": "Resolves F-2026-042 and tests whether Moscow honours the Black Sea and long-range strike halt."
+    },
+    {
+      "date": "2027-01-02",
+      "event": "Possible German federal prosecutor details or a Foreign Office step on the Breisgau plot.",
+      "why": "Diplomatic measures or a joint German–Latvian attribution would raise attribution."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [
+    {
+      "id": "ua_max_strike_depth_km",
+      "value": 450,
+      "unit": "km",
+      "period": "night of 29–30 Dec",
+      "source_ids": [
+        "s3"
+      ],
+      "note": "Khanskaya airbase, Adygea; distance from the front line per General Staff."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Оперативна інформація станом на 22:00 30.12.2026 (Operational update as of 22:00 on 30 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43330",
+      "language": "uk",
+      "published_at": "2026-12-31T04:03:00+08:00",
+      "accessed_at": "2026-12-31T06:00:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Важливо про режим припинення вогню на новорічні свята (Important: the New Year holiday ceasefire regime, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43329",
+      "language": "uk",
+      "published_at": "2026-12-31T03:00:00+08:00",
+      "accessed_at": "2026-12-31T06:00:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Сили оборони уразили літаки Су-34 на авіабазі «Ханська» (Defence Forces hit Su-34 aircraft at Khanskaya airbase, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43322",
+      "language": "uk",
+      "published_at": "2026-12-30T22:03:00+08:00",
+      "accessed_at": "2026-12-31T06:00:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Наскільки Путін хотів би закінчити війну... (How much Putin would like to end the war..., translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22449",
+      "language": "uk",
+      "published_at": "2026-12-31T01:08:00+08:00",
+      "accessed_at": "2026-12-31T06:02:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "В зоне проведения СВО вводится режим прекращения огня (A ceasefire regime is introduced in the special military operation zone, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70414",
+      "language": "ru",
+      "published_at": "2026-12-31T05:02:00+08:00",
+      "accessed_at": "2026-12-31T06:03:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "ВС РФ продолжают нанесение ударов по объектам транспортной и энергетической инфраструктуры Украины (Russian forces continue strikes on Ukraine's transport and energy infrastructure, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70403",
+      "language": "ru",
+      "published_at": "2026-12-30T22:03:00+08:00",
+      "accessed_at": "2026-12-31T06:03:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "С 00:01 31 декабря до 00:01 2 января 2027 года в зоне СВО вводится режим прекращения огня (Ceasefire from 00:01 on 31 December to 00:01 on 2 January 2027, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/413645",
+      "language": "ru",
+      "published_at": "2026-12-31T05:01:00+08:00",
+      "accessed_at": "2026-12-31T06:03:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "БПЛА ВСУ атаковал служебный автобус ЗАЭС, пострадали шесть сотрудников (Ukrainian drone attacked a ZNPP staff bus, six employees hurt, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/413635",
+      "language": "ru",
+      "published_at": "2026-12-31T01:52:00+08:00",
+      "accessed_at": "2026-12-31T06:04:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Russia launches major missile and drone attack on Ukraine just before New Year's ceasefire. Kryvyi Rih and Kharkiv left without power.",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/30/russia-launches-major-missile-and-drone-attack-on-ukraine-just-before-new-year-s-ceasefire-kryvyi-rih-and-kharkiv-left-without-power",
+      "language": "en",
+      "published_at": "2026-12-30T18:41:00+08:00",
+      "accessed_at": "2026-12-31T06:02:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/feature/2026/12/30/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-just-one-person-who-believes-a-major-war-is-coming-a-radical-pro-kremlin-activist",
+      "language": "en",
+      "published_at": "2026-12-31T04:34:00+08:00",
+      "accessed_at": "2026-12-31T06:05:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Posibilă incursiune de drone în apropierea graniței României. Mesaj RO-ALERT transmis în Tulcea (Possible drone incursion near Romania's border; RO-ALERT sent in Tulcea, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/posibila-incursiune-de-drone-in-apropierea-granitei-romaniei-mesaj-ro-alert-transmis-in-tulcea-4100895",
+      "language": "ro",
+      "published_at": "2026-12-31T05:07:00+08:00",
+      "accessed_at": "2026-12-31T05:58:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Un general al NATO dezvăluie viitoarea mișcare a lui Putin în Kaliningrad (A NATO general reveals Putin's next move in Kaliningrad, translated)",
+      "outlet": "Digi24 (AFP, Agerpres)",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/un-general-al-nato-dezvaluie-viitoarea-miscare-a-lui-putin-in-kaliningrad-trebuie-sa-arate-ca-detine-controlul-4100599",
+      "language": "ro",
+      "published_at": "2026-12-31T00:52:00+08:00",
+      "accessed_at": "2026-12-31T05:58:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Drone debris continues to wash up on Estonia's beaches",
+      "outlet": "ERR News",
+      "category": "eu_regional_press",
+      "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+      "language": "en",
+      "published_at": "2026-12-30T15:04:00+08:00",
+      "accessed_at": "2026-12-31T05:58:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Ermittler sehen Russland dahinter (Arms firm: attack plan in South Baden? Investigators see Russia behind it, translated)",
+      "outlet": "Handelsblatt (dpa)",
+      "category": "eu_regional_press",
+      "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-ermittler-sehen-russland-dahinter/100281059.html",
+      "language": "de",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-31T06:01:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Männer wegen Vorbereitung eines Anschlags auf ein Unternehmen in Untersuchungshaft (Men in custody for preparing an attack on a company, translated)",
+      "outlet": "Baden-Württemberg Ministry of the Interior",
+      "category": "eu_gov_security",
+      "url": "https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/maenner-wegen-vorbereitung-eines-anschlags-auf-ein-unternehmen-in-untersuchungshaft",
+      "language": "de",
+      "published_at": null,
+      "accessed_at": "2026-12-31T06:07:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "French presidential candidate backs idea of downing Russian missiles over Ukraine",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070155/",
+      "language": "en",
+      "published_at": "2026-12-31T02:43:00+08:00",
+      "accessed_at": "2026-12-31T06:04:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "С подконтрольной киевскому режиму территории возвращены 350 российских военнослужащих (350 Russian servicemen returned, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70401",
+      "language": "ru",
+      "published_at": "2026-12-30T21:16:00+08:00",
+      "accessed_at": "2026-12-31T06:03:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire",
+      "outlet": "Kyiv Independent",
+      "category": "ua_independent",
+      "url": "https://kyivindependent.com/russian-drone-attack-critically-injures-12-day-old-baby-in-kherson-hours-before-new-years-ceasefire/",
+      "language": "en",
+      "published_at": "2026-12-31T04:05:00+08:00",
+      "accessed_at": "2026-12-31T06:05:00+08:00"
+    },
+    {
+      "id": "s19",
+      "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt (Arms firm: attack plan in South Baden? Federal prosecutors investigate, translated)",
+      "outlet": "Tagesspiegel (dpa)",
+      "category": "eu_regional_press",
+      "url": "https://www.tagesspiegel.de/politik/dpa-rustungsfirma-anschlagsplan-in-sudbaden-bundesanwaltschaft-ermittelt-16465997.html",
+      "language": "de",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-31T06:01:00+08:00"
+    },
+    {
+      "id": "s20",
+      "title": "Baltic Sea washes up drone debris on Estonian coast, possibly from Ukrainian drones",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070126/",
+      "language": "en",
+      "published_at": "2026-12-30T23:50:00+08:00",
+      "accessed_at": "2026-12-31T06:05:00+08:00"
+    }
+  ],
+  "published_at": "2026-12-31T05:44:20+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 3,
+        "baseline_monthly": 7.7
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1984,
+    "source_count": 20,
+    "source_category_count": 7
+  }
+}

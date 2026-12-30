@@ -361,6 +361,11 @@
           "date": "2026-12-09",
           "probability": 40,
           "note": "Reuters reports a Hegseth draft memo to withdraw troops from Europe if funding lapses on 11 December. It is conditional and unsigned, but goes beyond Trump's post."
+        },
+        {
+          "date": "2026-12-31",
+          "probability": 2,
+          "note": "Due today. Our sweep found no White House or Pentagon announcement of a further US force reduction in Europe since 3 November."
         }
       ],
       "status": "open",
@@ -1160,7 +1165,13 @@
       "base_rate": 15,
       "base_rate_note": "Disrupted plots in Poland often end in arrests within weeks, but none crossed the border here and the planners appear to be in Russia. Raised slightly because Poland announces sabotage detentions about monthly.",
       "opened": "2026-11-19",
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-31",
+          "probability": 3,
+          "note": "Due today. Our Poland searches found no detentions or charges tied to the November Kaliningrad border plot."
+        }
+      ],
       "status": "open",
       "resolved_on": null,
       "resolution_note": null,
@@ -1204,6 +1215,11 @@
           "date": "2026-12-28",
           "probability": 1,
           "note": "Russia claims another hit on an Odesa-bound cargo ship, and no Black Sea shipping truce is in sight. Four days remain."
+        },
+        {
+          "date": "2026-12-31",
+          "probability": 40,
+          "note": "Both sides announced a truce from 23:01 on 30 December. Kyiv's covers Black Sea waters; Moscow's halts strikes across Ukraine without naming the sea. Editors should decide if it qualifies."
         }
       ],
       "status": "open",
@@ -1366,6 +1382,11 @@
           "date": "2026-12-23",
           "probability": 95,
           "note": "Germany arrested two Latvians over an arson plot on a drone-parts maker supplying Ukraine. Police have not ruled out commissioners in Russia, but no official link yet."
+        },
+        {
+          "date": "2026-12-31",
+          "probability": 98,
+          "note": "Germany's Federal Prosecutor alleges the two Latvians arrested on 20 December acted for Russian state agencies against a Ukraine drone-parts supplier. Looks met; we resolve at the due date."
         }
       ],
       "status": "open",
@@ -1416,6 +1437,11 @@
           "date": "2026-12-14",
           "probability": 15,
           "note": "Sikorski renewed the appeal, but Orpo says Finland has no such proposal and Rutte reports no consensus. Unchanged."
+        },
+        {
+          "date": "2026-12-31",
+          "probability": 15,
+          "note": "France's air force chief backs intercepting Russian missiles over Ukraine, but no government has adopted such rules and NATO lacks consensus. Unchanged."
         }
       ],
       "status": "open",

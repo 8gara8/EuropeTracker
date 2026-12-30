@@ -4282,6 +4282,36 @@
       "seed": false,
       "added": "2026-12-29",
       "updated": null
+    },
+    {
+      "id": "STR-2026-0122",
+      "date": "2026-12-29",
+      "target_name": "Khanskaya airbase (Su-34 aircraft)",
+      "target_type": "airbase",
+      "region": "Republic of Adygea",
+      "occupied_territory": false,
+      "lat": 44.68,
+      "lon": 40.03,
+      "distance_km": 450,
+      "weapon": "unknown",
+      "weapon_detail": null,
+      "western_weapon": null,
+      "verification": 1,
+      "damage": null,
+      "effect": null,
+      "summary": "Ukraine's General Staff says forces struck Su-34 aircraft at Khanskaya airbase near Maykop on the night of 30 December, about 450 km from the front line, causing strong explosions, a fire and a detonation. The damage is being clarified. We opened no Russian acknowledgement.",
+      "sources": [
+        {
+          "title": "Сили оборони уразили літаки Су-34 на авіабазі «Ханська» (Defence Forces hit Su-34 aircraft at Khanskaya airbase, translated)",
+          "outlet": "General Staff of Ukraine (Telegram)",
+          "category": "ua_gov",
+          "url": "https://t.me/GeneralStaffZSU/43322",
+          "published_at": "2026-12-30T22:03:00+08:00"
+        }
+      ],
+      "seed": false,
+      "added": "2026-12-31",
+      "updated": null
     }
   ]
 }
