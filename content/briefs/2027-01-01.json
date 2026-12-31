@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "window": {
+    "start": "2026-12-31T05:30:00+08:00",
+    "end": "2027-01-01T05:30:00+08:00"
+  },
+  "generated_at": "2027-01-01T06:15:00+08:00",
+  "quiet_day": true,
+  "weekly": false,
+  "title": "New Year truce largely holds with no Russian long-range strikes; no new incursion in frontline states; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new incident. The 48-hour New Year truce largely held on its first day. Ukraine's General Staff says Russia made no missile, glide-bomb or mass drone attacks after it began. It counts 3,940 front-line violations, with 3 civilians killed. Russia's Defence Ministry says its forces are observing the truce. Searches covering Poland, the Baltic states, Finland, Romania and Moldova found no new incursion. The truce ends at 23:01 Kyiv time on 1 January. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s1",
+    "s3",
+    "s4"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "Three rung-3 incidents in 30 days (Romania, Finland, Poland), none deadly. The truce paused Russia's long-range strikes, but only until 23:01 Kyiv time on 1 January. Mass raids after the Christmas truce suggest the pause will be brief, so the odds are unchanged."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 25,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base rate: 3 incidents in 30 days against a 90-day baseline of 7.7 a month, and no serious incident in 12 months. Held rather than lowered, because the truce pause is short and barrages are expected after it.",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "2 incidents in 30 days against a baseline of 1.7 a month; 1 serious in 12 months. No new case in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against 1.3 a month, but 9 serious in 12 months, mostly Black Sea ship strikes. Strikes on shipping are expected to resume after the truce. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days; baseline 0. No one has attributed France's wave of cyberattacks on state services, so it does not count toward Russia-linked risk. Unchanged.",
+        "source_ids": [
+          "s8"
+        ]
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "1 incident in 30 days (Kaliningrad reinforcement); no serious incident since 2022. NATO's Baltrėnas puts the addition at up to 4,000 troops. Unchanged.",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "No logged incident in 30 days against 0.7 a month; no serious incident in 12 months. No new readiness signal in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "No incident in 30 days against 0.3 a month. The EU's Russian LNG ban is due on 1 January despite Hungarian and Slovak objections, so no decision was blocked. Unchanged.",
+        "source_ids": [
+          "s10"
+        ]
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above the floor of 2: Russia's Kaliningrad reinforcement and its narrative of a NATO 'blockade' bear directly on Lithuania (ind-redeployment, ind-pretext).",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above the floor of 1 because two active strategic indicators name Latvia: Russian redeployment toward the Baltics and pretext narratives about the Baltic states.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Above the floor of 1 because active strategic indicators name Estonia. Russia's Foreign Ministry says Tallinn is near 'open war', and Russian units are redeploying toward the Baltics.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above the floor of 1: Russian strike routes pass near Moldova's border (ind-border-tracks), and Geran drones crashed near homes in December.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "New Year truce largely holds on day one; both sides allege violations; final 350-for-350 prisoner swap",
+      "summary": "Ukraine's General Staff says Russia carried out no missile, glide-bomb or mass drone attacks after the truce began at 23:01 on 30 December. It counts 3,940 violations, including 3,142 drone strikes, with 3 civilians killed and 11 injured. A boy was killed in Kharkiv. Each side handed over 350 prisoners in Belarus, completing a 1,400-for-1,400 exchange.",
+      "category": "diplomacy",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says all its troop groupings have strictly observed the ceasefire since 00:01 on 31 December. According to The Moscow Times, it alleges 420 Ukrainian violations.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "EU ban on Russian LNG imports takes effect on 1 January as Yamal tankers race to deliver final cargoes",
+      "summary": "The EU ban on all Russian LNG imports, including long-term contracts, starts on 1 January 2027. Hungary and Slovakia opposed it. gCaptain reports that Yamal carriers are racing to deliver final cargoes, and that at least one is due after the deadline. We found no sign of a delay. Pipeline gas follows from 30 September 2027.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "France takes tax and licensing websites offline amid an 'unprecedented' wave of cyberattacks; no attribution",
+      "summary": "France suspended online tax services until 5 January and driving-licence applications after intrusions. Prime Minister Lecornu called it 'a wave of cyberattacks of unprecedented scale and intensity'. Prosecutors are investigating, and no official has named a perpetrator or a state link. We do not log it under the counting rules.",
+      "category": "cyber_ew",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": null,
+      "source_ids": [
+        "s8"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Fighting eased but did not stop. Ukraine's General Staff reports 96 clashes on 31 December, against 114 the day before the truce, and says its forces act only in response to attacks. Pokrovsk (16) and Huliaipole (13) saw the most.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "Ukraine's General Staff says Russia carried out no missile, glide-bomb or mass drone attacks after the truce began; it counts 3,142 front-line drone strikes. Kharkiv officials say a Russian drone killed a boy in a car.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "The 48-hour truce runs to 23:01 Kyiv time on 1 January, and both sides allege violations. A US- and UAE-brokered 1,400-for-1,400 prisoner exchange ended in Belarus. Sikorski answered Lavrov's 1997-borders demand by saying Russia could return Ukraine's nuclear warheads.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5",
+        "s7"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "material",
+      "text": "France took tax and licensing services offline after intrusions that Lecornu called 'unprecedented'. Prosecutors are investigating; no attribution, so we do not log it.",
+      "development_ids": [
+        "d3"
+      ],
+      "source_ids": [
+        "s8"
+      ]
+    },
+    {
+      "category": "military_pressure",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "The EU's ban on Russian LNG imports, including long-term contracts, is due to take effect on 1 January. Hungary and Slovakia opposed it, but we found no delay. Yamal cargoes are racing the deadline.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s10",
+        "s11"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. It is a quiet day. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no incursion, debris or sabotage case in the window. That fits a truce that has paused Russia's long-range strikes. Ukraine's General Staff says Russia carried out no missile or mass drone attacks after 23:01 on 30 December. The 3,142 drone strikes it counts were on the front line. Russia's Defence Ministry says its troops 'strictly observe' (translated) the ceasefire, and according to The Moscow Times it alleges 420 Ukrainian violations.\n\nWe do not lower the airspace odds. The truce ends at 23:01 Kyiv time on 1 January, and barrages resumed within the hour after the Christmas truce. A post-truce mass raid routed over western Ukraine is the likeliest trigger for the next stray drone or missile into Poland, Romania or Moldova. A5 holds: the pauses are short, and Lavrov's demand for NATO's 1997 footprint, which Sikorski mocked on 31 December, shows no movement toward a settlement.\n\nFrance's wave of cyberattacks is serious disruption. No official has named a perpetrator, so we do not log it.",
+    "change_my_mind": "If Russia launched long-range strikes during the truce, or a confirmed entry into NATO or Moldovan airspace followed when barrages resume, we would raise the airspace odds. A truce extended beyond 1 January would lower near-term odds.",
+    "competing_explanations": []
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-042",
+      "probability": 35,
+      "note": "Ukraine's General Staff reports no Russian missile or mass drone attacks in the truce's first day, only front-line drone strikes. About 24 hours remain."
+    },
+    {
+      "id": "F-2026-013",
+      "probability": 1,
+      "note": "Past due. Our sweep found no White House or Pentagon announcement of a further US force reduction in Europe by 31 December."
+    },
+    {
+      "id": "F-2026-024",
+      "probability": 1,
+      "note": "Past due. Sikorski mocked Lavrov's 1997 demand, but no allied official confirmed a Russian Finland-exit or Baltic-bases demand by 31 December."
+    },
+    {
+      "id": "F-2026-030",
+      "probability": 1,
+      "note": "Past due. Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia by 31 December."
+    },
+    {
+      "id": "F-2026-032",
+      "probability": 2,
+      "note": "Past due. Our Poland searches found no detentions or charges tied to the November Kaliningrad border plot by 31 December."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "The 48-hour truce lowered near-term strike activity, but it expires on 1 January, and Lavrov's 1997 demand shows Moscow treats the pauses as tactical."
+    }
+  ],
+  "taiwan": "The most direct link is China's part in Russia's strike capacity. Digi24, citing The Guardian, reports that Russia's new jet-powered drones fly at up to 600 km/h, are hard to intercept, and mostly use Chinese-made engines. These are the drone types that have strayed into Poland, Romania and Moldova. That Chinese components keep flowing into Russian strike weapons signals to Beijing that the West's penalties for enabling a war stay limited. It also sharpens Taiwan's need for air defence and counter-drone systems against fast jet drones. The EU's Russian LNG ban will push more Yamal cargoes toward Asia, which could slightly ease spot LNG supply for buyers such as Taiwan. We assess the price effect as small.",
+  "next_72h": [
+    {
+      "date": "2027-01-02",
+      "event": "First night after the New Year truce ends at 23:01 Kyiv time on 1 January.",
+      "why": "Mass raids resumed within an hour of the Christmas truce ending; strays into Poland, Romania or Moldova are most likely then."
+    },
+    {
+      "date": "2027-01-03",
+      "event": "The Yamal LNG carrier Nikolay Zubov is due at its destination after the EU ban took effect.",
+      "why": "A test of how strictly EU states enforce the ban on Russian LNG from day one."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Статус режиму припинення вогню (Status of the ceasefire regime, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43346",
+      "language": "uk",
+      "published_at": "2027-01-01T02:29:00+08:00",
+      "accessed_at": "2027-01-01T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Оперативна інформація станом на 22:00 31.12.2026 (Operational update as of 22:00, 31 December 2026, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43347",
+      "language": "uk",
+      "published_at": "2027-01-01T04:02:00+08:00",
+      "accessed_at": "2027-01-01T05:50:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Главное за день (Main events of the day, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70466",
+      "language": "ru",
+      "published_at": "2027-01-01T03:33:00+08:00",
+      "accessed_at": "2027-01-01T06:05:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Russia and Ukraine Accuse Each Other of Violating New Year's Ceasefire as Prisoner Swap Concludes",
+      "outlet": "The Moscow Times",
+      "category": "ru_by_independent",
+      "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647",
+      "language": "en",
+      "published_at": "2026-12-31T18:22:00+08:00",
+      "accessed_at": "2027-01-01T05:52:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Russia and Ukraine complete final stage of largest prisoner exchange of the war, swapping 350 troops each on New Year's Eve",
+      "outlet": "Meduza",
+      "category": "ru_by_independent",
+      "url": "https://meduza.io/en/news/2026/12/31/russia-and-ukraine-complete-final-stage-of-largest-prisoner-exchange-of-the-war-swapping-350-troops-each-on-new-year-s-eve",
+      "language": "en",
+      "published_at": "2026-12-31T18:52:00+08:00",
+      "accessed_at": "2027-01-01T05:45:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "NATO general says Russia may deploy up to 4,000 more troops in Kaliningrad Oblast",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070233/",
+      "language": "en",
+      "published_at": "2026-12-31T19:50:00+08:00",
+      "accessed_at": "2027-01-01T06:02:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Polish foreign minister responds to Lavrov's idea of NATO returning to 1997 borders, suggesting Russia return Ukraine's nuclear weapons",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070289/",
+      "language": "en",
+      "published_at": "2027-01-01T02:27:00+08:00",
+      "accessed_at": "2027-01-01T06:05:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "France pulls the plug on state websites amid 'unprecedented' hacks",
+      "outlet": "The Record",
+      "category": "intl_press",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "language": "en",
+      "published_at": "2026-12-31T22:15:00+08:00",
+      "accessed_at": "2027-01-01T05:58:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Posibilă incursiune de drone în apropierea graniței României. Mesaj RO-ALERT transmis în Tulcea (Possible drone incursion near Romania's border; RO-ALERT issued in Tulcea, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/actualitate/posibila-incursiune-de-drone-in-apropierea-granitei-romaniei-mesaj-ro-alert-transmis-in-tulcea-4100895",
+      "language": "ro",
+      "published_at": "2026-12-31T05:07:00+08:00",
+      "accessed_at": "2027-01-01T06:06:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+      "outlet": "gCaptain",
+      "category": "markets_energy",
+      "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2027-01-01T06:03:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "EU finalizes ban on Russian gas, LNG by 2027",
+      "outlet": "S&P Global Commodity Insights",
+      "category": "markets_energy",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/012626-eu-finalizes-ban-on-russian-gas-lng-by-2027",
+      "language": "en",
+      "published_at": null,
+      "accessed_at": "2027-01-01T06:03:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Noua generație de drone rusești care devastează Ucraina este propulsată de motoare din China (The new generation of Russian drones devastating Ukraine is powered by engines from China, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/rusia/noua-generatie-de-drone-rusesti-care-devasteaza-ucraina-este-propulsata-de-motoare-din-china-the-guardian-4101097",
+      "language": "ro",
+      "published_at": "2026-12-31T18:14:00+08:00",
+      "accessed_at": "2027-01-01T06:10:00+08:00"
+    }
+  ],
+  "published_at": "2027-01-01T05:41:16+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 3,
+        "baseline_monthly": 7.7
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1239,
+    "source_count": 12,
+    "source_category_count": 7
+  }
+}

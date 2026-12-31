@@ -366,6 +366,11 @@
           "date": "2026-12-31",
           "probability": 2,
           "note": "Due today. Our sweep found no White House or Pentagon announcement of a further US force reduction in Europe since 3 November."
+        },
+        {
+          "date": "2027-01-01",
+          "probability": 1,
+          "note": "Past due. Our sweep found no White House or Pentagon announcement of a further US force reduction in Europe by 31 December."
         }
       ],
       "status": "open",
@@ -877,6 +882,11 @@
           "date": "2026-12-30",
           "probability": 1,
           "note": "No allied official confirmed a Russian demand for Finland to leave NATO or for removal of Baltic bases. Lavrov's 1997 demand is Russian, not an allied confirmation. Two days remain."
+        },
+        {
+          "date": "2027-01-01",
+          "probability": 1,
+          "note": "Past due. Sikorski mocked Lavrov's 1997 demand, but no allied official confirmed a Russian Finland-exit or Baltic-bases demand by 31 December."
         }
       ],
       "status": "open",
@@ -1100,6 +1110,11 @@
           "date": "2026-12-30",
           "probability": 1,
           "note": "Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia. Two days remain."
+        },
+        {
+          "date": "2027-01-01",
+          "probability": 1,
+          "note": "Past due. Our Baltic searches found no move by Lithuania or Latvia to close all road crossings with Russia by 31 December."
         }
       ],
       "status": "open",
@@ -1170,6 +1185,11 @@
           "date": "2026-12-31",
           "probability": 3,
           "note": "Due today. Our Poland searches found no detentions or charges tied to the November Kaliningrad border plot."
+        },
+        {
+          "date": "2027-01-01",
+          "probability": 2,
+          "note": "Past due. Our Poland searches found no detentions or charges tied to the November Kaliningrad border plot by 31 December."
         }
       ],
       "status": "open",
@@ -1502,6 +1522,11 @@
           "date": "2026-12-26",
           "probability": 45,
           "note": "The 48-hour Christmas truce ended with no major long-range strikes by either side, according to EUCOM. That makes a clean New Year window more plausible."
+        },
+        {
+          "date": "2027-01-01",
+          "probability": 35,
+          "note": "Ukraine's General Staff reports no Russian missile or mass drone attacks in the truce's first day, only front-line drone strikes. About 24 hours remain."
         }
       ],
       "status": "open",
