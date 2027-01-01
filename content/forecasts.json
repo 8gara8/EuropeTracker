@@ -1527,6 +1527,11 @@
           "date": "2027-01-01",
           "probability": 35,
           "note": "Ukraine's General Staff reports no Russian missile or mass drone attacks in the truce's first day, only front-line drone strikes. About 24 hours remain."
+        },
+        {
+          "date": "2027-01-02",
+          "probability": 90,
+          "note": "Ukraine's Air Force tracked strike drones from 23:04 Kyiv time on 1 January, inside the question's window to 00:01 on 2 January but after the truce ended."
         }
       ],
       "status": "open",

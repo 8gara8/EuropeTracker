@@ -1,0 +1,771 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "window": {
+    "start": "2027-01-01T05:30:00+08:00",
+    "end": "2027-01-02T05:30:00+08:00"
+  },
+  "generated_at": "2027-01-02T06:12:00+08:00",
+  "quiet_day": false,
+  "weekly": false,
+  "title": "Truce ends as Russian drones return; Lithuania e-government breach hits 2.9m users; Finland joins NATO air defence; rung holds at 3",
+  "bottom_line": "Spillover risk holds at rung 3 (overt military incidents, no deaths), and we log no new incident. The New Year truce ended at 23:01 Kyiv time on 1 January. Within minutes, Ukraine's Air Force was tracking a ballistic missile and strike drones, and the General Staff counted 44 clashes on the truce's final day. Lithuania says hackers reached data on 2.9 million e-government users on 31 December; no one has named a perpetrator. Finland joined NATO's integrated air and missile defence. A step up to rung 4 within 30 days stays unlikely (35%).",
+  "bottom_line_source_ids": [
+    "s3",
+    "s6",
+    "s13"
+  ],
+  "board": {
+    "ladder": {
+      "current_rung": 3,
+      "previous_rung": 3,
+      "next_rung_odds": {
+        "probability": 35,
+        "term": "unlikely",
+        "confidence": "low"
+      },
+      "rationale": "We log no new incident. Rung 3 rests on three shoot-downs or crashes in December: the balloon over Romania (15 December), the Kh-101 over Finland (23 December) and the Geran-5 in Poland (26 December). Next-rung odds stay unlikely (35%). Long-range strikes resumed when the truce ended, which reopens the main route to a deadly stray."
+    },
+    "pathways": [
+      {
+        "pathway": "airspace",
+        "serious_odds": {
+          "probability": 25,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 3 incidents in 30 days against a 7.7 monthly baseline; none serious in 12 months. Held, not lowered: strikes resumed at the truce's end and again route drones near Poland, Romania and Moldova.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "pathway": "sabotage",
+        "serious_odds": {
+          "probability": 35,
+          "term": "unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 2 incidents in 30 days against 1.7 a month; 1 serious in 12 months. No new case today. The German and Polish plots of December show the tasking continues. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "maritime",
+        "serious_odds": {
+          "probability": 75,
+          "term": "likely",
+          "confidence": "moderate"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 9 serious incidents in 12 months, mostly Black Sea ship strikes; none logged in 30 days. Moscow's truce text never covered the sea, and strikes on Odesa-bound shipping are likely to resume. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "cyber_ew",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 2,
+        "trend": "flat",
+        "rationale": "Base: no logged incidents in 30 days; none serious in 12 months. Lithuania's gateway breach exposed data but did not halt essential services for a day, and it is unattributed. Unchanged.",
+        "source_ids": [
+          "s13"
+        ]
+      },
+      {
+        "pathway": "military_pressure",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 4,
+        "trend": "flat",
+        "rationale": "Base: one logged build-up in 30 days; no serious incident since 2022. Dugin's remark about the Baltics is unofficial rhetoric, not a force movement. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "nuclear",
+        "serious_odds": {
+          "probability": 3,
+          "term": "remote",
+          "confidence": "moderate"
+        },
+        "impact": 5,
+        "trend": "flat",
+        "rationale": "Base: 0.7 incidents a month; none serious in 12 months. No doctrine, exercise, deployment or plant-safety change in the window. Unchanged.",
+        "source_ids": []
+      },
+      {
+        "pathway": "political_economic",
+        "serious_odds": {
+          "probability": 10,
+          "term": "highly_unlikely",
+          "confidence": "low"
+        },
+        "impact": 3,
+        "trend": "flat",
+        "rationale": "Base: 0.3 incidents a month; none serious in 12 months. The EU's Russian LNG ban took effect with no Russian coercive response in the window. Unchanged.",
+        "source_ids": []
+      }
+    ],
+    "countries": [
+      {
+        "country": "PL",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LT",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "One above its floor of 2. The Kaliningrad reinforcement (INC-2026-0120) continues, and the active redeployment and pretext indicators name Lithuania. The 31 December gateway breach is unattributed and not logged.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "LV",
+        "score": 3,
+        "previous_score": 3,
+        "reason": "Above its floor of 1 because two active strategic indicators name Latvia: Russian redeployment toward the Baltics and Russian pretext narratives. No incident has affected Latvia in 30 days.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "EE",
+        "score": 4,
+        "previous_score": 4,
+        "reason": "Held at 4 because the active pretext indicator names Estonia: Russia's Foreign Ministry said Tallinn's actions were 'on the verge of triggering open war'. The redeployment indicator also names Estonia. No incident in 30 days.",
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment",
+          "ind-pretext"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "FI",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [
+          "ind-redeployment"
+        ],
+        "cohesion_flag": false
+      },
+      {
+        "country": "RO",
+        "score": 3,
+        "previous_score": 3,
+        "reason": null,
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      },
+      {
+        "country": "MD",
+        "score": 2,
+        "previous_score": 2,
+        "reason": "One above its floor of 1. Moldova's ministry reported repeated drone entries in December, including a Geran that exploded about 250 m from homes on 27 December, and Russian strikes near Odesa are resuming.",
+        "source_ids": [],
+        "indicator_ids": [],
+        "cohesion_flag": false
+      }
+    ]
+  },
+  "developments": [
+    {
+      "id": "d1",
+      "headline": "New Year truce ends; Ukraine's Air Force tracks a ballistic missile and strike drones within minutes",
+      "summary": "TASS reported that Russia's ceasefire ended at 00:01 Moscow time on 2 January (23:01 Kyiv time). Ukraine's Air Force reported a ballistic missile over Chernihiv region at about 22:59 Kyiv time. From 23:04 it tracked strike drones heading for Kharkiv, Zaporizhzhia, Sumy and Chernihiv regions. Ukraine's General Staff counted 44 clashes and 4,624 kamikaze drones on 1 January, but no missile or mass drone attacks.",
+      "category": "russian_strikes",
+      "importance": "major",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Russia's Defence Ministry says all its groupings 'strictly observe' (translated) the ceasefire and remain on their previous lines.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s4"
+      ]
+    },
+    {
+      "id": "d2",
+      "headline": "Poland hands Russia a protest note with photographs proving the Geran-5's origin",
+      "summary": "According to Ukrainska Pravda, Polish Foreign Ministry spokesperson Maciej Wewiór said the ministry delivered a protest note in Moscow and Warsaw. It concerns the drone that entered Polish airspace and crashed on 26 December. Wewiór says the attached photographs conclusively establish the drone's Russian origin. Attribution stays at 3.",
+      "category": "airspace",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0124"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": "Putin told Stubb on 28 December that Poland's claim is untrue; no new Russian response was reported in the window.",
+      "source_ids": [
+        "s7"
+      ]
+    },
+    {
+      "id": "d3",
+      "headline": "Finland joins NATO's integrated air and missile defence after the Kh-101 incursion",
+      "summary": "Defence Minister Antti Häkkänen says Finland joined NATO's integrated air and missile defence surveillance on 1 January. It gains the alliance's shared air picture, and an AWACS will operate from Finland. Decisions on the use of force stay national. Häkkänen says Finland is investigating independently where the 23 December missile was heading.",
+      "category": "resolve",
+      "importance": "notable",
+      "incident_ids": [
+        "INC-2026-0123"
+      ],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": 3,
+      "russian_framing": null,
+      "source_ids": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "d4",
+      "headline": "Lithuania's e-government gateway breached; data on 2.9 million users reached; no attribution",
+      "summary": "Lithuania's State Digital Solutions Agency says intruders reached the platform behind the e-government gateway on 31 December through the Geological Survey's network, exposing data on 2.9 million users. According to GS Centre, Prime Minister Sinkevičius called the National Security Commission for 2 January. No official has named a perpetrator, and the gateway did not go offline. We do not log it.",
+      "category": "cyber_ew",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS reported the breach as an AI-assisted hack that stole 2.9 million records in half an hour, without mentioning any suspected perpetrator.",
+      "source_ids": [
+        "s6",
+        "s13"
+      ]
+    },
+    {
+      "id": "d5",
+      "headline": "EU ban on Russian LNG under long-term contracts takes effect",
+      "summary": "The EU's ban on Russian LNG imports under long-term contracts applied from 1 January under Regulation 2026/261. Pipeline gas under long-term contracts continues until late 2027. Eunews reports 14.2 million tonnes of Yamal LNG entered the EU in January–November 2026. TASS highlights record European LNG send-out in December.",
+      "category": "political_economic",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "TASS stresses that Europe set an all-time record for LNG imports in December, about 13.9 bcm, framing the market as tight.",
+      "source_ids": [
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "id": "d6",
+      "headline": "Dugin floats Russia 'taking the Baltics'; Zelensky pledges Ukrainian help if Russia attacks them",
+      "summary": "According to Digi24, Aleksandr Dugin predicted a 'mortal' 2027 and suggested days earlier that the US take Cuba and Russia the Baltic states 'or something else'. He holds no official post. Zelensky told The Atlantic that Ukraine would not stay passive and would help Lithuania, Latvia or Estonia if Russia attacked.",
+      "category": "military_pressure",
+      "importance": "notable",
+      "incident_ids": [],
+      "strike_ids": [],
+      "verification": null,
+      "attribution": null,
+      "russian_framing": "Dugin, an unofficial ideologue, casts the Baltic states as a sphere to be traded with Washington for Cuba.",
+      "source_ids": [
+        "s11",
+        "s12"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "battlefield",
+      "status": "material",
+      "text": "Russia's Defence Ministry claims its Centre group took Sviatohorivka, Lyman, Bokove and Urytske in Donetsk region in the week to 1 January; we have not verified this. Zelensky says Russia loses over 50,000 troops a month and mobilises over 40,000. Ukraine's General Staff counted 44 clashes on 1 January despite the truce.",
+      "development_ids": [],
+      "source_ids": [
+        "s17",
+        "s18",
+        "s3"
+      ]
+    },
+    {
+      "category": "deep_strikes",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "russian_strikes",
+      "status": "material",
+      "text": "The truce ended at 23:01 Kyiv time on 1 January. Ukraine's Air Force reported a ballistic missile over Chernihiv region at about 22:59. From 23:04 it tracked strike drones toward Kharkiv, Zaporizhzhia, Sumy and Chernihiv regions. During the truce, a Russian FPV drone killed a civilian and injured two in Sloviansk.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s1",
+        "s2",
+        "s8"
+      ]
+    },
+    {
+      "category": "diplomacy",
+      "status": "material",
+      "text": "The New Year truce expired without extension; TASS confirmed it ended at 00:01 Moscow time. Lithuania took over the EU Council presidency, and Zelensky says he and Nausėda coordinated this year's priorities. No new talks were announced.",
+      "development_ids": [
+        "d1"
+      ],
+      "source_ids": [
+        "s5",
+        "s16"
+      ]
+    },
+    {
+      "category": "airspace",
+      "status": "material",
+      "text": "No new violation was confirmed in the seven frontline states. Poland's Foreign Ministry handed Russia a protest note with photographs that it says prove the Russian origin of the 26 December Geran-5. A Romanian TV report of three drone entries could not be traced to a Defence Ministry statement.",
+      "development_ids": [
+        "d2"
+      ],
+      "source_ids": [
+        "s7"
+      ]
+    },
+    {
+      "category": "sabotage",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "maritime",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "cyber_ew",
+      "status": "material",
+      "text": "Lithuania's State Digital Solutions Agency says intruders reached data on 2.9 million e-government gateway users on 31 December through the Geological Survey's network. The prime minister called the National Security Commission for 2 January. No one has been named, so we do not log it.",
+      "development_ids": [
+        "d4"
+      ],
+      "source_ids": [
+        "s6",
+        "s13"
+      ]
+    },
+    {
+      "category": "military_pressure",
+      "status": "material",
+      "text": "Dugin, an unofficial ideologue, suggested the US take Cuba and Russia the Baltic states. Finland's Häkkänen says Russia is building up its forces to be stronger after the war, and expects 2027 to be tenser. Neither changes an indicator.",
+      "development_ids": [
+        "d6"
+      ],
+      "source_ids": [
+        "s11",
+        "s10"
+      ]
+    },
+    {
+      "category": "nuclear",
+      "status": "no_change",
+      "text": "No material change.",
+      "development_ids": [],
+      "source_ids": []
+    },
+    {
+      "category": "political_economic",
+      "status": "material",
+      "text": "The EU's ban on Russian LNG under long-term contracts took effect on 1 January; pipeline gas under long-term contracts continues until late 2027. TASS highlighted record European LNG imports in December. There was no Russian coercive response in the window.",
+      "development_ids": [
+        "d5"
+      ],
+      "source_ids": [
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "category": "resolve",
+      "status": "material",
+      "text": "Finland joined NATO's integrated air and missile defence on 1 January, and Häkkänen says an AWACS will operate from Finland. Zelensky told The Atlantic that Ukraine would help the Baltic states if Russia attacked them.",
+      "development_ids": [
+        "d3",
+        "d6"
+      ],
+      "source_ids": [
+        "s9",
+        "s12"
+      ]
+    }
+  ],
+  "incidents_new": [],
+  "incident_updates": [
+    {
+      "id": "INC-2026-0124",
+      "changes": {
+        "attribution": null,
+        "attribution_note": null,
+        "rung": null,
+        "serious": null,
+        "casualties": null,
+        "disruption_hours": null,
+        "summary": "A Russian drone entered Polish airspace on 26 December and crashed at Miętkie-Kolonia, south of Hrubieszów, where its warhead exploded and damaged three farms. Prosecutors and the SKW identify it as a Geran-5. Putin called Poland's claim untrue on 28 December. On 1 January, Poland's Foreign Ministry handed Russia a protest note with photographs proving the drone's origin.",
+        "host_statement": null
+      },
+      "add_sources": [
+        {
+          "title": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
+          "outlet": "Ukrainska Pravda",
+          "category": "ua_independent",
+          "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/",
+          "published_at": "2027-01-01T23:57:00+08:00"
+        }
+      ],
+      "reason": "Poland's Foreign Ministry formally protested to Russia with photographic evidence. This is diplomatic follow-up; attribution stays at 3."
+    },
+    {
+      "id": "INC-2026-0123",
+      "changes": {
+        "attribution": null,
+        "attribution_note": null,
+        "rung": null,
+        "serious": null,
+        "casualties": null,
+        "disruption_hours": null,
+        "summary": "A Russian Kh-101 cruise missile crossed Finland's eastern border near Parikkala on 23 December, and Hornets downed it near Pyhäjärvi. Police confirmed the type on 27 December. On 28 December, Putin told Stubb that it had strayed because of a malfunction. On 1 January, Häkkänen said Finland is independently investigating where the missile was heading. No one was hurt.",
+        "host_statement": null
+      },
+      "add_sources": [
+        {
+          "title": "Antti Häkkänen alas ammutusta ohjuksesta: \"Nyt pyritään saamaan selville se, mihin ohjus oli matkalla\" (Häkkänen on the downed missile, translated)",
+          "outlet": "Yle News",
+          "category": "eu_regional_press",
+          "url": "https://yle.fi/a/74-20264502?origin=rss",
+          "published_at": "2027-01-01T23:55:00+08:00"
+        }
+      ],
+      "reason": "Finland's defence minister says Helsinki will not accept Moscow's account at face value and is investigating the missile's intended destination."
+    }
+  ],
+  "strikes_new": [],
+  "strike_updates": [],
+  "indicator_changes": [],
+  "indicators_new": [],
+  "judgement": {
+    "text": "We assess that 30-day spillover risk is unchanged at rung 3, and no pathway moves. We log no new incident. Searches covering Poland, Lithuania, Latvia, Estonia, Finland, Romania and Moldova found no violation in the window confirmed by an official text. A Romanian TV report of three drones entering Romanian airspace could not be traced to a Defence Ministry statement, so we do not log it.\n\nThe main change is that the pause is over. TASS reported that Russia's ceasefire ended at 00:01 Moscow time on 2 January. Ukraine's Air Force reported a ballistic missile over Chernihiv region at about 22:59 Kyiv time, and strike drones heading for four regions from 23:04. Even on the truce's last day, Ukraine's General Staff counted 44 clashes, and a Russian FPV drone killed a civilian in Sloviansk. Russia's Defence Ministry says its forces strictly observed the ceasefire. After the Christmas truce, barrages resumed within hours. We expect mass raids to return within days, and they are the main source of strays into Poland, Romania and Moldova. That is why we hold airspace odds at unlikely (25%) rather than lowering them after two quiet days.\n\nLithuania's e-government breach is the day's main European security event. The State Digital Solutions Agency says data on 2.9 million users was reached on 31 December, and the prime minister has convened the National Security Commission. No official has named a perpetrator. We assess it a realistic possibility (45%) that the breach proves Russia-linked, given the May 2026 registry breach that Lithuania's president blamed on hostile states. We do not log it, because there is no attribution and essential services were not disrupted for a day.\n\nAllies are hardening after the Kh-101 incursion. Finland joined NATO's integrated air and missile defence on 1 January, and Häkkänen warned that Russia is becoming more reckless. Dugin's suggestion that Russia 'take the Baltics' is unofficial and does not trip the pretext indicator. A5 holds: the truces ended without extension or any wider settlement.",
+    "change_my_mind": "A Lithuanian or allied attribution of the breach to Russia would raise cyber odds. A week of post-truce mass raids without strays would argue for trimming airspace odds. A Russian official echoing Dugin on the Baltics would strengthen the pretext indicator.",
+    "competing_explanations": [
+      {
+        "subject": "Lithuania's 31 December e-government gateway breach",
+        "hypotheses": [
+          {
+            "label": "Russia-linked intelligence or proxy operation",
+            "assessment": "This fits Lithuania's May 2026 registry breach, which its president blamed on hostile states, and Russia's interest in data on Lithuanian officials. The New Year timing and the entry through a linked agency suggest a planned operation.",
+            "estimate": {
+              "probability": 45,
+              "term": "realistic_possibility",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Criminal data theft for profit",
+            "assessment": "Bulk personal codes, phone numbers and emails are saleable for fraud and phishing. Officials warn of phishing. Automated tools and anonymous foreign servers are also common in criminal intrusions.",
+            "estimate": {
+              "probability": 40,
+              "term": "realistic_possibility",
+              "confidence": "low"
+            }
+          },
+          {
+            "label": "Another state actor",
+            "assessment": "Other states target Baltic networks, but nothing in the reporting so far points to one.",
+            "estimate": {
+              "probability": 15,
+              "term": "highly_unlikely",
+              "confidence": "low"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "forecasts_new": [],
+  "forecast_updates": [
+    {
+      "id": "F-2026-042",
+      "probability": 90,
+      "note": "Ukraine's Air Force tracked strike drones from 23:04 Kyiv time on 1 January, inside the question's window to 00:01 on 2 January but after the truce ended."
+    }
+  ],
+  "forecast_resolutions": [],
+  "assumption_updates": [
+    {
+      "op": "reaffirm",
+      "id": "A5",
+      "text": null,
+      "reason": "The New Year truce ended at 00:01 Moscow time on 2 January without extension, and Russian strike drones were tracked within minutes. The truces remain pauses, not a path to settlement."
+    }
+  ],
+  "taiwan": "The most direct effect is on energy. The EU's ban on Russian LNG under long-term contracts took effect on 1 January. Europe imported about 14 million tonnes of Yamal LNG in January–November 2026, and replacing it pushes Europe further into the US and Qatari supply that Taiwan also buys. TASS counts record European LNG send-out in December. This could firm winter spot prices and freight for Taiwan's buyers, though the effect is modest while EU pipeline imports continue. Second, Lithuania's breach came in through a connected agency's network and may have been automated. That is a lesson for protecting Taiwan's government gateways and interlinked agency systems. Third, Finland joining NATO's integrated air and missile defence shows allies pooling sensor data against stray cruise missiles, a model relevant to sharing an air picture with the US and Japan.",
+  "next_72h": [
+    {
+      "date": "2027-01-03",
+      "event": "First full night after the New Year truce; F-2026-042 resolves.",
+      "why": "A post-truce mass raid routed over western Ukraine is the likeliest trigger for strays into Poland, Romania or Moldova."
+    },
+    {
+      "date": "2027-01-03",
+      "event": "Statements expected after Lithuania's National Security Commission met on the gateway breach.",
+      "why": "An official attribution to Russia would make the breach a loggable cyber incident and test our 45% judgement."
+    }
+  ],
+  "weekly_outlook": null,
+  "metrics": [],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Балістична ракета на Чернігівщині (Ballistic missile over Chernihiv region, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/109110",
+      "language": "uk",
+      "published_at": "2027-01-02T04:59:00+08:00",
+      "accessed_at": "2027-01-02T05:50:00+08:00"
+    },
+    {
+      "id": "s2",
+      "title": "Ударні БпЛА з Донеччини - на Харківщину, курсом на Барвінкове (Strike drones from Donetsk region into Kharkiv region, heading for Barvinkove, translated)",
+      "outlet": "Ukrainian Air Force (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/kpszsu/109114",
+      "language": "uk",
+      "published_at": "2027-01-02T05:18:00+08:00",
+      "accessed_at": "2027-01-02T05:50:00+08:00"
+    },
+    {
+      "id": "s3",
+      "title": "Оперативна інформація станом на 22:00 01.01.2027 (Operational update as of 22:00 on 1 January 2027, translated)",
+      "outlet": "General Staff of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/GeneralStaffZSU/43353",
+      "language": "uk",
+      "published_at": "2027-01-02T04:13:00+08:00",
+      "accessed_at": "2027-01-02T05:52:00+08:00"
+    },
+    {
+      "id": "s4",
+      "title": "Главное за день: группировки войск строго соблюдают режим прекращения огня (Day's main points: troop groupings strictly observe the ceasefire, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70482",
+      "language": "ru",
+      "published_at": "2027-01-02T02:31:00+08:00",
+      "accessed_at": "2027-01-02T05:55:00+08:00"
+    },
+    {
+      "id": "s5",
+      "title": "Режим прекращения огня ... завершился (The ceasefire has ended, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/413819",
+      "language": "ru",
+      "published_at": "2027-01-02T05:02:00+08:00",
+      "accessed_at": "2027-01-02T05:58:00+08:00"
+    },
+    {
+      "id": "s6",
+      "title": "Хакеры с помощью ИИ взломали в Литве платформу доступа к электронным госуслугам (Hackers used AI to breach Lithuania's e-government access platform, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/413811",
+      "language": "ru",
+      "published_at": "2027-01-02T02:57:00+08:00",
+      "accessed_at": "2027-01-02T05:58:00+08:00"
+    },
+    {
+      "id": "s7",
+      "title": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/",
+      "language": "en",
+      "published_at": "2027-01-01T23:57:00+08:00",
+      "accessed_at": "2027-01-02T05:51:00+08:00"
+    },
+    {
+      "id": "s8",
+      "title": "One killed and two injured in Russian attack on car in Sloviansk during New Year ceasefire",
+      "outlet": "Ukrainska Pravda",
+      "category": "ua_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070379/",
+      "language": "en",
+      "published_at": "2027-01-02T01:15:00+08:00",
+      "accessed_at": "2027-01-02T06:05:00+08:00"
+    },
+    {
+      "id": "s9",
+      "title": "Финляндия вошла в систему противовоздушной и противоракетной обороны НАТО (Finland joins NATO's air and missile defence system, translated)",
+      "outlet": "ASTRA (Telegram)",
+      "category": "ru_by_independent",
+      "url": "https://t.me/astrapress/135499",
+      "language": "ru",
+      "published_at": "2027-01-02T02:14:00+08:00",
+      "accessed_at": "2027-01-02T05:56:00+08:00"
+    },
+    {
+      "id": "s10",
+      "title": "Antti Häkkänen alas ammutusta ohjuksesta: \"Nyt pyritään saamaan selville se, mihin ohjus oli matkalla\" (Häkkänen on the downed missile, translated)",
+      "outlet": "Yle News",
+      "category": "eu_regional_press",
+      "url": "https://yle.fi/a/74-20264502?origin=rss",
+      "language": "fi",
+      "published_at": "2027-01-01T23:55:00+08:00",
+      "accessed_at": "2027-01-02T05:58:00+08:00"
+    },
+    {
+      "id": "s11",
+      "title": "Ideologul lui Putin, Aleksandr Dughin, prezice un 2027 „letal” și împarte lumea cu SUA (Putin's ideologue Dugin predicts a 'lethal' 2027 and divides the world with the US, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/ideologul-lui-putin-aleksandr-dughin-prezice-un-2027-letal-si-imparte-lumea-cu-sua-voi-luati-cuba-noi-balticele-sau-altceva-4101885",
+      "language": "ro",
+      "published_at": "2027-01-01T21:06:00+08:00",
+      "accessed_at": "2027-01-02T05:59:00+08:00"
+    },
+    {
+      "id": "s12",
+      "title": "Zelenski spune că Ucraina va veni în ajutorul țărilor baltice în cazul unui atac rusesc (Zelensky says Ukraine would come to the Baltic states' aid in a Russian attack, translated)",
+      "outlet": "Digi24",
+      "category": "eu_regional_press",
+      "url": "https://www.digi24.ro/stiri/externe/zelenski-spune-ca-ucraina-va-veni-in-ajutorul-tarilor-baltice-in-cazul-unui-atac-rusesc-4102153",
+      "language": "ro",
+      "published_at": "2027-01-01T19:00:00+08:00",
+      "accessed_at": "2027-01-02T06:04:00+08:00"
+    },
+    {
+      "id": "s13",
+      "title": "Lithuania E-Government Gateway Hacked: What Is Known",
+      "outlet": "GS Centre",
+      "category": "think_tank",
+      "url": "https://www.gscentre.eu/post/flashpoint-lithuania-egov-gateway-breach-2026-12-31",
+      "language": "en",
+      "published_at": "2026-12-31",
+      "accessed_at": "2027-01-02T06:06:00+08:00"
+    },
+    {
+      "id": "s14",
+      "title": "EU to halt Russian LNG imports from 1 January as last contract with Moscow ends",
+      "outlet": "Eunews",
+      "category": "eu_regional_press",
+      "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/",
+      "language": "en",
+      "published_at": "2026-12-30",
+      "accessed_at": "2027-01-02T05:57:00+08:00"
+    },
+    {
+      "id": "s15",
+      "title": "Европа в декабре установила абсолютный рекорд импорта СПГ (Europe set an all-time LNG import record in December, translated)",
+      "outlet": "TASS (Telegram)",
+      "category": "ru_state_media",
+      "url": "https://t.me/tass_agency/413820",
+      "language": "ru",
+      "published_at": "2027-01-02T05:20:00+08:00",
+      "accessed_at": "2027-01-02T05:45:00+08:00"
+    },
+    {
+      "id": "s16",
+      "title": "Обговорили з Президентом Литви результати нашої спільної роботи (Discussed our joint work with Lithuania's President, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22514",
+      "language": "uk",
+      "published_at": "2027-01-01T23:58:00+08:00",
+      "accessed_at": "2027-01-02T05:45:00+08:00"
+    },
+    {
+      "id": "s17",
+      "title": "В течение недели подразделения группировки войск «Центр» ... освободили населенные пункты (During the week, Centre group units 'liberated' settlements, translated)",
+      "outlet": "Russian Ministry of Defence (Telegram)",
+      "category": "ru_gov",
+      "url": "https://t.me/mod_russia/70476",
+      "language": "ru",
+      "published_at": "2027-01-01T17:43:00+08:00",
+      "accessed_at": "2027-01-02T05:45:00+08:00"
+    },
+    {
+      "id": "s18",
+      "title": "Росіяни втрачають понад 50 тисяч людей на місяць, а мобілізують понад 40 тисяч (Russians lose over 50,000 people a month and mobilise over 40,000, translated)",
+      "outlet": "President of Ukraine (Telegram)",
+      "category": "ua_gov",
+      "url": "https://t.me/V_Zelenskiy_official/22511",
+      "language": "uk",
+      "published_at": "2027-01-01T18:40:00+08:00",
+      "accessed_at": "2027-01-02T05:45:00+08:00"
+    }
+  ],
+  "published_at": "2027-01-02T05:43:30+08:00",
+  "computed": {
+    "pathways": {
+      "airspace": {
+        "incidents_30d": 3,
+        "baseline_monthly": 7.7
+      },
+      "sabotage": {
+        "incidents_30d": 2,
+        "baseline_monthly": 1.7
+      },
+      "maritime": {
+        "incidents_30d": 0,
+        "baseline_monthly": 1.3
+      },
+      "cyber_ew": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0
+      },
+      "military_pressure": {
+        "incidents_30d": 1,
+        "baseline_monthly": 0
+      },
+      "nuclear": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.7
+      },
+      "political_economic": {
+        "incidents_30d": 0,
+        "baseline_monthly": 0.3
+      }
+    },
+    "word_count": 1912,
+    "source_count": 18,
+    "source_category_count": 7
+  }
+}
